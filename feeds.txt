@@ -2,7 +2,6 @@
 [dev]
 https://www.developpez.com/index/rss
 https://github.blog/feed/
-https://dev.to/feed
 https://korben.info/feed
 https://hnrss.org/frontpage?points=150
 https://pasqualepillitteri.it/fr/news/cat/39

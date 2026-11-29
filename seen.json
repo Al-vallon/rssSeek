@@ -204,7 +204,8 @@
   "https://jeux.developpez.com/actu/389558/-Ce-n-est-pas-un-signe-de-recul-le-vote-historique-sur-la-syndicalisation-chez-Rockstar-a-echoue-avec-75-pourcent-de-votes-contre-mais-les-organisateurs-vont-continuer-a-se-battre/",
   "https://embarque.developpez.com/actu/389560/-Pas-de-GPS-pas-de-Starlink-pas-de-probleme-un-lyceen-ukrainien-concoit-un-pilote-automatique-de-drone-base-sur-l-IA-fonctionnant-sans-signaux-satellites-et-remporte-un-prix-presidentiel/",
   "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/",
-  "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/"
+  "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/",
+  "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -326,7 +327,19 @@
   "https://dev.to/yananlee/deterministic-chart-animation-in-the-browser-let-the-frame-index-be-your-clock-ad6",
   "https://dev.to/delimitter/ai-automation-week-in-review-w48-agents-gain-merge-authority-platforms-draw-lines-1g",
   "https://dev.to/mihailove123/how-to-build-a-atp-tennis-tournament-tracker-with-sportmicro-nn7",
-  "https://dev.to/toai/dynamic-configuration-validation-to-prevent-crash-looping-on-missing-environment-variables-a-3k0o"
+  "https://dev.to/toai/dynamic-configuration-validation-to-prevent-crash-looping-on-missing-environment-variables-a-3k0o",
+  "https://dev.to/gta6status2/debunking-a-rumour-is-more-work-than-repeating-it-56p4",
+  "https://dev.to/vevmesteren/ai-assisted-software-delivery-what-works-and-what-doesnt-yet-164m",
+  "https://dev.to/yash_nagi/building-a-personal-assistant-from-scratch-my-development-journey-with-net-maui-sqlite-and-n8n-65i",
+  "https://dev.to/rishidar_d_976031705a50f9/storage-packing-in-solidity-reading-packed-slots-from-the-outside-nib",
+  "https://dev.to/quickstackmedia/makecom-webhook-vs-polling-architecture-how-empty-polls-drain-credits-at-100k-monthly-runs-22m5",
+  "https://dev.to/harrisgu_ai/how-i-use-reference-videos-to-get-more-control-over-ai-video-generation-3o9n",
+  "https://dev.to/kronvex/building-an-agent-native-open-source-stack-from-scratch-web-platform-zero-dep-cli-code-mode-mcp-4gbc",
+  "https://dev.to/haloffame99/museforge-a-self-hosted-ai-media-studio-for-video-images-audio-and-long-form-text-c8j",
+  "https://dev.to/piykumar/your-agent-is-connected-to-the-tool-that-is-not-the-same-as-being-allowed-to-use-it-3ace",
+  "https://dev.to/imveersolanki/right-once-isnt-right-what-deepminds-humanitys-first-exam-means-for-your-ai-feature-1ggo",
+  "https://dev.to/haloffame99/auralizeblazor-real-time-audio-visualizations-for-blazor-wrapped-from-audiomotion-analyzer-2812",
+  "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
   "https://news.ycombinator.com/item?id=50589784",
@@ -385,7 +398,13 @@
   "https://news.ycombinator.com/item?id=50679708",
   "https://news.ycombinator.com/item?id=50680175",
   "https://news.ycombinator.com/item?id=50681509",
-  "https://news.ycombinator.com/item?id=50681616"
+  "https://news.ycombinator.com/item?id=50681616",
+  "https://news.ycombinator.com/item?id=50641990",
+  "https://news.ycombinator.com/item?id=50682381",
+  "https://news.ycombinator.com/item?id=50682659",
+  "https://news.ycombinator.com/item?id=50683972",
+  "https://news.ycombinator.com/item?id=50684400",
+  "https://news.ycombinator.com/item?id=50686093"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1823,7 +1842,18 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3444",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3321",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3590",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4827"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4827",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-2140",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0453",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2165",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0047",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0304",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0355",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0844",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0562",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1452",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1270",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0086"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-96855",

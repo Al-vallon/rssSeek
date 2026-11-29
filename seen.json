@@ -359,7 +359,20 @@
   "https://news.ycombinator.com/item?id=50682659",
   "https://news.ycombinator.com/item?id=50683972",
   "https://news.ycombinator.com/item?id=50684400",
-  "https://news.ycombinator.com/item?id=50686093"
+  "https://news.ycombinator.com/item?id=50686093",
+  "https://news.ycombinator.com/item?id=50665337",
+  "https://news.ycombinator.com/item?id=50678242",
+  "https://news.ycombinator.com/item?id=50680841",
+  "https://news.ycombinator.com/item?id=50685643",
+  "https://news.ycombinator.com/item?id=50686078",
+  "https://news.ycombinator.com/item?id=50686688",
+  "https://news.ycombinator.com/item?id=50687448",
+  "https://news.ycombinator.com/item?id=50687538",
+  "https://news.ycombinator.com/item?id=50689389",
+  "https://news.ycombinator.com/item?id=50689816",
+  "https://news.ycombinator.com/item?id=50689903",
+  "https://news.ycombinator.com/item?id=50690043",
+  "https://news.ycombinator.com/item?id=50690685"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -405,7 +418,9 @@
   "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
   "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
   "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
  ],
  "https://feeds.feedburner.com/TheHackersNews": [
   "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
@@ -1808,7 +1823,22 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0562",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1452",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1270",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0086"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0086",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2241",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0030",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0119",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0215",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0421",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0324",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0564",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0632",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0680",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1700",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0690",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0827",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1031",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1217",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1405"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-96855",

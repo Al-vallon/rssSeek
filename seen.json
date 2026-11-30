@@ -49,7 +49,13 @@
   "https://korben.info/mini-kit-diagnostic-rapide-pc-windows.html",
   "https://korben.info/usb-rea-pilote-linux-gadget-usb.html",
   "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html",
-  "https://korben.info/unkernel-linux-webassembly.html"
+  "https://korben.info/unkernel-linux-webassembly.html",
+  "https://korben.info/now/#edito-20261127T143538Z",
+  "https://korben.info/monsieur-cuisine-connect-bae-cuisine.html",
+  "https://korben.info/kapitsa-inference-llm-apple-silicon.html",
+  "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html",
+  "https://korben.info/jeux-dos-gog-mac-dosbox.html",
+  "https://korben.info/debian-skin-windows-xp.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -161,7 +167,21 @@
   "https://embarque.developpez.com/actu/389560/-Pas-de-GPS-pas-de-Starlink-pas-de-probleme-un-lyceen-ukrainien-concoit-un-pilote-automatique-de-drone-base-sur-l-IA-fonctionnant-sans-signaux-satellites-et-remporte-un-prix-presidentiel/",
   "https://web.developpez.com/actu/389564/La-tarification-par-surveillance-exploite-l-IA-et-les-donnees-personnelles-pour-majorer-les-prix-selon-le-profil-Elle-expose-certains-consommateurs-a-des-prix-inequitables-voire-discriminatoires/",
   "https://intelligence-artificielle.developpez.com/actu/389567/Le-physicien-Michael-Nielsen-retire-de-la-circulation-son-manuel-gratuit-sur-l-IA-intitule-Neural-Networks-and-Deep-Learning-apres-13-ans-Les-labos-de-pointe-en-IA-mettent-en-danger-l-humanite/",
-  "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/"
+  "https://quantique.developpez.com/actu/389569/Les-premieres-solutions-concretes-des-ordinateurs-quantiques-peuvent-le-jour-dans-le-domaine-de-la-production-d-energie-d-apres-des-rapports-dont-certains-annoncent-les-applications-commerciales-pour-2029/",
+  "https://cpp.developpez.com/actu/389545/Les-initialiseurs-designes-la-meilleure-fonctionnalite-de-Cplusplus20-par-Mathieu-Ropert/",
+  "https://intelligence-artificielle.developpez.com/actu/389571/Les-puces-d-IA-les-plus-puissantes-de-Nvidia-les-Blackwell-decouvertes-dans-un-centre-de-donnees-chinois-lie-a-Alice-Huang-le-rack-de-serveurs-GB300-NVL72-equipe-de-72-GPU-Blackwell-Ultra/",
+  "https://embarque.developpez.com/actu/389572/L-Ukraine-a-utilise-son-systeme-de-defense-aerienne-laser-Blysk-pour-abattre-pour-la-premiere-fois-en-situation-de-combat-un-drone-russe-Shahed-a-propulsion-a-reaction/",
+  "https://intelligence-artificielle.developpez.com/actu/389573/Apres-que-Jensen-Huang-PDG-de-Nvidia-a-ete-pris-au-piege-dans-une-situation-reelle-de-piege-a-miel-Anthropic-soumet-desormais-des-agents-IA-autonomes-a-des-simulations-numeriques-de-ce-type-de-piege/",
+  "https://intelligence-artificielle.developpez.com/actu/389574/Un-passionne-d-IA-remplace-Linux-par-un-systeme-d-exploitation-de-24-Ko-ecrit-en-assembleur-x86-64-pur-qui-demarre-en-74-millisecondes-et-n-execute-que-le-modele-d-IA-local-Qwen3-0-6B/",
+  "https://securite.developpez.com/actu/389575/Cloud-One-la-plateforme-phare-de-cloud-computing-de-l-armee-de-l-air-americaine-a-ete-victime-d-une-cyberattaque-perpetree-par-des-pirates-informatiques-exposant-ainsi-des-informations-sensibles/",
+  "https://android.developpez.com/actu/389576/Google-affichera-les-numeros-de-telephone-et-les-adresses-des-developpeurs-Android-avec-leurs-applications-a-partir-du-1er-mars-2027-et-les-utilisateurs-partout-dans-le-monde-pourront-les-voir/",
+  "https://hardware.developpez.com/actu/389577/Nvidia-a-demande-a-ses-partenaires-fabricants-notamment-Dell-et-Super-Micro-de-cesser-d-expedier-des-serveurs-vers-quatre-pays-d-Asie-du-Sud-Est-dans-un-contexte-de-surveillance-accrue-des-USA/",
+  "https://web.developpez.com/actu/389578/Mozilla-lance-Firefox-161-qui-propose-des-parametres-VPN-specifiques-a-chaque-site-un-nettoyage-des-donnees-du-navigateur-en-un-clic-ainsi-que-de-nouveaux-themes/",
+  "https://hardware.developpez.com/actu/389579/Intel-a-subi-des-pressions-de-l-administration-Trump-pour-ceder-une-participation-de-10-pourcent-afin-de-debloquer-des-milliards-de-subventions-promises-sous-Biden-un-accord-vivement-conteste-par-des-actionnaires/",
+  "https://intelligence-artificielle.developpez.com/actu/389599/Au-lendemain-de-la-mathocalypse-les-mathematiciens-explorent-les-implications-de-l-IA-pour-la-recherche-mathematique-et-l-avenir-les-mathematiques-doivent-beneficier-d-une-comprehension-humaine/",
+  "https://jeux.developpez.com/actu/389603/Penurie-de-consoles-et-1-milliard-de-dollars-de-revenus-supplementaires-GTA-6-cartonne-mais-les-joueurs-font-etat-de-surchauffes-et-d-arrets-imprevus-Le-jeu-met-a-rude-epreuve-les-composants-materiels/",
+  "https://jetbrains.developpez.com/actu/389608/JetBrains-annonce-la-disponibilite-de-la-version-2026-3-de-Qodana-son-outil-d-analyse-de-la-qualite-du-code-avec-l-integration-des-projets-Dart-et-Flutter-et-des-ameliorations-en-matiere-de-securite/",
+  "https://onlyoffice.developpez.com/actu/389616/ONLYOFFICE-Apps-huit-nouveaux-exemples-pour-les-SDK-Embed-et-Plugins-du-workflow-d-approbation-aux-plugins/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -173,7 +193,9 @@
   "https://github.blog/?p=100161",
   "https://github.blog/?p=100438",
   "https://github.blog/?p=99982",
-  "https://github.blog/?p=100468"
+  "https://github.blog/?p=100468",
+  "https://github.blog/?p=100485",
+  "https://github.blog/?p=100505"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -380,7 +402,15 @@
   "https://news.ycombinator.com/item?id=50693315",
   "https://news.ycombinator.com/item?id=50693569",
   "https://news.ycombinator.com/item?id=50693649",
-  "https://news.ycombinator.com/item?id=50694304"
+  "https://news.ycombinator.com/item?id=50694304",
+  "https://news.ycombinator.com/item?id=50695539",
+  "https://news.ycombinator.com/item?id=50698834",
+  "https://news.ycombinator.com/item?id=50698903",
+  "https://news.ycombinator.com/item?id=50699057",
+  "https://news.ycombinator.com/item?id=50699217",
+  "https://news.ycombinator.com/item?id=50699391",
+  "https://news.ycombinator.com/item?id=50699609",
+  "https://news.ycombinator.com/item?id=50701050"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -637,7 +667,13 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1633/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

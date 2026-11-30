@@ -48,7 +48,8 @@
   "https://korben.info/obsidian-skills-agents-ia.html",
   "https://korben.info/mini-kit-diagnostic-rapide-pc-windows.html",
   "https://korben.info/usb-rea-pilote-linux-gadget-usb.html",
-  "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html"
+  "https://korben.info/cambodge-histoire-protectorat-khmers-rouges.html",
+  "https://korben.info/unkernel-linux-webassembly.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -372,7 +373,14 @@
   "https://news.ycombinator.com/item?id=50689816",
   "https://news.ycombinator.com/item?id=50689903",
   "https://news.ycombinator.com/item?id=50690043",
-  "https://news.ycombinator.com/item?id=50690685"
+  "https://news.ycombinator.com/item?id=50690685",
+  "https://news.ycombinator.com/item?id=50690267",
+  "https://news.ycombinator.com/item?id=50690404",
+  "https://news.ycombinator.com/item?id=50691466",
+  "https://news.ycombinator.com/item?id=50693315",
+  "https://news.ycombinator.com/item?id=50693569",
+  "https://news.ycombinator.com/item?id=50693649",
+  "https://news.ycombinator.com/item?id=50694304"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -481,7 +489,8 @@
   "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
   "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
   "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-  "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+  "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1838,7 +1847,28 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0827",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1031",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1217",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1405"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1405",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1307",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1870",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2004",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2008",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2025",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2052",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2065",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2119",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2208",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2122",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2234",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2313",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2494",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2545",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2585",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2747",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2761",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2799",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2906",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3044",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-96855",

@@ -55,7 +55,12 @@
   "https://korben.info/kapitsa-inference-llm-apple-silicon.html",
   "https://korben.info/thermal-master-p3-lite-la-camera-thermique-pour-smartphone-qui-va-a-lessentiel.html",
   "https://korben.info/jeux-dos-gog-mac-dosbox.html",
-  "https://korben.info/debian-skin-windows-xp.html"
+  "https://korben.info/debian-skin-windows-xp.html",
+  "https://korben.info/wsa-next-android-15-windows-11.html",
+  "https://korben.info/weight2shell-backdoor-poids-ia.html",
+  "https://korben.info/portal-2-code-source-fuite.html",
+  "https://korben.info/application-korben-ios-android.html",
+  "https://korben.info/chine-export-robotique-actionneurs.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -181,7 +186,19 @@
   "https://intelligence-artificielle.developpez.com/actu/389599/Au-lendemain-de-la-mathocalypse-les-mathematiciens-explorent-les-implications-de-l-IA-pour-la-recherche-mathematique-et-l-avenir-les-mathematiques-doivent-beneficier-d-une-comprehension-humaine/",
   "https://jeux.developpez.com/actu/389603/Penurie-de-consoles-et-1-milliard-de-dollars-de-revenus-supplementaires-GTA-6-cartonne-mais-les-joueurs-font-etat-de-surchauffes-et-d-arrets-imprevus-Le-jeu-met-a-rude-epreuve-les-composants-materiels/",
   "https://jetbrains.developpez.com/actu/389608/JetBrains-annonce-la-disponibilite-de-la-version-2026-3-de-Qodana-son-outil-d-analyse-de-la-qualite-du-code-avec-l-integration-des-projets-Dart-et-Flutter-et-des-ameliorations-en-matiere-de-securite/",
-  "https://onlyoffice.developpez.com/actu/389616/ONLYOFFICE-Apps-huit-nouveaux-exemples-pour-les-SDK-Embed-et-Plugins-du-workflow-d-approbation-aux-plugins/"
+  "https://onlyoffice.developpez.com/actu/389616/ONLYOFFICE-Apps-huit-nouveaux-exemples-pour-les-SDK-Embed-et-Plugins-du-workflow-d-approbation-aux-plugins/",
+  "https://embarque.developpez.com/actu/389620/Un-homme-s-est-lance-a-la-poursuite-des-Waymo-a-Denver-il-bloque-ces-taxis-autonomes-a-l-aide-de-cones-orange-pour-les-empecher-de-repartir-puis-leur-lance-des-boites-d-oeufs/",
+  "https://cloud-computing.developpez.com/actu/389621/Amazon-AWS-Cloud-a-lance-des-applications-bureautiques-natives-de-l-IA-pour-concurrencer-Microsoft-et-Google-et-a-utilise-des-agents-de-codage-IA-pour-aider-a-developper-Quick-Docs-Sheets-et-Slides/",
+  "https://jeux.developpez.com/actu/389622/Nvidia-va-reduire-encore-de-20-a-30-pourcent-son-offre-de-GPU-GeForce-pour-jeux-video-alors-que-la-demande-liee-a-l-IA-pese-sur-les-joueurs-la-penurie-de-GPU-pourrait-s-aggraver-a-l-approche-du-nouvel-an/",
+  "https://intelligence-artificielle.developpez.com/actu/389623/Alors-qu-OpenAI-et-Anthropic-annoncent-de-plus-en-plus-de-percees-mathematiques-des-experts-se-demandent-si-ces-laboratoires-d-IA-ne-cachent-pas-des-decouvertes-capables-de-briser-le-chiffrement/",
+  "https://intelligence-artificielle.developpez.com/actu/389633/Anthropic-retarde-l-entrainement-de-ses-modeles-d-IA-pour-des-raisons-de-securite-et-d-auto-amelioration-avec-une-periode-d-attente-de-14-jours-visant-a-imposer-une-limite-de-vitesse/",
+  "https://securite.developpez.com/actu/389634/Anthropic-annonce-la-decouverte-d-un-algorithme-quantique-qui-serait-capable-de-contourner-les-systemes-de-chiffrement-actuellement-utilises-pour-proteger-Internet/",
+  "https://securite.developpez.com/actu/389635/Google-etend-la-verification-par-SMS-pour-debloquer-les-comptes-suspendus-apres-la-desactivation-d-un-compte-pour-cause-de-bot-lors-de-l-utilisation-de-son-outil-de-codage-agentique-Antigravity/",
+  "https://securite.developpez.com/actu/389636/Les-hackers-nord-coreens-generent-des-milliards-pour-financer-les-ambitions-nucleaires-de-leur-pays-un-rapport-revele-comment-la-Coree-du-Nord-a-constitue-une-armee-de-hackers/",
+  "https://hardware.developpez.com/actu/389638/Trump-a-t-il-menti-au-conseil-d-administration-de-Nvidia-Apres-avoir-affirme-que-Jensen-Huang-n-etait-pas-une-menace-pour-la-securite-nationale-il-admet-que-personne-n-a-d-assurance-sur-tout/",
+  "https://hardware.developpez.com/actu/389641/Nvidia-renforce-ses-regles-d-exportation-de-puces-avant-l-audition-de-Jensen-Huang-devant-le-Congres-obligeant-les-fournisseurs-de-cloud-etrangers-a-suivre-la-localisation-des-puces-avancees-de-Nvidia/",
+  "https://microsoft.developpez.com/actu/389651/Microsoft-se-debarrasse-du-client-Telnet-de-Windows-vieux-de-plusieurs-decennies-l-entreprise-a-declare-obsolete-telnet-exe-et-prevoit-de-le-supprimer-dans-une-prochaine-version-de-Windows/",
+  "https://intelligence-artificielle.developpez.com/actu/389655/Le-vibe-coding-permet-desormais-aux-consommateurs-d-utiliser-l-IA-pour-modifier-et-ameliorer-facilement-divers-appareils-electroniques-du-quotidien-allant-des-televiseurs-aux-appareils-photo/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -410,7 +427,20 @@
   "https://news.ycombinator.com/item?id=50699217",
   "https://news.ycombinator.com/item?id=50699391",
   "https://news.ycombinator.com/item?id=50699609",
-  "https://news.ycombinator.com/item?id=50701050"
+  "https://news.ycombinator.com/item?id=50701050",
+  "https://news.ycombinator.com/item?id=50705136",
+  "https://news.ycombinator.com/item?id=50706614",
+  "https://news.ycombinator.com/item?id=50706635",
+  "https://news.ycombinator.com/item?id=50707490",
+  "https://news.ycombinator.com/item?id=50707834",
+  "https://news.ycombinator.com/item?id=50707866",
+  "https://news.ycombinator.com/item?id=50707904",
+  "https://news.ycombinator.com/item?id=50708657",
+  "https://news.ycombinator.com/item?id=50709211",
+  "https://news.ycombinator.com/item?id=50709585",
+  "https://news.ycombinator.com/item?id=50710269",
+  "https://news.ycombinator.com/item?id=50712373",
+  "https://news.ycombinator.com/item?id=50712416"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -673,7 +703,12 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

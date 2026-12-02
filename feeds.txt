@@ -4,14 +4,17 @@ https://www.developpez.com/index/rss
 https://github.blog/feed/
 https://korben.info/feed
 https://hnrss.org/frontpage?points=150
-https://pasqualepillitteri.it/fr/news/cat/39
+
 
 # ===== Actu cybersécurité =====
 [cyber]
 https://www.zataz.com/feed/
 https://www.bleepingcomputer.com/feed/
-https://feeds.feedburner.com/TheHackersNews
 https://krebsonsecurity.com/feed/
+
+[thn-filtre]
+include: critical, zero-day, 0-day, actively exploited, active exploitation, remote code execution, ransomware, CVE-
+https://feeds.feedburner.com/TheHackersNews
 
 # ===== Alertes officielles (tout passe) =====
 [alertes]
@@ -46,4 +49,3 @@ https://huggingface.co/blog/feed.xml
 https://simonwillison.net/atom/everything/
 https://github.com/sst/opencode/releases.atom
 https://github.com/ollama/ollama/releases.atom
-https://pasqualepillitteri.it/fr/news/cat/33

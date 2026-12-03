@@ -66,7 +66,15 @@
   "https://korben.info/advent-of-cve.html",
   "https://korben.info/metrolist-client-libre-youtube-music.html",
   "https://korben.info/webtoon-comix-cloudflare-dmca.html",
-  "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable.html"
+  "https://korben.info/test-de-linsta360-toast-mini-cadre-photo-e-ink-et-cadeau-de-noel-impeccable.html",
+  "https://korben.info/need-for-speed-se-natif.html",
+  "https://korben.info/vous-venez-de-cliquer-sur-un-lien-de-phishing.html",
+  "https://korben.info/brickstation-playstation-lego.html",
+  "https://korben.info/guides-style-interface-wichary.html",
+  "https://korben.info/hakios-ios-android-poco.html",
+  "https://korben.info/operateur-phishing-infecte-son-propre-pc.html",
+  "https://korben.info/peertube-v9.html",
+  "https://korben.info/invisispeech-puce-dentaire-ia.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -215,7 +223,25 @@
   "https://intelligence-artificielle.developpez.com/actu/389675/Amazon-est-desormais-un-laboratoire-de-pointe-en-matiere-d-IA-et-annonce-Ergo-son-premier-modele-d-IA-a-poids-ouvert-comptant-1-100-milliards-de-parametres-concu-pour-le-codage-et-les-taches-agentiques/",
   "https://hardware.developpez.com/actu/389676/Des-analystes-anticipent-un-retour-a-la-normale-des-prix-de-la-memoire-vive-des-2028-avec-un-effondrement-pouvant-atteindre-75-pourcent-mais-les-fabricants-Micron-et-SK-Hynix-se-montrent-sceptiques/",
   "https://jetbrains.developpez.com/actu/389679/La-version-2-4-0-du-langage-de-programmation-Kotlin-est-disponible-avec-la-prise-en-charge-de-Java-26-des-paquets-Swift-en-tant-que-dependances-et-la-compatibilite-avec-Gradle-9-5-0/",
-  "https://embarque.developpez.com/actu/389680/Les-nouvelles-regles-chinoises-en-matiere-d-exportation-pourraient-empecher-les-USA-d-acceder-au-materiel-robotique-alors-que-des-societes-US-comme-Tesla-dependent-fortement-de-fournisseurs-chinois/"
+  "https://embarque.developpez.com/actu/389680/Les-nouvelles-regles-chinoises-en-matiere-d-exportation-pourraient-empecher-les-USA-d-acceder-au-materiel-robotique-alors-que-des-societes-US-comme-Tesla-dependent-fortement-de-fournisseurs-chinois/",
+  "https://intelligence-artificielle.developpez.com/actu/389695/La-societe-francaise-d-IA-Mistral-lance-Clipstral-un-modele-a-poids-ouvert-pour-la-recherche-d-images-et-de-videos-1-24-milliard-de-parametres-sur-un-seul-GPU-et-gratuit-sous-licence-Apache-2-0/",
+  "https://visualstudio.developpez.com/actu/389696/Microsoft-publie-Visual-Studio-Code-1-148-qui-permet-d-empecher-la-mise-en-veille-de-votre-PC-lorsque-les-agents-IA-sont-actifs-et-de-creer-des-conteneurs-de-developpement-pour-les-sessions-d-agent/",
+  "https://droit.developpez.com/actu/389706/Apple-nomme-le-responsable-du-materiel-d-OpenAI-et-liste-481-secrets-commerciaux-voles-affirmant-que-Tang-Tan-a-derobe-des-dizaines-de-milliers-de-fichiers-et-efface-ses-traces/",
+  "https://intelligence-artificielle.developpez.com/actu/389707/Dans-le-cadre-de-sa-procedure-de-faillite-Character-ai-met-aux-encheres-les-donnees-de-21-millions-de-comptes-incluant-des-discussions-intimes-des-adresses-IP-et-des-metadonnees-de-localisation/",
+  "https://intelligence-artificielle.developpez.com/actu/389712/C-est-officiel-le-Muse-Charm-de-Meta-est-en-vente-Les-observateurs-predisent-un-flop-pour-l-agent-IA-sur-un-porte-cles-comme-cela-s-est-vu-avec-le-AI-Pin-ou-le-Rabbit-R1/",
+  "https://hardware.developpez.com/actu/389714/Un-developpeur-procede-a-une-ingenierie-inverse-du-pilote-Nvidia-et-publie-un-pilote-open-source-pour-le-noyau-Linux-liberant-davantage-de-performances-en-supprimant-les-limitations-logicielles-artificielles/",
+  "https://intelligence-artificielle.developpez.com/actu/389718/Le-responsable-de-l-IA-chez-Microsoft-a-adresse-un-avertissement-a-son-concurrent-Anthropic-qualifiant-les-efforts-visant-a-proteger-le-bien-etre-des-modeles-d-IA-de-tres-dangereuse/",
+  "https://microsoft.developpez.com/actu/389719/La-panne-survenue-en-novembre-chez-Microsoft-pourrait-couter-pres-de-500-millions-au-fabricant-de-logiciels-cette-interruption-ayant-rendu-Outlook-et-d-autres-services-Microsoft-365-inaccessibles/",
+  "https://intelligence-artificielle.developpez.com/actu/389720/Le-projet-de-centres-de-donnees-orbitaux-d-Elon-Musk-pourrait-necessiter-des-depenses-annuelles-de-19-milliards-de-dollars-rien-qu-en-puces-electroniques-et-sa-viabilite-commerciale-reste-incertaine/",
+  "https://onlyoffice.developpez.com/actu/389731/API-d-ONLYOFFICE-Docs-deux-nouveaux-exemples-pour-ouvrir-l-editeur-dans-une-boite-de-dialogue-et-modifier-le-filigrane-en-temps-reel/",
+  "https://hardware.developpez.com/actu/389732/Jensen-Huang-temoigne-devant-le-Congres-que-le-vice-president-JD-Vance-a-personnellement-appele-le-conseil-d-administration-de-Nvidia-pour-obtenir-sa-reintegration-au-poste-de-PDG/",
+  "https://intelligence-artificielle.developpez.com/actu/389733/Google-devoile-Gemini-4-Live-et-Gemini-4-Live-Translate-avec-des-reponses-en-temps-reel-trois-fois-plus-rapides-et-un-temps-d-attente-reduit-de-moitie-pour-Live-Translate-grace-a-Gemini-4/",
+  "https://intelligence-artificielle.developpez.com/actu/389735/Bernie-Sanders-qualifie-l-IA-d-urgence-nationale-et-appelle-a-une-action-audacieuse-il-plaide-en-faveur-de-mesures-de-regulation-de-l-IA-face-aux-avertissements-concernant-les-risques-pour-l-humanite/",
+  "https://securite.developpez.com/actu/389736/L-Agence-US-de-securite-nationale-NSA-exhorte-les-proprietaires-et-les-exploitants-de-systemes-de-securite-nationale-a-accelerer-sans-delai-leur-transition-vers-la-cryptographie-post-quantique/",
+  "https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/",
+  "https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/",
+  "https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/",
+  "https://intelligence-artificielle.developpez.com/actu/389757/Les-geants-de-la-tech-et-la-NSA-appellent-a-refondre-le-chiffrement-apres-des-decouvertes-non-divulguees-liees-a-l-IA-les-chercheurs-ayant-laisse-a-l-industrie-le-temps-d-agir/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -239,7 +265,8 @@
   "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
   "https://github.blog/art-of-play-in-the-age-of-ai",
   "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-  "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review"
+  "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -470,7 +497,10 @@
   "https://news.ycombinator.com/item?id=50712416",
   "https://news.ycombinator.com/item?id=50687515",
   "https://news.ycombinator.com/item?id=50695740",
-  "https://news.ycombinator.com/item?id=50698717"
+  "https://news.ycombinator.com/item?id=50698717",
+  "https://news.ycombinator.com/item?id=50705804",
+  "https://news.ycombinator.com/item?id=50730738",
+  "https://news.ycombinator.com/item?id=50739205"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -580,7 +610,8 @@
   "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
   "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
   "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -738,7 +769,23 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1666/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1659/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1658/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1657/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

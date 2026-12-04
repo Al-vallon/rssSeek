@@ -246,7 +246,17 @@
   "https://intelligence-artificielle.developpez.com/actu/389757/Les-geants-de-la-tech-et-la-NSA-appellent-a-refondre-le-chiffrement-apres-des-decouvertes-non-divulguees-liees-a-l-IA-les-chercheurs-ayant-laisse-a-l-industrie-le-temps-d-agir/",
   "https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/",
   "https://droit.developpez.com/actu/389768/Microsoft-poursuivi-en-justice-par-des-familles-excedees-par-le-bruit-incessant-et-les-grincements-aigus-provenant-d-un-centre-de-donnees-les-datacenters-opposent-ecologistes-et-partisans-de-l-innovation/",
-  "https://cloud-computing.developpez.com/actu/389770/L-Iran-menace-d-attaquer-les-centres-de-donnees-d-IA-des-Etats-Unis-des-internautes-americains-n-y-voient-aucun-inconvenient-et-suggerent-des-cibles-au-Texas-en-Arizona-dans-l-Ohio-et-en-Louisiane/"
+  "https://cloud-computing.developpez.com/actu/389770/L-Iran-menace-d-attaquer-les-centres-de-donnees-d-IA-des-Etats-Unis-des-internautes-americains-n-y-voient-aucun-inconvenient-et-suggerent-des-cibles-au-Texas-en-Arizona-dans-l-Ohio-et-en-Louisiane/",
+  "https://droit.developpez.com/actu/389766/Le-developpeur-du-portage-non-autorise-de-Leonida-Legacy-pour-GTA-6-sur-PC-aurait-ete-arrete-pour-avoir-exploite-une-faille-de-Claude-afin-d-obtenir-plus-de-600-000-en-jetons-pratiquement-illimites/",
+  "https://crypto.developpez.com/actu/389767/Le-Bitcoin-s-effondre-sur-fond-de-craintes-que-l-IA-ne-mette-fin-a-la-cryptomonnaie-tombant-a-son-plus-bas-niveau-depuis-deux-ans-apres-une-alerte-des-entreprises-technologiques-sur-le-chiffrement/",
+  "https://hardware.developpez.com/actu/389773/Donald-Trump-tente-de-defendre-le-PDG-de-Nvidia-Jensen-Huang-apres-que-ce-dernier-se-soit-compromis-dans-ses-reponses-douteuses-lors-d-une-audition-houleuse-au-Senat-concernant-ses-ventes-en-Chine/",
+  "https://go.developpez.com/actu/389774/Actuellement-en-version-beta-Laravel-Go-integre-le-routage-la-validation-les-modeles-les-files-d-attente-les-workflows-et-Inertia-de-Laravel-aux-bibliotheques-net-http-et-aux-goroutines-de-Go/",
+  "https://microsoft.developpez.com/actu/389775/Microsoft-publie-Terminal-Intelligent-0-3-33-avec-la-prise-en-charge-de-la-norme-OSC-7501-et-des-ameliorations-en-termes-de-qualite-au-niveau-des-agents-IA-de-la-barre-laterale-et-des-sessions/",
+  "https://ios.developpez.com/actu/389776/Avec-la-nouvelle-Apple-Watch-tout-le-monde-enregistrera-tout-ce-que-tout-le-monde-dit-et-ce-tout-le-temps-Elle-ecoute-le-microphone-en-permanence-et-utilise-d-autres-capteurs-pour-alimenter-l-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/",
+  "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
+  "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
+  "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -525,7 +535,18 @@
   "https://news.ycombinator.com/item?id=50754860",
   "https://news.ycombinator.com/item?id=50755448",
   "https://news.ycombinator.com/item?id=50756365",
-  "https://news.ycombinator.com/item?id=50756729"
+  "https://news.ycombinator.com/item?id=50756729",
+  "https://news.ycombinator.com/item?id=50757548",
+  "https://news.ycombinator.com/item?id=50758376",
+  "https://news.ycombinator.com/item?id=50758542",
+  "https://news.ycombinator.com/item?id=50759568",
+  "https://news.ycombinator.com/item?id=50759957",
+  "https://news.ycombinator.com/item?id=50760520",
+  "https://news.ycombinator.com/item?id=50760716",
+  "https://news.ycombinator.com/item?id=50761388",
+  "https://news.ycombinator.com/item?id=50762368",
+  "https://news.ycombinator.com/item?id=50762554",
+  "https://news.ycombinator.com/item?id=50762585"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -542,7 +563,16 @@
   "https://www.zataz.com/?p=48804",
   "https://www.zataz.com/?p=48807",
   "https://www.zataz.com/?p=48810",
-  "https://www.zataz.com/?p=48813"
+  "https://www.zataz.com/?p=48813",
+  "https://www.zataz.com/?p=48816",
+  "https://www.zataz.com/?p=48822",
+  "https://www.zataz.com/?p=48826",
+  "https://www.zataz.com/?p=48832",
+  "https://www.zataz.com/?p=48839",
+  "https://www.zataz.com/?p=48855",
+  "https://www.zataz.com/?p=48859",
+  "https://www.zataz.com/?p=48864",
+  "https://www.zataz.com/?p=48867"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -815,7 +845,13 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1656/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1654/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1653/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1679/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

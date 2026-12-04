@@ -74,7 +74,9 @@
   "https://korben.info/hakios-ios-android-poco.html",
   "https://korben.info/operateur-phishing-infecte-son-propre-pc.html",
   "https://korben.info/peertube-v9.html",
-  "https://korben.info/invisispeech-puce-dentaire-ia.html"
+  "https://korben.info/invisispeech-puce-dentaire-ia.html",
+  "https://korben.info/wireshark-5-capture-processus.html",
+  "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -241,7 +243,10 @@
   "https://windows.developpez.com/actu/389737/Le-responsable-de-Windows-affirme-que-la-priorite-immediate-est-d-ameliorer-le-systeme-d-exploitation-que-les-utilisateurs-utilisent-deja-et-de-travailler-sur-la-qualite-les-performances-et-la-fiabilite/",
   "https://rust.developpez.com/actu/389738/Laravel-Rust-est-actuellement-en-version-beta-et-propose-des-fonctionnalites-telles-que-le-routage-la-validation-typee-les-modeles-les-files-d-attente-les-workflows-durables-le-tout-en-langage-Rust/",
   "https://emploi.developpez.com/actu/389739/Le-senateur-US-Bernie-Sanders-estime-que-l-IA-aggrave-les-perspectives-d-emploi-des-jeunes-diplomes-alors-que-le-taux-de-sous-emploi-des-diplomes-universitaires-US-atteint-42-5-pourcent-son-pic-depuis-2020/",
-  "https://intelligence-artificielle.developpez.com/actu/389757/Les-geants-de-la-tech-et-la-NSA-appellent-a-refondre-le-chiffrement-apres-des-decouvertes-non-divulguees-liees-a-l-IA-les-chercheurs-ayant-laisse-a-l-industrie-le-temps-d-agir/"
+  "https://intelligence-artificielle.developpez.com/actu/389757/Les-geants-de-la-tech-et-la-NSA-appellent-a-refondre-le-chiffrement-apres-des-decouvertes-non-divulguees-liees-a-l-IA-les-chercheurs-ayant-laisse-a-l-industrie-le-temps-d-agir/",
+  "https://intelligence-artificielle.developpez.com/actu/389762/NVIDIA-devoile-Kyber-Galaxy-un-systeme-de-calcul-IA-orbital-developpe-en-partenariat-avec-SpaceX-en-vue-de-son-integration-dans-les-satellites-de-centres-de-donnees-Starmind-prevus-par-l-entreprise/",
+  "https://droit.developpez.com/actu/389768/Microsoft-poursuivi-en-justice-par-des-familles-excedees-par-le-bruit-incessant-et-les-grincements-aigus-provenant-d-un-centre-de-donnees-les-datacenters-opposent-ecologistes-et-partisans-de-l-innovation/",
+  "https://cloud-computing.developpez.com/actu/389770/L-Iran-menace-d-attaquer-les-centres-de-donnees-d-IA-des-Etats-Unis-des-internautes-americains-n-y-voient-aucun-inconvenient-et-suggerent-des-cibles-au-Texas-en-Arizona-dans-l-Ohio-et-en-Louisiane/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -500,7 +505,27 @@
   "https://news.ycombinator.com/item?id=50698717",
   "https://news.ycombinator.com/item?id=50705804",
   "https://news.ycombinator.com/item?id=50730738",
-  "https://news.ycombinator.com/item?id=50739205"
+  "https://news.ycombinator.com/item?id=50739205",
+  "https://news.ycombinator.com/item?id=50706368",
+  "https://news.ycombinator.com/item?id=50713045",
+  "https://news.ycombinator.com/item?id=50736151",
+  "https://news.ycombinator.com/item?id=50736311",
+  "https://news.ycombinator.com/item?id=50744609",
+  "https://news.ycombinator.com/item?id=50747624",
+  "https://news.ycombinator.com/item?id=50748168",
+  "https://news.ycombinator.com/item?id=50748433",
+  "https://news.ycombinator.com/item?id=50749139",
+  "https://news.ycombinator.com/item?id=50749376",
+  "https://news.ycombinator.com/item?id=50750276",
+  "https://news.ycombinator.com/item?id=50750293",
+  "https://news.ycombinator.com/item?id=50751763",
+  "https://news.ycombinator.com/item?id=50751970",
+  "https://news.ycombinator.com/item?id=50752861",
+  "https://news.ycombinator.com/item?id=50753804",
+  "https://news.ycombinator.com/item?id=50754860",
+  "https://news.ycombinator.com/item?id=50755448",
+  "https://news.ycombinator.com/item?id=50756365",
+  "https://news.ycombinator.com/item?id=50756729"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -512,7 +537,12 @@
   "https://www.zataz.com/?p=48736",
   "https://www.zataz.com/?p=48742",
   "https://www.zataz.com/?p=48750",
-  "https://www.zataz.com/?p=48758"
+  "https://www.zataz.com/?p=48758",
+  "https://www.zataz.com/?p=48799",
+  "https://www.zataz.com/?p=48804",
+  "https://www.zataz.com/?p=48807",
+  "https://www.zataz.com/?p=48810",
+  "https://www.zataz.com/?p=48813"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",

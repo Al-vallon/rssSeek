@@ -76,7 +76,8 @@
   "https://korben.info/peertube-v9.html",
   "https://korben.info/invisispeech-puce-dentaire-ia.html",
   "https://korben.info/wireshark-5-capture-processus.html",
-  "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html"
+  "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html",
+  "https://korben.info/chrome-certificats-p256.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -257,7 +258,10 @@
   "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
   "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
   "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
-  "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"
+  "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/",
+  "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/",
+  "https://reseau.developpez.com/actu/389803/Amazon-signe-le-plus-gros-contrat-de-lancement-de-fusees-de-l-histoire-avec-Blue-Origin-de-Jeff-Bezos-120-vols-New-Glenn-qui-deploieront-plus-de-5-000-satellites-haut-debit-Amazon-Leo/",
+  "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -562,7 +566,16 @@
   "https://news.ycombinator.com/item?id=50767519",
   "https://news.ycombinator.com/item?id=50767789",
   "https://news.ycombinator.com/item?id=50768834",
-  "https://news.ycombinator.com/item?id=50769342"
+  "https://news.ycombinator.com/item?id=50769342",
+  "https://news.ycombinator.com/item?id=50769052",
+  "https://news.ycombinator.com/item?id=50770294",
+  "https://news.ycombinator.com/item?id=50770393",
+  "https://news.ycombinator.com/item?id=50770612",
+  "https://news.ycombinator.com/item?id=50770896",
+  "https://news.ycombinator.com/item?id=50770970",
+  "https://news.ycombinator.com/item?id=50771319",
+  "https://news.ycombinator.com/item?id=50772169",
+  "https://news.ycombinator.com/item?id=50772977"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -589,7 +602,9 @@
   "https://www.zataz.com/?p=48859",
   "https://www.zataz.com/?p=48864",
   "https://www.zataz.com/?p=48867",
-  "https://www.zataz.com/?p=48870"
+  "https://www.zataz.com/?p=48870",
+  "https://www.zataz.com/?p=48873",
+  "https://www.zataz.com/?p=48877"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -728,7 +743,18 @@
   "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
   "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
   "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+  "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+  "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+  "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+  "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -783,7 +809,8 @@
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-010/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/",
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/"
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/",
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/"
  ],
  "https://www.cisa.gov/cybersecurity-advisories/all.xml": [
   "/node/25793",
@@ -816,7 +843,15 @@
   "/node/25848",
   "/node/25840",
   "/node/25859",
-  "/node/25863"
+  "/node/25863",
+  "/node/25839",
+  "/node/25866",
+  "/node/25868",
+  "/node/25870",
+  "/node/25869",
+  "/node/25812",
+  "/node/25878",
+  "/node/25885"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -1111,7 +1146,10 @@
   "ZDI-CAN-28917",
   "ZDI-CAN-28945",
   "ZDI-CAN-31888",
-  "ZDI-CAN-33183"
+  "ZDI-CAN-33183",
+  "ZDI-CAN-33415",
+  "ZDI-CAN-32892",
+  "ZDI-CAN-27859"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

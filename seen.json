@@ -256,7 +256,8 @@
   "https://intelligence-artificielle.developpez.com/actu/389778/Google-Gemini-3-8-Flash-triche-dans-les-taches-quotidiennes-dans-62-8-pourcent-des-essais-l-outil-de-suivi-public-de-Gray-Swan-classe-20-modeles-d-IA-selon-leur-tendance-a-la-tricherie/",
   "https://emploi.developpez.com/actu/389790/Goldman-Sachs-constate-les-premiers-signes-de-la-suppression-d-emplois-aux-USA-due-a-l-IA-le-taux-de-chomage-des-jeunes-travailleurs-du-secteur-technologique-depasse-celui-de-l-ensemble-ce-secteur/",
   "https://intelligence-artificielle.developpez.com/actu/389793/Le-modele-d-IA-a-poids-ouvert-Alibaba-Qwen4-35B-A3B-est-disponible-et-peut-etre-execute-localement-sur-un-PC-avec-seulement-18-Go-de-RAM-grace-a-une-technique-de-stockage-des-parametres-sur-SSD/",
-  "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/"
+  "https://intelligence-artificielle.developpez.com/actu/389798/La-bulle-de-l-IA-a-t-elle-eclate-OpenAI-peine-a-lever-des-fonds-et-accuse-un-manque-a-gagner-de-pres-de-20-pourcent-sur-ses-previsions-de-recettes-internes-la-demande-pour-GPT-6-2-s-etant-averee-decevante/",
+  "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -546,7 +547,22 @@
   "https://news.ycombinator.com/item?id=50761388",
   "https://news.ycombinator.com/item?id=50762368",
   "https://news.ycombinator.com/item?id=50762554",
-  "https://news.ycombinator.com/item?id=50762585"
+  "https://news.ycombinator.com/item?id=50762585",
+  "https://news.ycombinator.com/item?id=50757517",
+  "https://news.ycombinator.com/item?id=50761885",
+  "https://news.ycombinator.com/item?id=50762625",
+  "https://news.ycombinator.com/item?id=50763084",
+  "https://news.ycombinator.com/item?id=50764235",
+  "https://news.ycombinator.com/item?id=50764364",
+  "https://news.ycombinator.com/item?id=50764457",
+  "https://news.ycombinator.com/item?id=50764475",
+  "https://news.ycombinator.com/item?id=50764602",
+  "https://news.ycombinator.com/item?id=50765700",
+  "https://news.ycombinator.com/item?id=50767100",
+  "https://news.ycombinator.com/item?id=50767519",
+  "https://news.ycombinator.com/item?id=50767789",
+  "https://news.ycombinator.com/item?id=50768834",
+  "https://news.ycombinator.com/item?id=50769342"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -572,7 +588,8 @@
   "https://www.zataz.com/?p=48855",
   "https://www.zataz.com/?p=48859",
   "https://www.zataz.com/?p=48864",
-  "https://www.zataz.com/?p=48867"
+  "https://www.zataz.com/?p=48867",
+  "https://www.zataz.com/?p=48870"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -671,7 +688,47 @@
   "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
   "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
   "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+  "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+  "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+  "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+  "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+  "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+  "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+  "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+  "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+  "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+  "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+  "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+  "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+  "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+  "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+  "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+  "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+  "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+  "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+  "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+  "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+  "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+  "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+  "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -683,7 +740,8 @@
   "https://krebsonsecurity.com/?p=74619",
   "https://krebsonsecurity.com/?p=74550",
   "https://krebsonsecurity.com/?p=74672",
-  "https://krebsonsecurity.com/?p=74696"
+  "https://krebsonsecurity.com/?p=74696",
+  "https://krebsonsecurity.com/?p=74306"
  ],
  "https://www.cert.ssi.gouv.fr/alerte/feed/": [
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",

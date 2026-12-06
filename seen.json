@@ -575,7 +575,16 @@
   "https://news.ycombinator.com/item?id=50770970",
   "https://news.ycombinator.com/item?id=50771319",
   "https://news.ycombinator.com/item?id=50772169",
-  "https://news.ycombinator.com/item?id=50772977"
+  "https://news.ycombinator.com/item?id=50772977",
+  "https://news.ycombinator.com/item?id=50773224",
+  "https://news.ycombinator.com/item?id=50774578",
+  "https://news.ycombinator.com/item?id=50775641",
+  "https://news.ycombinator.com/item?id=50775795",
+  "https://news.ycombinator.com/item?id=50776787",
+  "https://news.ycombinator.com/item?id=50777628",
+  "https://news.ycombinator.com/item?id=50777949",
+  "https://news.ycombinator.com/item?id=50778049",
+  "https://news.ycombinator.com/item?id=50778105"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -754,7 +763,9 @@
   "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
   "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
   "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -944,7 +955,13 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1677/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1676/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1675/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1674/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1673/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",
@@ -1149,7 +1166,26 @@
   "ZDI-CAN-33183",
   "ZDI-CAN-33415",
   "ZDI-CAN-32892",
-  "ZDI-CAN-27859"
+  "ZDI-CAN-27859",
+  "ZDI-CAN-28898",
+  "ZDI-CAN-33991",
+  "ZDI-CAN-31308",
+  "ZDI-CAN-36374",
+  "ZDI-CAN-28625",
+  "ZDI-CAN-27906",
+  "ZDI-CAN-28568",
+  "ZDI-CAN-28931",
+  "ZDI-CAN-28930",
+  "ZDI-CAN-31561",
+  "ZDI-CAN-29454",
+  "ZDI-CAN-31151",
+  "ZDI-CAN-36841",
+  "ZDI-CAN-30609",
+  "ZDI-CAN-31152",
+  "ZDI-CAN-31053",
+  "ZDI-CAN-31076",
+  "ZDI-CAN-35961",
+  "ZDI-CAN-35324"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",
@@ -1801,7 +1837,8 @@
   "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-013/",
   "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
   "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2015-ACT-006/",
-  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2014-ACT-004/"
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2014-ACT-004/",
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/"
  ],
  "https://www.cert.ssi.gouv.fr/cti/feed/": [
   "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/",
@@ -1877,7 +1914,12 @@
   "https://www.ncsc.gov.uk/news/ncsc-scheme-help-critical-organisations-test-their-cyber-defences",
   "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board",
   "https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc",
-  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
+  "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+  "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+  "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+  "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4421",
@@ -2178,7 +2220,10 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2799",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2906",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3044",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2682",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2850",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2923"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-96855",

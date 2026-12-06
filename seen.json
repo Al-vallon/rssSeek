@@ -77,7 +77,10 @@
   "https://korben.info/invisispeech-puce-dentaire-ia.html",
   "https://korben.info/wireshark-5-capture-processus.html",
   "https://korben.info/chiffrement-post-quantique-nsa-ia-ml-kem.html",
-  "https://korben.info/chrome-certificats-p256.html"
+  "https://korben.info/chrome-certificats-p256.html",
+  "https://korben.info/left-4-dead-2-code-source-fuite.html",
+  "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html",
+  "https://korben.info/opend2k-dune-2000.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -584,7 +587,18 @@
   "https://news.ycombinator.com/item?id=50777628",
   "https://news.ycombinator.com/item?id=50777949",
   "https://news.ycombinator.com/item?id=50778049",
-  "https://news.ycombinator.com/item?id=50778105"
+  "https://news.ycombinator.com/item?id=50778105",
+  "https://news.ycombinator.com/item?id=50722008",
+  "https://news.ycombinator.com/item?id=50761662",
+  "https://news.ycombinator.com/item?id=50776982",
+  "https://news.ycombinator.com/item?id=50777765",
+  "https://news.ycombinator.com/item?id=50778976",
+  "https://news.ycombinator.com/item?id=50779419",
+  "https://news.ycombinator.com/item?id=50779630",
+  "https://news.ycombinator.com/item?id=50780145",
+  "https://news.ycombinator.com/item?id=50780204",
+  "https://news.ycombinator.com/item?id=50780836",
+  "https://news.ycombinator.com/item?id=50781297"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -2223,7 +2237,23 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2682",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2850",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2923"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2923",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2980",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3042",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3039",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3094",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3159",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3334",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3498",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3534",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3583",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3626",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3654",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3738",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3785",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3830",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3857",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3904"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-96855",

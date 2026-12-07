@@ -608,7 +608,14 @@
   "https://news.ycombinator.com/item?id=50784883",
   "https://news.ycombinator.com/item?id=50785014",
   "https://news.ycombinator.com/item?id=50785772",
-  "https://news.ycombinator.com/item?id=50787332"
+  "https://news.ycombinator.com/item?id=50787332",
+  "https://news.ycombinator.com/item?id=50787397",
+  "https://news.ycombinator.com/item?id=50788025",
+  "https://news.ycombinator.com/item?id=50788570",
+  "https://news.ycombinator.com/item?id=50788769",
+  "https://news.ycombinator.com/item?id=50789142",
+  "https://news.ycombinator.com/item?id=50790089",
+  "https://news.ycombinator.com/item?id=50790743"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -789,7 +796,9 @@
   "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
   "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
   "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -2283,7 +2292,28 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4981",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4356",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4834"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4834",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4932",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1827",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4982",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4983",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4984",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4523",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4945",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4966",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4920",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0622",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1123",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2351",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0333",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0566",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3586",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1072",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1338",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1433",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1813",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2031"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-96855",

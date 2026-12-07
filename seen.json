@@ -80,7 +80,12 @@
   "https://korben.info/chrome-certificats-p256.html",
   "https://korben.info/left-4-dead-2-code-source-fuite.html",
   "https://korben.info/routeur-5g-occasion-porte-derobee-tailscale.html",
-  "https://korben.info/opend2k-dune-2000.html"
+  "https://korben.info/opend2k-dune-2000.html",
+  "https://korben.info/zimbra-failles-boites-mail.html",
+  "https://korben.info/hisense-vidaa-acr-nexxen.html",
+  "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html",
+  "https://korben.info/exchange-zero-day-owa-mitigation.html",
+  "https://korben.info/pentium-pro-fpga-z86.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -264,7 +269,17 @@
   "https://javascript.developpez.com/actu/389797/La-version-16-5-de-Next-js-le-celebre-framework-React-arrive-avec-des-builds-Turbopack-nettement-plus-rapides-et-une-prise-en-charge-experimentale-de-Go-se-distinguant-par-des-gains-de-performances/",
   "https://droit.developpez.com/actu/389802/Jensen-Huang-a-menti-au-Congres-et-devrait-etre-poursuivi-apres-que-des-processeurs-Nvidia-de-pointe-sont-parvenus-a-des-acheteurs-chinois-malgre-les-restrictions-selon-Elizabeth-Warren/",
   "https://reseau.developpez.com/actu/389803/Amazon-signe-le-plus-gros-contrat-de-lancement-de-fusees-de-l-histoire-avec-Blue-Origin-de-Jeff-Bezos-120-vols-New-Glenn-qui-deploieront-plus-de-5-000-satellites-haut-debit-Amazon-Leo/",
-  "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/"
+  "https://securite.developpez.com/actu/389804/Un-developpeur-japonais-cree-un-site-web-deliberement-vulnerable-contenant-600-millions-d-enregistrements-generes-par-IA-pour-duper-les-pirates-et-rendre-les-donnees-reellement-volees-sans-valeur/",
+  "https://hardware.developpez.com/actu/389814/Le-president-Donald-Trump-aurait-initialement-exige-50-pourcent-des-ventes-de-puces-de-Nvidia-en-Chine-selon-Jensen-Huang-et-serait-implique-dans-la-vente-illegale-de-puces-d-IA-a-la-Chine/",
+  "https://sgbd.developpez.com/actu/389815/SQLite-3-54-1-sera-la-derniere-version-ecrite-a-100-pourcent-par-des-humains-selon-son-createur-qui-annonce-l-integration-de-l-IA-dans-le-processus-de-developpenent-suite-a-une-explosion-des-rapports-de-bogue/",
+  "https://hardware.developpez.com/actu/389817/Jensen-Huang-PDG-de-Nvidia-a-repondu-Je-ne-m-en-souviens-pas-a-138-reprises-et-Je-ne-sais-pas-a-122-reprises-lors-d-une-audition-a-huis-clos-devant-deux-commissions-du-Congres/",
+  "https://cloud-computing.developpez.com/actu/389818/-Autoriser-SpaceX-a-lancer-un-million-de-satellites-menace-notre-environnement-et-notre-securite-selon-des-experts-qui-mettent-en-garde-contre-l-impact-desastreux-sur-la-couche-d-ozone-et-l-astronomie/",
+  "https://hardware.developpez.com/actu/389820/Des-entreprises-russes-obtiennent-pour-108-millions-de-produits-Nvidia-malgre-les-sanctions-occidentales-les-puces-d-IA-de-Nvidia-propulsant-les-missiles-de-croisiere-furtifs-russes/",
+  "https://intelligence-artificielle.developpez.com/actu/389827/Les-marches-reculent-apres-une-vague-de-ventes-dans-la-tech-liee-aux-objectifs-de-chiffre-d-affaires-manques-par-OpenAI-en-Q4-la-bulle-IA-etant-jugee-pire-que-celle-d-Internet-a-la-fin-des-annees-1990/",
+  "https://intelligence-artificielle.developpez.com/actu/389828/La-tentative-de-Donald-Trump-d-imposer-la-terminologie-Super-Intelligence-a-la-place-de-intelligence-artificielle-a-declenche-une-ruee-vers-l-or-sur-le-nom-de-domaine-si-attribue-a-la-Slovenie/",
+  "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/",
+  "https://intelligence-artificielle.developpez.com/actu/389839/Les-laboratoires-d-IA-comme-OpenAI-et-Anthropic-pourraient-detenir-des-decouvertes-susceptibles-de-fragiliser-les-systemes-de-chiffrement-actuels-selon-le-chercheur-en-informatique-theorique-Scott-Aaronson/",
+  "https://securite.developpez.com/actu/389843/Un-chercheur-revele-que-les-TV-connectes-Hisense-enregistrent-ce-que-vous-regardez-toutes-les-2-7-s-qu-il-s-agisse-de-jeux-PS5-ou-de-Google-TV-et-ce-meme-lorsque-les-pubs-personnalisees-sont-desactivees/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -289,7 +304,8 @@
   "https://github.blog/art-of-play-in-the-age-of-ai",
   "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code"
+  "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+  "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -615,7 +631,18 @@
   "https://news.ycombinator.com/item?id=50788769",
   "https://news.ycombinator.com/item?id=50789142",
   "https://news.ycombinator.com/item?id=50790089",
-  "https://news.ycombinator.com/item?id=50790743"
+  "https://news.ycombinator.com/item?id=50790743",
+  "https://news.ycombinator.com/item?id=50792816",
+  "https://news.ycombinator.com/item?id=50792971",
+  "https://news.ycombinator.com/item?id=50793627",
+  "https://news.ycombinator.com/item?id=50793983",
+  "https://news.ycombinator.com/item?id=50794287",
+  "https://news.ycombinator.com/item?id=50794739",
+  "https://news.ycombinator.com/item?id=50795676",
+  "https://news.ycombinator.com/item?id=50797207",
+  "https://news.ycombinator.com/item?id=50797321",
+  "https://news.ycombinator.com/item?id=50797510",
+  "https://news.ycombinator.com/item?id=50798828"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -644,7 +671,10 @@
   "https://www.zataz.com/?p=48867",
   "https://www.zataz.com/?p=48870",
   "https://www.zataz.com/?p=48873",
-  "https://www.zataz.com/?p=48877"
+  "https://www.zataz.com/?p=48877",
+  "https://www.zataz.com/?p=48893",
+  "https://www.zataz.com/?p=48897",
+  "https://www.zataz.com/?p=48910"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -798,7 +828,9 @@
   "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
   "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -994,7 +1026,11 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1672/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1671/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1670/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1669/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",
@@ -1218,7 +1254,8 @@
   "ZDI-CAN-31053",
   "ZDI-CAN-31076",
   "ZDI-CAN-35961",
-  "ZDI-CAN-35324"
+  "ZDI-CAN-35324",
+  "ZDI-CAN-24013"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

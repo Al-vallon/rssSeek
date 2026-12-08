@@ -85,7 +85,13 @@
   "https://korben.info/hisense-vidaa-acr-nexxen.html",
   "https://korben.info/vino-pilote-displaylink-rust-synaptics-brevets.html",
   "https://korben.info/exchange-zero-day-owa-mitigation.html",
-  "https://korben.info/pentium-pro-fpga-z86.html"
+  "https://korben.info/pentium-pro-fpga-z86.html",
+  "https://korben.info/teamviewer-faille-critique-cvss-10.html",
+  "https://korben.info/macursor-curseurs-mac.html",
+  "https://korben.info/zero-breach-toolkit.html",
+  "https://korben.info/raspberry-pi-5-suspend-to-ram.html",
+  "https://korben.info/openeurollm-prelude-9b.html",
+  "https://korben.info/2fauth.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -279,7 +285,11 @@
   "https://intelligence-artificielle.developpez.com/actu/389828/La-tentative-de-Donald-Trump-d-imposer-la-terminologie-Super-Intelligence-a-la-place-de-intelligence-artificielle-a-declenche-une-ruee-vers-l-or-sur-le-nom-de-domaine-si-attribue-a-la-Slovenie/",
   "https://hardware.developpez.com/actu/389831/-Incroyable-les-legislateurs-remettent-en-cause-les-declarations-de-Jensen-Huang-devant-le-Congres-en-raison-de-contradictions-de-mensonges-presumes-et-de-ses-liens-obscurs-avec-Donald-Trump/",
   "https://intelligence-artificielle.developpez.com/actu/389839/Les-laboratoires-d-IA-comme-OpenAI-et-Anthropic-pourraient-detenir-des-decouvertes-susceptibles-de-fragiliser-les-systemes-de-chiffrement-actuels-selon-le-chercheur-en-informatique-theorique-Scott-Aaronson/",
-  "https://securite.developpez.com/actu/389843/Un-chercheur-revele-que-les-TV-connectes-Hisense-enregistrent-ce-que-vous-regardez-toutes-les-2-7-s-qu-il-s-agisse-de-jeux-PS5-ou-de-Google-TV-et-ce-meme-lorsque-les-pubs-personnalisees-sont-desactivees/"
+  "https://securite.developpez.com/actu/389843/Un-chercheur-revele-que-les-TV-connectes-Hisense-enregistrent-ce-que-vous-regardez-toutes-les-2-7-s-qu-il-s-agisse-de-jeux-PS5-ou-de-Google-TV-et-ce-meme-lorsque-les-pubs-personnalisees-sont-desactivees/",
+  "https://visualstudio.developpez.com/actu/389838/Microsoft-publie-Visual-Studio-Code-1-149-avec-un-defilement-plus-fluide-une-coloration-syntaxique-plus-rapide-et-plus-legere-et-l-apercu-des-documents-PDF-directement-dans-VS-Code/",
+  "https://intelligence-artificielle.developpez.com/actu/389854/Google-double-les-tarifs-de-ses-API-pour-les-modeles-de-codage-Gemini-et-amorce-un-tournant-technologique-et-economique-majeur-dans-l-industrie-de-l-intelligence-artificielle/",
+  "https://intelligence-artificielle.developpez.com/actu/389858/Les-pros-de-la-Tech-affirment-que-l-IA-est-synonyme-de-plus-de-travail-et-de-plus-de-stress-selon-un-rapport-et-des-avis-de-developpeurs-le-temps-gagne-sans-ecrire-du-code-est-perdu-pour-corriger-l-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/389861/Un-accord-secret-conclu-entre-Nvidia-et-les-autorites-de-regulation-de-Pekin-aurait-permis-aux-laboratoires-d-IA-chinois-de-rattraper-leur-retard-le-Congres-scrute-desormais-cet-arrangement/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -642,7 +652,17 @@
   "https://news.ycombinator.com/item?id=50797207",
   "https://news.ycombinator.com/item?id=50797321",
   "https://news.ycombinator.com/item?id=50797510",
-  "https://news.ycombinator.com/item?id=50798828"
+  "https://news.ycombinator.com/item?id=50798828",
+  "https://news.ycombinator.com/item?id=50796504",
+  "https://news.ycombinator.com/item?id=50797973",
+  "https://news.ycombinator.com/item?id=50799160",
+  "https://news.ycombinator.com/item?id=50799662",
+  "https://news.ycombinator.com/item?id=50800677",
+  "https://news.ycombinator.com/item?id=50800830",
+  "https://news.ycombinator.com/item?id=50802204",
+  "https://news.ycombinator.com/item?id=50803168",
+  "https://news.ycombinator.com/item?id=50803268",
+  "https://news.ycombinator.com/item?id=50805617"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -674,7 +694,17 @@
   "https://www.zataz.com/?p=48877",
   "https://www.zataz.com/?p=48893",
   "https://www.zataz.com/?p=48897",
-  "https://www.zataz.com/?p=48910"
+  "https://www.zataz.com/?p=48910",
+  "https://www.zataz.com/?p=48916",
+  "https://www.zataz.com/?p=48919",
+  "https://www.zataz.com/?p=48922",
+  "https://www.zataz.com/?p=48928",
+  "https://www.zataz.com/?p=48934",
+  "https://www.zataz.com/?p=48939",
+  "https://www.zataz.com/?p=48942",
+  "https://www.zataz.com/?p=48945",
+  "https://www.zataz.com/?p=48948",
+  "https://www.zataz.com/?p=48951"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",

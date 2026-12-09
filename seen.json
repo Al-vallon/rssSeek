@@ -92,7 +92,9 @@
   "https://korben.info/raspberry-pi-5-suspend-to-ram.html",
   "https://korben.info/openeurollm-prelude-9b.html",
   "https://korben.info/2fauth.html",
-  "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html"
+  "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html",
+  "https://korben.info/firefox-vpn-gratuit-ios.html",
+  "https://korben.info/nfs3-hot-pursuit-recompile-natif.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -303,7 +305,10 @@
   "https://droit.developpez.com/actu/389872/Donald-Trump-a-secretement-utilise-les-300-millions-issus-de-l-accord-avec-TikTok-pour-financer-une-salle-de-bal-et-un-arc-de-triomphe-tres-controverses-il-fait-face-a-une-levee-de-boucliers-au-Congres/",
   "https://intelligence-artificielle.developpez.com/actu/389877/Le-createur-de-l-outil-de-de-censure-de-l-IA-Heretic-a-ete-retrouve-mort-son-outil-automatisait-la-methode-d-abliteration-pour-supprimer-les-garde-fous-des-LLM-et-autoriser-les-prompts-sensibles/",
   "https://intelligence-artificielle.developpez.com/actu/389891/La-bulle-de-l-IA-repose-sur-un-vaste-systeme-de-financements-circulaires-dont-l-opacite-et-l-ampleur-croissante-suscitent-l-inquietude-des-institutions-financieres-L-argent-quitte-Nvidia-pour-y-revenir/",
-  "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/"
+  "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/",
+  "https://hardware.developpez.com/actu/389905/Des-documents-divulgues-etablissent-un-lien-entre-les-puces-Nvidia-et-le-programme-d-armement-nucleaire-de-Poutine-alors-que-la-Russie-fait-partie-des-pays-sous-le-coup-de-sanctions-technologiques-par-les-USA/",
+  "https://intelligence-artificielle.developpez.com/actu/389907/Les-eleves-perdent-leur-motivation-lorsque-les-enseignants-ont-recours-a-l-IA-d-apres-une-etude-qui-souligne-que-les-enseignants-risquent-de-perdre-leur-style-personnel-s-ils-s-appuient-trop-sur-l-IA/",
+  "https://hardware.developpez.com/actu/389908/Les-coulisses-de-l-accord-secret-entre-Nvidia-et-Pekin-qui-a-permis-aux-laboratoires-d-IA-chinois-de-contourner-le-bridage-des-puces-H800-a-l-aide-d-un-reseau-informatique-ultrarapide-base-en-Israel/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -689,7 +694,17 @@
   "https://news.ycombinator.com/item?id=50810966",
   "https://news.ycombinator.com/item?id=50811152",
   "https://news.ycombinator.com/item?id=50813095",
-  "https://news.ycombinator.com/item?id=50814491"
+  "https://news.ycombinator.com/item?id=50814491",
+  "https://news.ycombinator.com/item?id=50745221",
+  "https://news.ycombinator.com/item?id=50773150",
+  "https://news.ycombinator.com/item?id=50800730",
+  "https://news.ycombinator.com/item?id=50804628",
+  "https://news.ycombinator.com/item?id=50810109",
+  "https://news.ycombinator.com/item?id=50811208",
+  "https://news.ycombinator.com/item?id=50812260",
+  "https://news.ycombinator.com/item?id=50813672",
+  "https://news.ycombinator.com/item?id=50814250",
+  "https://news.ycombinator.com/item?id=50818064"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -895,7 +910,17 @@
   "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
   "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
   "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-  "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+  "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+  "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+  "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+  "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+  "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+  "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+  "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+  "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+  "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -908,7 +933,8 @@
   "https://krebsonsecurity.com/?p=74550",
   "https://krebsonsecurity.com/?p=74672",
   "https://krebsonsecurity.com/?p=74696",
-  "https://krebsonsecurity.com/?p=74306"
+  "https://krebsonsecurity.com/?p=74306",
+  "https://krebsonsecurity.com/?p=74762"
  ],
  "https://www.cert.ssi.gouv.fr/alerte/feed/": [
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
@@ -951,7 +977,8 @@
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-009/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/",
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/"
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/"
  ],
  "https://www.cisa.gov/cybersecurity-advisories/all.xml": [
   "/node/25793",
@@ -992,7 +1019,17 @@
   "/node/25869",
   "/node/25812",
   "/node/25878",
-  "/node/25885"
+  "/node/25885",
+  "/node/25887",
+  "/node/25895",
+  "/node/25898",
+  "/node/25893",
+  "/node/25896",
+  "/node/25890",
+  "/node/25894",
+  "/node/25892",
+  "/node/25891",
+  "/node/25897"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",

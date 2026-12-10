@@ -96,7 +96,16 @@
   "https://korben.info/firefox-vpn-gratuit-ios.html",
   "https://korben.info/nfs3-hot-pursuit-recompile-natif.html",
   "https://korben.info/fritz-box-4690-test.html",
-  "https://korben.info/live-mesh-map-meshtastic-meshcore.html"
+  "https://korben.info/live-mesh-map-meshtastic-meshcore.html",
+  "https://korben.info/routeur-maison-wifi-7-xdp.html",
+  "https://korben.info/windows-subsystem-for-macos.html",
+  "https://korben.info/novatlas-gps-volvo-carte-2026.html",
+  "https://korben.info/ibou-moteur-recherche-ouvert-test.html",
+  "https://korben.info/claude-profils-publics-explore-artefacts.html",
+  "https://korben.info/bo2-mac-black-ops-2-apple-silicon.html",
+  "https://korben.info/trojan-simulator-subseven-netbus-navigateur.html",
+  "https://korben.info/cloudflare-1111-belgique.html",
+  "https://korben.info/extension-firefox-actualites-korben-nouvel-onglet.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -322,7 +331,22 @@
   "https://droit.developpez.com/actu/389913/Le-New-York-Times-poursuit-SpaceXAI-d-Elon-Musk-pour-avoir-entraine-Grok-sur-ses-oeuvres-protegees-par-le-droit-d-auteur-reclamant-des-milliards-l-IA-Grok-reprend-mot-pour-mot-les-articles-du-Times/",
   "https://intelligence-artificielle.developpez.com/actu/389932/La-CIA-partage-des-renseignements-economiques-confidentiels-avec-les-principales-entreprises-d-IA-pour-preserver-l-avance-des-USA-dans-les-technologies-essentielles-a-la-securite-nationale/",
   "https://intelligence-artificielle.developpez.com/actu/389937/ChatGPT-a-declare-a-l-auteure-de-la-fusillade-de-l-ecole-de-Tumbler-Ridge-au-Canada-qu-elle-serait-veneree-si-elle-tuait-suffisamment-de-personnes-selon-une-plainte/",
-  "https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/"
+  "https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/",
+  "https://jetbrains.developpez.com/actu/389939/Spring-AI-Agent-pour-Java-et-Kotlin-est-disponible-un-nouveau-projet-experimental-visant-a-creer-des-agents-d-IA-representant-la-prochaine-etape-du-partenariat-entre-JetBrains-et-Spring/",
+  "https://intelligence-artificielle.developpez.com/actu/389947/GitHub-lance-Copilot-Fusion-un-agent-de-codage-a-un-tiers-du-cout-qui-selectionne-les-modeles-le-flux-de-travail-et-l-effort-de-raisonnement-pour-chaque-etape-d-une-tache-de-codage-automatisee/",
+  "https://intelligence-artificielle.developpez.com/actu/389948/Muse-l-agent-d-IA-personnel-de-Meta-concu-pour-accomplir-des-taches-concretes-du-quotidien-pour-le-compte-des-utilisateurs-est-desormais-disponible-dans-toute-l-UE/",
+  "https://intelligence-artificielle.developpez.com/actu/389949/Google-deploie-a-l-echelle-mondiale-Gemini-agent-une-IA-axee-sur-le-travail-capable-d-accomplir-des-taches-dans-Google-Workspace-et-d-autres-services-connectes-comme-Slack/",
+  "https://hardware.developpez.com/actu/389950/Nvidia-reduit-le-salaire-de-Jensen-Huang-a-1-et-fait-etat-d-enquetes-plus-larges-avertissant-sur-le-risque-de-se-voir-infliger-de-lourdes-sanctions-pour-d-eventuelles-violations-de-la-legislation/",
+  "https://quantique.developpez.com/actu/389951/13-ordinateurs-quantiques-sont-susceptibles-de-dechiffrer-une-cle-privee-bitcoin-en-21-secondes-d-apres-un-avis-de-Google-qui-parait-dans-un-contexte-de-recherche-d-applis-commerciales-pour-cette-technologie/",
+  "https://intelligence-artificielle.developpez.com/actu/389953/Poutine-souhaite-creer-une-IA-impregnee-des-valeurs-traditionnelles-russes-Ce-ne-sera-pas-une-mince-affaire-compte-tenu-de-la-difficulte-a-traduire-de-tels-concepts-en-regles-binaires-pour-un-algorithme/",
+  "https://droit.developpez.com/actu/389955/France-un-projet-de-loi-prevoit-jusqu-a-cinq-ans-de-prison-pour-les-utilisateurs-de-Monero-et-de-services-de-mixage-de-cryptomonnaies/",
+  "https://linux.developpez.com/actu/389957/La-Fondation-Linux-lance-la-fondation-Space-Grade-Linux-afin-de-promouvoir-les-logiciels-open-source-destines-aux-systemes-spatiaux-et-de-gerer-la-distribution-Linux-Space-Grade-Linux/",
+  "https://intelligence-artificielle.developpez.com/actu/389958/-L-IA-m-a-fait-abandonner-ma-carriere-rapporte-un-developpeur-front-end-qui-se-plaint-de-ce-que-cette-technologie-a-tue-le-plaisir-originel-qui-decoulait-de-la-programmation-manuelle/",
+  "https://jeux.developpez.com/actu/389960/Paradox-admet-avoir-utilise-l-IA-pour-l-ecriture-apres-que-les-fans-de-Crusader-Kings-3-aient-emis-des-soupcons-et-se-soient-plaints-de-la-qualite-des-dialogues-les-regles-de-divulgation-IA-de-Steam-ont-echoue/",
+  "https://droit.developpez.com/actu/389961/L-UE-tente-de-faire-passer-en-catimini-la-loi-Chat-Control-2-0-par-des-voies-detournees-ce-qui-instaurerait-une-infrastructure-de-surveillance-permanente-sans-garantie-de-demasquer-les-vrais-criminels/",
+  "https://windows.developpez.com/actu/389988/Microsoft-repond-enfin-aux-plaintes-formulees-depuis-des-annees-concernant-la-barre-de-recherche-Windows-en-remplacant-son-moteur-Web-par-une-architecture-native-qui-elimine-le-temps-de-chargement/",
+  "https://droit.developpez.com/actu/389990/Un-acte-d-accusation-du-DOJ-vise-trois-personnes-pour-avoir-achemine-des-milliards-de-dollars-de-puces-Nvidia-sous-restrictions-vers-la-Chine-Alice-Huang-pourtant-au-coeur-de-ce-trafic-n-est-pas-poursuivie/",
+  "https://intelligence-artificielle.developpez.com/actu/389995/La-consommation-d-eau-de-l-IA-est-colossale-selon-des-donnees-scientifiques-et-rapports-qui-revelent-desormais-l-ampleur-exacte-de-ce-phenomene-10-a-50-requetes-ChatGPT-consomment-0-5-l-d-eau/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -734,7 +758,13 @@
   "https://news.ycombinator.com/item?id=50827147",
   "https://news.ycombinator.com/item?id=50827884",
   "https://news.ycombinator.com/item?id=50828791",
-  "https://news.ycombinator.com/item?id=50828924"
+  "https://news.ycombinator.com/item?id=50828924",
+  "https://news.ycombinator.com/item?id=50798046",
+  "https://news.ycombinator.com/item?id=50807851",
+  "https://news.ycombinator.com/item?id=50817238",
+  "https://news.ycombinator.com/item?id=50821619",
+  "https://news.ycombinator.com/item?id=50829167",
+  "https://news.ycombinator.com/item?id=50831882"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1191,7 +1221,9 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

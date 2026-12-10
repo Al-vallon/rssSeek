@@ -94,7 +94,9 @@
   "https://korben.info/2fauth.html",
   "https://korben.info/test-du-hoto-snapbloq-i-a06-le-fer-a-souder-sans-fil-portable-qui-chauffe-vraiment-vite.html",
   "https://korben.info/firefox-vpn-gratuit-ios.html",
-  "https://korben.info/nfs3-hot-pursuit-recompile-natif.html"
+  "https://korben.info/nfs3-hot-pursuit-recompile-natif.html",
+  "https://korben.info/fritz-box-4690-test.html",
+  "https://korben.info/live-mesh-map-meshtastic-meshcore.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -308,7 +310,19 @@
   "https://solutions-entreprise.developpez.com/actu/389894/LibreOffice-bat-des-records-il-atteint-6-millions-de-telechargements-mensuels-et-plus-de-22-000-donateurs-porte-par-la-version-26-8-sans-IA-et-le-rejet-croissant-des-technologies-americaines/",
   "https://hardware.developpez.com/actu/389905/Des-documents-divulgues-etablissent-un-lien-entre-les-puces-Nvidia-et-le-programme-d-armement-nucleaire-de-Poutine-alors-que-la-Russie-fait-partie-des-pays-sous-le-coup-de-sanctions-technologiques-par-les-USA/",
   "https://intelligence-artificielle.developpez.com/actu/389907/Les-eleves-perdent-leur-motivation-lorsque-les-enseignants-ont-recours-a-l-IA-d-apres-une-etude-qui-souligne-que-les-enseignants-risquent-de-perdre-leur-style-personnel-s-ils-s-appuient-trop-sur-l-IA/",
-  "https://hardware.developpez.com/actu/389908/Les-coulisses-de-l-accord-secret-entre-Nvidia-et-Pekin-qui-a-permis-aux-laboratoires-d-IA-chinois-de-contourner-le-bridage-des-puces-H800-a-l-aide-d-un-reseau-informatique-ultrarapide-base-en-Israel/"
+  "https://hardware.developpez.com/actu/389908/Les-coulisses-de-l-accord-secret-entre-Nvidia-et-Pekin-qui-a-permis-aux-laboratoires-d-IA-chinois-de-contourner-le-bridage-des-puces-H800-a-l-aide-d-un-reseau-informatique-ultrarapide-base-en-Israel/",
+  "https://jetbrains.developpez.com/actu/389893/Compose-Multiplatform-1-13-0-est-disponible-la-derniere-version-du-framework-d-interface-utilisateur-open-source-utilisant-Kotlin-avec-le-redimensionnement-base-sur-le-contenu-dans-SwiftUI-et-UIKit/",
+  "https://intelligence-artificielle.developpez.com/actu/389898/Anthropic-interdit-l-utilisation-de-Claude-pour-rechercher-des-failles-dans-les-systemes-de-chiffrement-courants-le-modele-pouvant-resoudre-les-problemes-mathematiques-au-coeur-de-la-cryptographie/",
+  "https://intelligence-artificielle.developpez.com/actu/389899/OpenAI-Nvidia-Microsoft-et-Notion-lancent-une-initiative-de-contexte-interoperable-pour-transferer-instructions-competences-documents-et-bases-de-connaissances-vers-un-autre-agent-d-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/389900/-L-IA-echappe-peu-a-peu-a-notre-controle-Brad-Smith-president-de-Microsoft-appelle-a-l-adoption-urgente-de-lois-visant-a-reglementer-les-modeles-d-IA-avances-et-a-prevenir-les-cybermenaces/",
+  "https://droit.developpez.com/actu/389901/Anthropic-effectue-le-premier-versement-dans-le-cadre-d-un-accord-record-de-1-1-milliard-conclu-avec-Bloomsbury-l-editeur-de-Harry-Potter-pour-le-piratage-de-ses-livres/",
+  "https://intelligence-artificielle.developpez.com/actu/389902/MiniMax-lance-le-M4-modele-d-IA-multimodale-pour-environnements-materiels-limites-qui-egale-le-Kimi-K3-1-Pro-comme-meilleur-modele-open-source-chinois-et-reduit-de-moitie-les-couts/",
+  "https://intelligence-artificielle.developpez.com/actu/389903/Satya-Nadella-PDG-de-Microsoft-estime-que-la-course-a-l-IA-prend-une-mauvaise-direction-les-entreprises-devraient-se-concentrer-sur-la-valeur-concrete-qu-elles-peuvent-tirer-de-l-IA-par-rapport-aux-couts/",
+  "https://intelligence-artificielle.developpez.com/actu/389904/Google-devoile-le-modele-d-image-Nano-Banana-3-qui-offre-une-meilleure-precision-grace-aux-connaissances-du-monde-reel-de-Gemini-et-prend-en-charge-la-transparence-et-les-calques/",
+  "https://droit.developpez.com/actu/389913/Le-New-York-Times-poursuit-SpaceXAI-d-Elon-Musk-pour-avoir-entraine-Grok-sur-ses-oeuvres-protegees-par-le-droit-d-auteur-reclamant-des-milliards-l-IA-Grok-reprend-mot-pour-mot-les-articles-du-Times/",
+  "https://intelligence-artificielle.developpez.com/actu/389932/La-CIA-partage-des-renseignements-economiques-confidentiels-avec-les-principales-entreprises-d-IA-pour-preserver-l-avance-des-USA-dans-les-technologies-essentielles-a-la-securite-nationale/",
+  "https://intelligence-artificielle.developpez.com/actu/389937/ChatGPT-a-declare-a-l-auteure-de-la-fusillade-de-l-ecole-de-Tumbler-Ridge-au-Canada-qu-elle-serait-veneree-si-elle-tuait-suffisamment-de-personnes-selon-une-plainte/",
+  "https://cloud-computing.developpez.com/actu/389942/Les-datacenters-peuvent-produire-de-la-pollution-detectable-depuis-l-espace-d-apres-une-etude-qui-a-porte-sur-Colossus-2-de-xAI-SpaceX-et-mis-au-jour-870-kgs-d-emission-d-oxyde-d-azote-par-heure/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -335,7 +349,10 @@
   "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
   "https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
   "https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-  "https://github.blog/secure-your-repository-in-two-minutes-gh-secure"
+  "https://github.blog/secure-your-repository-in-two-minutes-gh-secure",
+  "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+  "https://github.blog/podcast-from-algoraves-to-quantum-computing",
+  "https://github.blog/github-availability-report-november-2026"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -704,7 +721,20 @@
   "https://news.ycombinator.com/item?id=50812260",
   "https://news.ycombinator.com/item?id=50813672",
   "https://news.ycombinator.com/item?id=50814250",
-  "https://news.ycombinator.com/item?id=50818064"
+  "https://news.ycombinator.com/item?id=50818064",
+  "https://news.ycombinator.com/item?id=50780575",
+  "https://news.ycombinator.com/item?id=50820868",
+  "https://news.ycombinator.com/item?id=50822639",
+  "https://news.ycombinator.com/item?id=50823377",
+  "https://news.ycombinator.com/item?id=50825254",
+  "https://news.ycombinator.com/item?id=50826306",
+  "https://news.ycombinator.com/item?id=50826406",
+  "https://news.ycombinator.com/item?id=50826435",
+  "https://news.ycombinator.com/item?id=50826766",
+  "https://news.ycombinator.com/item?id=50827147",
+  "https://news.ycombinator.com/item?id=50827884",
+  "https://news.ycombinator.com/item?id=50828791",
+  "https://news.ycombinator.com/item?id=50828924"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -920,7 +950,8 @@
   "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
   "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
   "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-  "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+  "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+  "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1139,7 +1170,28 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1712/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1711/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1709/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1708/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1707/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1705/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1704/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1703/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1702/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1700/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1699/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1697/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1696/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1695/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1694/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

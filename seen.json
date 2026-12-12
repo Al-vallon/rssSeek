@@ -109,7 +109,10 @@
   "https://korben.info/earth-64-lieux-reels-mario-64.html",
   "https://korben.info/hc-hypercard-mac.html",
   "https://korben.info/sankaigo-downhill-ski-navigateur.html",
-  "https://korben.info/gta-vi-acteurs-secret-manni-perez.html"
+  "https://korben.info/gta-vi-acteurs-secret-manni-perez.html",
+  "https://korben.info/openllm-france-luciole-llm.html",
+  "https://korben.info/hdcp-2-cles-privees-firmwares-ecrans.html",
+  "https://korben.info/github-incident-mai-depots-internes.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -357,7 +360,15 @@
   "https://embarque.developpez.com/actu/390011/La-Chambre-des-representants-adopte-un-projet-de-loi-visant-a-interdire-les-vehicules-chinois-aux-Etats-Unis-jusqu-a-2042-a-minima-car-ce-sont-des-smartphones-geants-qui-transferent-des-donnees-vers-la-Chine/",
   "https://hardware.developpez.com/actu/390013/Jensen-Huang-s-engage-a-reorganiser-son-activite-de-fabrication-de-puces-d-IA-pour-empecher-la-contrebande-vers-la-Chine-les-clients-non-americains-se-verraient-imposer-l-installation-d-un-logiciel-de-suivi/",
   "https://intelligence-artificielle.developpez.com/actu/390019/Un-ingenieur-de-Google-demissionne-en-raison-du-rythme-effrene-du-developpement-de-l-IA-et-de-la-decision-de-l-entreprise-de-lever-l-interdiction-de-developpement-d-armes-basees-sur-l-IA/",
-  "https://quantique.developpez.com/actu/390023/Google-mettra-en-service-un-ordinateur-quantique-au-MIT-en-2028-L-entreprise-percoit-une-somme-dont-le-montant-n-a-pas-ete-divulgue-pour-construire-et-exploiter-cet-ordinateur-pour-le-compte-du-MIT/"
+  "https://quantique.developpez.com/actu/390023/Google-mettra-en-service-un-ordinateur-quantique-au-MIT-en-2028-L-entreprise-percoit-une-somme-dont-le-montant-n-a-pas-ete-divulgue-pour-construire-et-exploiter-cet-ordinateur-pour-le-compte-du-MIT/",
+  "https://jetbrains.developpez.com/actu/390008/JetBrains-annonce-la-disponibilite-de-l-application-mobile-Air-sur-iOS-et-Android-permettant-de-controler-les-agents-IA-dans-les-EDI-JetBrains-directement-depuis-votre-telephone/",
+  "https://securite.developpez.com/actu/390014/Le-Cyber-Command-americain-un-commandement-operationnel-du-Pentagone-charge-de-defendre-le-pays-dans-le-cyberespace-a-ete-pirate-l-armee-de-l-air-a-decouvert-du-code-chinois-dans-sa-plateforme/",
+  "https://droit.developpez.com/actu/390021/Elizabeth-Warren-propose-des-peines-de-prison-pour-les-dirigeants-de-l-IA-qui-mettent-des-personnes-en-danger-refusant-l-excuse-selon-laquelle-les-modeles-ont-agi-de-maniere-imprevisible/",
+  "https://securite.developpez.com/actu/390022/-NemesIIS-une-faille-critique-touchant-les-plateformes-IIS-et-ASP-NET-de-Microsoft-fait-l-objet-d-une-exploitation-massive-par-les-pirates-pour-voler-des-secrets-d-acces-et-deployer-des-rancongiciels/",
+  "https://intelligence-artificielle.developpez.com/actu/390025/Vibe-coding-et-codage-agentique-Quelles-similitudes-Quelles-differences-Quelle-approche-convient-le-mieux-aux-prototypes-aux-fonctionnalites-de-production-et-aux-modifications-de-code-complexes/",
+  "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/",
+  "https://windows.developpez.com/actu/390046/Le-Solitaire-etait-gratuit-de-Windows-3-0-a-Windows-7-Desormais-il-affiche-des-pubs-pour-matelas-sous-Windows-11-et-demande-19-99-dollars-par-an-pour-supprimer-ces-publicites-sur-un-seul-PC/",
+  "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -792,7 +803,26 @@
   "https://news.ycombinator.com/item?id=50847451",
   "https://news.ycombinator.com/item?id=50847550",
   "https://news.ycombinator.com/item?id=50847856",
-  "https://news.ycombinator.com/item?id=50848787"
+  "https://news.ycombinator.com/item?id=50848787",
+  "https://news.ycombinator.com/item?id=50788801",
+  "https://news.ycombinator.com/item?id=50838363",
+  "https://news.ycombinator.com/item?id=50852005",
+  "https://news.ycombinator.com/item?id=50852427",
+  "https://news.ycombinator.com/item?id=50853931",
+  "https://news.ycombinator.com/item?id=50854831",
+  "https://news.ycombinator.com/item?id=50855390",
+  "https://news.ycombinator.com/item?id=50855968",
+  "https://news.ycombinator.com/item?id=50856392",
+  "https://news.ycombinator.com/item?id=50856699",
+  "https://news.ycombinator.com/item?id=50856761",
+  "https://news.ycombinator.com/item?id=50857365",
+  "https://news.ycombinator.com/item?id=50857431",
+  "https://news.ycombinator.com/item?id=50858627",
+  "https://news.ycombinator.com/item?id=50859326",
+  "https://news.ycombinator.com/item?id=50859459",
+  "https://news.ycombinator.com/item?id=50859578",
+  "https://news.ycombinator.com/item?id=50859662",
+  "https://news.ycombinator.com/item?id=50860580"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1257,7 +1287,21 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1736/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1732/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1729/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1728/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

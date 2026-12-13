@@ -117,7 +117,8 @@
   "https://korben.info/olo-bureau-linux-beos-rust.html",
   "https://korben.info/neuromancer-serie-apple-tv.html",
   "https://korben.info/reticulating-splines-simcity-2000.html",
-  "https://korben.info/ledger-faille-signature-applis-crypto.html"
+  "https://korben.info/ledger-faille-signature-applis-crypto.html",
+  "https://korben.info/mediatek-mt-wifi-faille-wpa3.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -836,7 +837,14 @@
   "https://news.ycombinator.com/item?id=50867196",
   "https://news.ycombinator.com/item?id=50867581",
   "https://news.ycombinator.com/item?id=50867875",
-  "https://news.ycombinator.com/item?id=50870018"
+  "https://news.ycombinator.com/item?id=50870018",
+  "https://news.ycombinator.com/item?id=50861722",
+  "https://news.ycombinator.com/item?id=50867211",
+  "https://news.ycombinator.com/item?id=50869171",
+  "https://news.ycombinator.com/item?id=50870672",
+  "https://news.ycombinator.com/item?id=50871407",
+  "https://news.ycombinator.com/item?id=50872798",
+  "https://news.ycombinator.com/item?id=50873078"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -884,7 +892,8 @@
   "https://www.zataz.com/?p=48962",
   "https://www.zataz.com/?p=48965",
   "https://www.zataz.com/?p=48969",
-  "https://www.zataz.com/?p=48975"
+  "https://www.zataz.com/?p=48975",
+  "https://www.zataz.com/?p=48982"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1085,7 +1094,14 @@
   "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
   "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
   "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-  "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
+  "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1144,7 +1160,10 @@
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2024-ALE-006/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2015-ALE-009/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/"
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/"
  ],
  "https://www.cisa.gov/cybersecurity-advisories/all.xml": [
   "/node/25793",
@@ -1195,7 +1214,18 @@
   "/node/25894",
   "/node/25892",
   "/node/25891",
-  "/node/25897"
+  "/node/25897",
+  "/node/25906",
+  "/node/25918",
+  "/node/25907",
+  "/node/25909",
+  "/node/25911",
+  "/node/25910",
+  "/node/25908",
+  "/node/25912",
+  "/node/25913",
+  "/node/25920",
+  "/node/25922"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -1567,7 +1597,22 @@
   "ZDI-CAN-31076",
   "ZDI-CAN-35961",
   "ZDI-CAN-35324",
-  "ZDI-CAN-24013"
+  "ZDI-CAN-24013",
+  "ZDI-CAN-31096",
+  "ZDI-CAN-34068",
+  "ZDI-CAN-30393",
+  "ZDI-CAN-30395",
+  "ZDI-CAN-30397",
+  "ZDI-CAN-35985",
+  "ZDI-CAN-36067",
+  "ZDI-CAN-36080",
+  "ZDI-CAN-32160",
+  "ZDI-CAN-35764",
+  "ZDI-CAN-28834",
+  "ZDI-CAN-32158",
+  "ZDI-CAN-33061",
+  "ZDI-CAN-32157",
+  "ZDI-CAN-29524"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

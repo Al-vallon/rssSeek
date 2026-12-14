@@ -375,7 +375,13 @@
   "https://droit.developpez.com/actu/390026/L-empire-de-1-500-milliards-d-Anthropic-serait-fonde-sur-le-piratage-selon-une-plainte-qui-accuse-Dario-Amodei-d-avoir-autorise-le-telechargement-via-torrent-de-millions-de-livres-sous-copyright/",
   "https://windows.developpez.com/actu/390046/Le-Solitaire-etait-gratuit-de-Windows-3-0-a-Windows-7-Desormais-il-affiche-des-pubs-pour-matelas-sous-Windows-11-et-demande-19-99-dollars-par-an-pour-supprimer-ces-publicites-sur-un-seul-PC/",
   "https://droit.developpez.com/actu/390048/Dario-Amodei-PDG-d-Anthropic-chercherait-a-interdire-les-modeles-d-IA-a-poids-ouverts-par-le-biais-de-la-loi-controversee-TRACE-un-ultime-pari-pour-empecher-l-eclatement-de-la-bulle-de-l-IA/",
-  "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/"
+  "https://intelligence-artificielle.developpez.com/actu/390051/Gitlab-injecte-des-prompts-sur-chaque-instance-Le-service-en-ligne-justifie-la-manoeuvre-sujette-a-controverse-par-la-necessite-d-orienter-le-comportement-des-agents-d-intelligence-artificielle/",
+  "https://intelligence-artificielle.developpez.com/actu/390053/Anthropic-affirme-que-les-risques-catastrophiques-lies-a-l-IA-se-sont-accrus-depuis-sa-derniere-evaluation-et-interdit-a-ses-clients-d-utiliser-Claude-pour-developper-des-techniques-de-cryptanalyse/",
+  "https://intelligence-artificielle.developpez.com/actu/390054/L-ancien-president-US-Barack-Obama-affirme-que-des-dirigeants-de-l-IA-l-avaient-averti-il-y-a-des-annees-des-dangers-de-l-IA-Ce-n-est-pas-une-ruse-Sam-Altman-craint-que-l-IA-ne-detruise-l-humanite/",
+  "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/",
+  "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/",
+  "https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/",
+  "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -844,7 +850,23 @@
   "https://news.ycombinator.com/item?id=50870672",
   "https://news.ycombinator.com/item?id=50871407",
   "https://news.ycombinator.com/item?id=50872798",
-  "https://news.ycombinator.com/item?id=50873078"
+  "https://news.ycombinator.com/item?id=50873078",
+  "https://news.ycombinator.com/item?id=50839932",
+  "https://news.ycombinator.com/item?id=50869724",
+  "https://news.ycombinator.com/item?id=50872677",
+  "https://news.ycombinator.com/item?id=50876124",
+  "https://news.ycombinator.com/item?id=50876644",
+  "https://news.ycombinator.com/item?id=50876782",
+  "https://news.ycombinator.com/item?id=50876802",
+  "https://news.ycombinator.com/item?id=50877748",
+  "https://news.ycombinator.com/item?id=50879762",
+  "https://news.ycombinator.com/item?id=50879862",
+  "https://news.ycombinator.com/item?id=50880229",
+  "https://news.ycombinator.com/item?id=50880426",
+  "https://news.ycombinator.com/item?id=50881180",
+  "https://news.ycombinator.com/item?id=50882876",
+  "https://news.ycombinator.com/item?id=50883369",
+  "https://news.ycombinator.com/item?id=50883914"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1612,7 +1634,15 @@
   "ZDI-CAN-32158",
   "ZDI-CAN-33061",
   "ZDI-CAN-32157",
-  "ZDI-CAN-29524"
+  "ZDI-CAN-29524",
+  "ZDI-CAN-30286",
+  "ZDI-CAN-32111",
+  "ZDI-CAN-32109",
+  "ZDI-CAN-29521",
+  "ZDI-CAN-30298",
+  "ZDI-CAN-30410",
+  "ZDI-CAN-30300",
+  "ZDI-CAN-29941"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

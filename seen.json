@@ -118,7 +118,15 @@
   "https://korben.info/neuromancer-serie-apple-tv.html",
   "https://korben.info/reticulating-splines-simcity-2000.html",
   "https://korben.info/ledger-faille-signature-applis-crypto.html",
-  "https://korben.info/mediatek-mt-wifi-faille-wpa3.html"
+  "https://korben.info/mediatek-mt-wifi-faille-wpa3.html",
+  "https://korben.info/korben-remote-desktop-nouveautes.html",
+  "https://korben.info/ai-hulud-ver-agents-ia-depots.html",
+  "https://korben.info/macos-raspberry-pi-5-malum.html",
+  "https://korben.info/portable-markdown-pmd.html",
+  "https://korben.info/arc-fin-22-decembre.html",
+  "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html",
+  "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html",
+  "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -381,7 +389,22 @@
   "https://php.developpez.com/actu/390055/WordPress-7-2-Vince-est-lance-avec-le-nouveau-theme-par-defaut-Ipsum-des-outils-de-conception-enrichis-et-de-nouvelles-API-pour-les-developpeurs/",
   "https://hardware.developpez.com/actu/390056/Les-prix-des-voitures-devraient-grimper-les-centres-de-donnees-d-IA-accaparant-des-puces-necessaires-aux-constructeurs-automobiles-pour-les-ecrans-tactiles-et-les-systemes-d-aide-a-la-conduite/",
   "https://droit.developpez.com/actu/390057/La-Californie-instaure-une-loi-obligeant-les-employeurs-a-divulguer-le-recours-a-l-IA-lors-de-suppressions-d-emplois-en-precisant-la-technologie-responsable-des-licenciements/",
-  "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/"
+  "https://intelligence-artificielle.developpez.com/actu/390058/Le-plus-petit-modele-de-la-gamme-Muse-de-Meta-Muse-Ember-1-1-est-disponible-sur-Muse-Code-et-via-l-API-Meta-Model-avec-des-mises-a-jour-des-workflows-des-agents-et-des-sous-taches-de-codage/",
+  "https://windows-azure.developpez.com/actu/390072/Microsoft-a-de-nouveau-mis-son-propre-cloud-hors-service-cette-fois-ci-c-est-Azure-Storage-qui-est-touche-ainsi-qu-une-douzaine-de-services-associes-L-incident-est-impute-a-une-mise-a-jour-defectueuse/",
+  "https://intelligence-artificielle.developpez.com/actu/390077/OpenAI-deploie-GPT-6-3-Astra-qui-offre-des-interactions-plus-naturelles-une-meilleure-comprehension-contextuelle-et-des-intentions-de-l-utilisateur-ainsi-qu-une-meilleure-efficacite-de-calcul/",
+  "https://web.developpez.com/actu/390078/Mozilla-Firefox-162-renforce-la-confidentialite-ajoute-l-importation-depuis-Arc-ameliore-la-protection-contre-le-fingerprinting-sur-Android-et-automatise-la-suppression-des-parametres-de-suivi/",
+  "https://green-it.developpez.com/actu/390079/La-societe-d-energie-de-fusion-Energy-Singularity-affirme-que-son-tokamak-supraconducteur-HH70-a-maintenu-un-plasma-stable-a-10-millions-de-degres-Celsius-pendant-un-record-de-3-heures-et-9-minutes/",
+  "https://intelligence-artificielle.developpez.com/actu/390080/Le-PDG-d-Anthropic-Dario-Amodei-met-en-garde-contre-le-caractere-imprevisible-et-la-complexite-de-la-technologie-IA-et-les-acteurs-cles-du-secteur-devraient-s-en-inquieter-serieusement/",
+  "https://web.developpez.com/actu/390081/92-pourcent-des-developpeurs-web-ont-utilise-l-IA-dans-le-cadre-de-leur-travail-avec-un-CMS-selon-le-rapport-State-of-CMS-2026-qui-fait-l-objet-de-controverse-en-raison-de-son-faible-echantillon-291-developpeurs/",
+  "https://hardware.developpez.com/actu/390083/Seagate-a-ecoule-l-integralite-de-son-stock-de-disques-durs-pour-2027-continue-d-augmenter-ses-prix-pour-tester-la-demande-et-n-a-toujours-pas-atteint-de-plafond-tarifaire-dans-un-contexte-de-penurie/",
+  "https://securite.developpez.com/actu/390085/Le-president-americain-Trump-ordonne-aux-agences-federales-d-utiliser-des-outils-d-IA-pour-accelerer-le-processus-de-protection-de-leurs-systemes-face-a-une-vague-de-cyberattaques-basees-sur-l-IA/",
+  "https://jeux.developpez.com/actu/390086/Les-developpeurs-de-GTA-6-expliquent-leur-vote-contre-l-accord-syndical-de-Rockstar-ils-veulent-preserver-leurs-primes-liees-a-GTA-6-et-une-negociation-salariale-individuelle-plutot-que-collective/",
+  "https://intelligence-artificielle.developpez.com/actu/390089/Un-chercheur-aide-d-un-agent-IA-decouvre-dans-les-micrologiciels-de-303-modeles-de-moniteurs-des-cles-secretes-HDCP-2-x-qui-lui-ont-permis-de-dechiffrer-des-flux-HDMI-proteges/",
+  "https://visualstudio.developpez.com/actu/390097/Microsoft-publie-Visual-Studio-Code-1-150-permettant-de-travailler-sur-plusieurs-dossiers-locaux-et-depots-Git-au-sein-d-une-seule-session-et-de-travailler-depuis-son-telephone-ou-son-navigateur/",
+  "https://typescript.developpez.com/actu/390111/Microsoft-publie-la-version-Release-Candidate-de-TypeScript-7-1-avec-des-ameliorations-de-l-API-et-un-paquet-WebAssembly-experimental-qui-facilite-l-execution-de-TypeScript-dans-les-navigateurs/",
+  "https://intelligence-artificielle.developpez.com/actu/390115/-En-sursis-pour-Brad-Smith-president-de-Microsoft-un-incident-lie-a-l-IA-pourrait-affecter-des-infrastructures-critiques-d-ici-60-jours-la-recherche-en-IA-devant-etre-surveillee-par-le-gouvernement/",
+  "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/",
+  "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -866,7 +889,14 @@
   "https://news.ycombinator.com/item?id=50881180",
   "https://news.ycombinator.com/item?id=50882876",
   "https://news.ycombinator.com/item?id=50883369",
-  "https://news.ycombinator.com/item?id=50883914"
+  "https://news.ycombinator.com/item?id=50883914",
+  "https://news.ycombinator.com/item?id=50889013",
+  "https://news.ycombinator.com/item?id=50889233",
+  "https://news.ycombinator.com/item?id=50890747",
+  "https://news.ycombinator.com/item?id=50891222",
+  "https://news.ycombinator.com/item?id=50893169",
+  "https://news.ycombinator.com/item?id=50893397",
+  "https://news.ycombinator.com/item?id=50893491"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1394,7 +1424,8 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",

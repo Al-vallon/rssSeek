@@ -126,7 +126,13 @@
   "https://korben.info/arc-fin-22-decembre.html",
   "https://korben.info/ifixit-workbench-un-carnet-dentretien-gratuit-pour-vos-appareils-et-votre-voiture.html",
   "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html",
-  "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html"
+  "https://korben.info/je-vais-offrir-un-kodak-slidetag-a-korben-pour-noel-mais-ne-lui-dites-surtout-pas.html",
+  "https://korben.info/openmrs-dossier-medical-open-source.html",
+  "https://korben.info/jellyboxplayer.html",
+  "https://korben.info/weftcut-monteur-video-agent-mcp.html",
+  "https://korben.info/test-du-duux-bora-30-l-du-linge-dans-le-salon-de-lhumidite-a-la-cave.html",
+  "https://korben.info/tesla-conduite-assistee-ue.html",
+  "https://korben.info/sbox-gratuit.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -404,7 +410,20 @@
   "https://typescript.developpez.com/actu/390111/Microsoft-publie-la-version-Release-Candidate-de-TypeScript-7-1-avec-des-ameliorations-de-l-API-et-un-paquet-WebAssembly-experimental-qui-facilite-l-execution-de-TypeScript-dans-les-navigateurs/",
   "https://intelligence-artificielle.developpez.com/actu/390115/-En-sursis-pour-Brad-Smith-president-de-Microsoft-un-incident-lie-a-l-IA-pourrait-affecter-des-infrastructures-critiques-d-ici-60-jours-la-recherche-en-IA-devant-etre-surveillee-par-le-gouvernement/",
   "https://droit.developpez.com/actu/390120/Face-aux-craintes-liees-au-chiffrement-les-USA-annoncent-de-nouvelles-restrictions-a-l-exportation-concernant-les-technologies-quantiques/",
-  "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/"
+  "https://systeme.developpez.com/actu/390121/VMware-exige-desormais-des-connexions-avec-verification-des-droits-d-acces-pour-consulter-les-articles-d-assistance-Broadcom-explique-la-mesure-par-la-necessite-de-se-proteger-des-intrusions-des-agents-d-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/390126/OpenAI-deploie-Skydive-une-nouvelle-fonctionnalite-de-ChatGPT-qui-permet-de-controler-un-ordinateur-a-l-aide-de-commandes-vocales-conversationnelles-a-un-rythme-naturel/",
+  "https://intelligence-artificielle.developpez.com/actu/390127/La-designation-de-Dario-Amodei-comme-Personnalite-de-l-annee-suscite-des-polemiques-le-PDG-de-TIME-aurait-investi-dans-Anthropic-et-l-auteur-du-portrait-du-patron-de-l-IA-aurait-recu-une-subvention/",
+  "https://intelligence-artificielle.developpez.com/actu/390129/L-entreprise-de-recherches-Web-basee-sur-l-IA-Perplexity-boucle-un-tour-de-table-sur-la-base-d-une-valorisation-de-35-milliards-avec-un-nouvel-investissement-circulaire-de-Nvidia/",
+  "https://intelligence-artificielle.developpez.com/actu/390130/-L-IA-a-triple-nos-factures-de-materiel-en-un-an-on-est-passe-de-4-a-5-millions-a-13-millions-se-lamente-la-Fondation-Wikimedia/",
+  "https://intelligence-artificielle.developpez.com/actu/390131/DeepSeek-lance-la-version-V4-1-Flash-1214-de-son-modele-d-IA-avec-son-interface-web-son-application-mobile-et-son-API-passant-toutes-simultanement-au-nouveau-modele/",
+  "https://intelligence-artificielle.developpez.com/actu/390132/Le-streameur-connu-sous-le-pseudo-Twitch-Ninja-qualifie-d-ecoeurante-l-utilisation-de-l-intelligence-artificielle-par-Epic-Games-dans-Fortnite-a-la-suite-de-licenciements-massifs/",
+  "https://jeux.developpez.com/actu/390134/Le-moteur-de-jeu-multiplateforme-gratuit-et-open-source-Godot-4-8-est-disponible-avec-un-nouveau-noeud-Trail3D-integre-le-streaming-de-textures-et-une-prise-en-charge-etendue-du-developpement-XR/",
+  "https://intelligence-artificielle.developpez.com/actu/390135/-Nous-creons-des-modeles-d-IA-mais-nous-ne-savons-pas-comment-ils-fonctionnent-a-reconnu-Dario-Amodei-PDG-d-Anthropic/",
+  "https://intelligence-artificielle.developpez.com/actu/390136/Des-chatbots-d-IA-suggerent-avec-une-assurance-trompeuse-des-itineraires-errones-qui-menent-des-randonneurs-au-sommet-de-montagnes-dont-ils-ne-peuvent-plus-redescendre-les-secours-alertent-sur-le-danger/",
+  "https://intelligence-artificielle.developpez.com/actu/390148/Cloudflare-a-signe-un-accord-de-sept-ans-de-plus-de-8-6-milliards-avec-une-entreprise-americaine-d-IA-non-divulguee-pour-fournir-l-infrastructure-necessaire-aux-agents-d-IA-a-grande-echelle/",
+  "https://onlyoffice.developpez.com/actu/390149/ONLYOFFICE-presente-Agent-Skills-une-collection-de-ressources-pour-les-agents-de-programmation-bases-sur-l-IA/",
+  "https://onlyoffice.developpez.com/actu/390157/Apprendre-comment-generer-une-application-d-integration-ONLYOFFICE-Docs-avec-Create-App/",
+  "https://intelligence-artificielle.developpez.com/actu/390162/OpenAI-ferait-face-a-un-net-ralentissement-de-son-chiffre-d-affaires-ses-ventes-aux-entreprises-seraient-inferieures-de-42-pourcent-a-l-objectif-et-ses-abonnements-grand-public-resteraient-sous-les-previsions/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -435,7 +454,8 @@
   "https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
   "https://github.blog/podcast-from-algoraves-to-quantum-computing",
   "https://github.blog/github-availability-report-november-2026",
-  "https://github.blog/update-on-the-may-2026-github-security-incident"
+  "https://github.blog/update-on-the-may-2026-github-security-incident",
+  "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -896,7 +916,17 @@
   "https://news.ycombinator.com/item?id=50891222",
   "https://news.ycombinator.com/item?id=50893169",
   "https://news.ycombinator.com/item?id=50893397",
-  "https://news.ycombinator.com/item?id=50893491"
+  "https://news.ycombinator.com/item?id=50893491",
+  "https://news.ycombinator.com/item?id=50872035",
+  "https://news.ycombinator.com/item?id=50905666",
+  "https://news.ycombinator.com/item?id=50906148",
+  "https://news.ycombinator.com/item?id=50906571",
+  "https://news.ycombinator.com/item?id=50906767",
+  "https://news.ycombinator.com/item?id=50907779",
+  "https://news.ycombinator.com/item?id=50908326",
+  "https://news.ycombinator.com/item?id=50909348",
+  "https://news.ycombinator.com/item?id=50910525",
+  "https://news.ycombinator.com/item?id=50910683"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",

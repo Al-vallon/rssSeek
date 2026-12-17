@@ -450,7 +450,9 @@
   "https://linux.developpez.com/actu/390195/Canonical-accelere-le-deploiement-de-la-cryptographie-post-quantique-sur-Ubuntu-24-04-LTS-conformement-aux-recentes-recommandations-du-gouvernement-US/",
   "https://intelligence-artificielle.developpez.com/actu/390204/Nvidia-rejoint-le-nombre-croissant-d-entreprises-tech-qui-lancent-un-modele-de-decision-Nvidia-Nemotron-3-5-Decision-un-modele-IA-a-poids-ouvert-personnalisable-avec-8-milliards-de-parametres/",
   "https://intelligence-artificielle.developpez.com/actu/390207/Les-dirigeants-mondiaux-mettent-en-garde-contre-une-catastrophe-liee-a-l-IA-pouvant-survenir-d-ici-quelques-semaines-Friedrich-Merz-la-compare-a-l-attaque-surprise-de-Pearl-Harbor/",
-  "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/"
+  "https://intelligence-artificielle.developpez.com/actu/390210/L-action-Nvidia-a-perdu-pres-de-50-pourcent-en-deux-mois-effacant-2-900-milliards-de-dollars-de-capitalisation-boursiere-sur-fond-de-scandale-visant-le-PDG-Jensen-Huang-et-d-inquietudes-liees-a-la-bulle-de-l-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/390209/Etat-de-l-IA-en-2026-ce-que-revelent-3-100-000-milliards-de-jetons-sur-l-utilisation-de-l-IA-dans-le-monde-cette-annee-un-rapport-d-openrouter-ai/",
+  "https://droit.developpez.com/actu/390216/C-est-du-vol-Des-documents-judiciaires-revelent-le-plan-de-Meta-visant-a-numeriser-et-a-detruire-des-millions-de-livres-pour-entrainer-son-intelligence-artificielle/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -978,7 +980,16 @@
   "https://news.ycombinator.com/item?id=50924202",
   "https://news.ycombinator.com/item?id=50924548",
   "https://news.ycombinator.com/item?id=50925154",
-  "https://news.ycombinator.com/item?id=50925298"
+  "https://news.ycombinator.com/item?id=50925298",
+  "https://news.ycombinator.com/item?id=50921498",
+  "https://news.ycombinator.com/item?id=50923155",
+  "https://news.ycombinator.com/item?id=50925118",
+  "https://news.ycombinator.com/item?id=50925121",
+  "https://news.ycombinator.com/item?id=50925648",
+  "https://news.ycombinator.com/item?id=50926931",
+  "https://news.ycombinator.com/item?id=50927560",
+  "https://news.ycombinator.com/item?id=50927980",
+  "https://news.ycombinator.com/item?id=50928210"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1035,7 +1046,8 @@
   "https://www.zataz.com/?p=49050",
   "https://www.zataz.com/?p=49062",
   "https://www.zataz.com/?p=49077",
-  "https://www.zataz.com/?p=49083"
+  "https://www.zataz.com/?p=49083",
+  "https://www.zataz.com/?p=49093"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1243,7 +1255,38 @@
   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
   "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
   "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+  "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+  "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+  "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+  "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+  "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+  "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+  "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+  "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "https://thehackernews.com/2026/12/rebuild-planet.html",
+  "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+  "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+  "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+  "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1258,7 +1301,8 @@
   "https://krebsonsecurity.com/?p=74696",
   "https://krebsonsecurity.com/?p=74306",
   "https://krebsonsecurity.com/?p=74762",
-  "https://krebsonsecurity.com/?p=74753"
+  "https://krebsonsecurity.com/?p=74753",
+  "https://krebsonsecurity.com/?p=74668"
  ],
  "https://www.cert.ssi.gouv.fr/alerte/feed/": [
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
@@ -1367,7 +1411,11 @@
   "/node/25912",
   "/node/25913",
   "/node/25920",
-  "/node/25922"
+  "/node/25922",
+  "/node/25923",
+  "/node/25927",
+  "/node/25925",
+  "/node/25937"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",

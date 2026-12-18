@@ -154,7 +154,9 @@
   "https://korben.info/gpt-6-3-astra-devine-votre-code-de-telephone-sans-voir-lecran.html",
   "https://korben.info/drupal-jsonapi-faille-exploitee.html",
   "https://korben.info/astronav-nano.html",
-  "https://korben.info/openpilot-1-0.html"
+  "https://korben.info/openpilot-1-0.html",
+  "https://korben.info/spotify-fichiers-audio-perso.html",
+  "https://korben.info/booking-com-fuite-prestataire-verification-identite.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -475,7 +477,9 @@
   "https://intelligence-artificielle.developpez.com/actu/390228/L-IA-a-detecte-des-erreurs-ou-des-fraudes-potentielles-dans-des-centaines-d-articles-scientifiques-dont-celui-d-un-laureat-du-prix-Nobel-qui-aurait-presente-des-chiffres-aleatoires-comme-des-donnees-reelles/",
   "https://intelligence-artificielle.developpez.com/actu/390247/-Charte-des-droits-en-matiere-d-IA-les-democrates-devoilent-un-plan-pour-encadrer-le-developpement-de-l-IA-et-conditionner-la-construction-de-centre-de-donnees-a-l-accord-des-collectivites-locales/",
   "https://linux.developpez.com/actu/390253/La-vulnerabilite-Dirty-Wrap-de-type-0-day-dans-le-module-TLS-kTLS-de-Linux-permet-une-elevation-de-privileges-sur-tous-les-noyaux-de-la-version-4-20-2018-a-la-version-7-4-rc6/",
-  "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/"
+  "https://intelligence-artificielle.developpez.com/actu/390257/La-serie-de-lancements-de-modeles-d-IA-de-Google-se-poursuit-avec-Lyria-4-un-modele-de-generation-musicale-capable-de-creer-jusqu-a-cinq-minutes-d-audio-que-certains-qualifieraient-de-musique/",
+  "https://windows.developpez.com/actu/390259/Microsoft-previent-que-la-prochaine-version-de-Windows-11-disponible-a-partir-de-janvier-ne-prendra-plus-en-charge-l-ancien-BIOS-et-ne-prendra-en-charge-que-le-micrologiciel-UEFI/",
+  "https://intelligence-artificielle.developpez.com/actu/390261/D-anciens-chercheurs-d-OpenAI-et-d-Anthropic-affirment-que-les-deux-entreprises-ont-contourne-leurs-normes-de-securite-internes-afin-de-rester-competitives-remettant-en-cause-leur-capacite-d-autoregulation/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -508,7 +512,8 @@
   "https://github.blog/github-availability-report-november-2026",
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-  "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective"
+  "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
+  "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -1027,7 +1032,16 @@
   "https://news.ycombinator.com/item?id=50936753",
   "https://news.ycombinator.com/item?id=50938539",
   "https://news.ycombinator.com/item?id=50938868",
-  "https://news.ycombinator.com/item?id=50940325"
+  "https://news.ycombinator.com/item?id=50940325",
+  "https://news.ycombinator.com/item?id=50926093",
+  "https://news.ycombinator.com/item?id=50928360",
+  "https://news.ycombinator.com/item?id=50930817",
+  "https://news.ycombinator.com/item?id=50934614",
+  "https://news.ycombinator.com/item?id=50937027",
+  "https://news.ycombinator.com/item?id=50938897",
+  "https://news.ycombinator.com/item?id=50939439",
+  "https://news.ycombinator.com/item?id=50942178",
+  "https://news.ycombinator.com/item?id=50942394"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1342,7 +1356,8 @@
   "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1483,7 +1498,22 @@
   "/node/25938",
   "/node/25926",
   "/node/25939",
-  "/node/25930"
+  "/node/25930",
+  "/node/25934",
+  "/node/25940",
+  "/node/25946",
+  "/node/25942",
+  "/node/25971",
+  "/node/25977",
+  "/node/25974",
+  "/node/25979",
+  "/node/25973",
+  "/node/25982",
+  "/node/25981",
+  "/node/25986",
+  "/node/25980",
+  "/node/25972",
+  "/node/25975"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -2982,11 +3012,6 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2031"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
-  "CVE-2026-62799",
-  "CVE-2026-61349",
-  "CVE-2026-87491",
-  "CVE-2026-76039",
-  "CVE-2026-76036",
   "CVE-2026-76023",
   "CVE-2026-76022",
   "CVE-2026-76021",
@@ -3481,6 +3506,11 @@
   "CVE-2026-94510",
   "CVE-2026-88131",
   "CVE-2026-83947",
-  "CVE-2026-83943"
+  "CVE-2026-83943",
+  "CVE-2026-55134",
+  "CVE-2026-65675",
+  "CVE-2026-59113",
+  "CVE-2025-2137",
+  "CVE-2025-1920"
  ]
 }

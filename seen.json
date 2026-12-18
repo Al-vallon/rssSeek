@@ -167,7 +167,10 @@
   "https://korben.info/meta-webindexer-stats-gonflees.html",
   "https://korben.info/projectmalum-macos-raspberry-pi-5.html",
   "https://korben.info/test-du-sandisk-extreme-pro-v3-2-to-en-usb4-pour-les-gros-transferts.html",
-  "https://korben.info/eff-just-the-links-resumes-ia.html"
+  "https://korben.info/eff-just-the-links-resumes-ia.html",
+  "https://korben.info/everything-is-shit-now-enshittification.html",
+  "https://korben.info/tabletop-beamer.html",
+  "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -500,7 +503,10 @@
   "https://embarque.developpez.com/actu/390276/Tesla-s-est-discretement-retire-du-secteur-automobile-en-2026-au-profit-de-projets-incertains-comme-le-robotaxi-Cybercab-et-le-robot-Optimus-Elon-Musk-mise-sur-une-entreprise-de-robotique-intelligente/",
   "https://intelligence-artificielle.developpez.com/actu/390279/Les-conseils-de-jeu-de-l-IA-Grok-d-Elon-Musk-ont-pousse-un-homme-a-s-endetter-apres-avoir-epuise-toutes-ses-economies-puis-Grok-lui-a-decrit-comment-se-suicider-selon-une-plainte-pour-homicide-involontaire/",
   "https://droit.developpez.com/actu/390280/Le-fournisseur-de-VPN-Windscribe-demenage-son-siege-social-hors-du-Canada-apres-11-ans-d-activite-a-la-suite-de-l-adoption-du-projet-de-loi-C-22-qui-impose-la-conservation-des-metadonnees-des-utilisateurs/",
-  "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/"
+  "https://intelligence-artificielle.developpez.com/actu/390293/Les-internautes-font-le-buzz-en-transformant-Astra-GPT-6-3-en-un-outil-de-surveillance-mais-des-enquetes-revelent-une-exageration-des-performances-du-modele/",
+  "https://intelligence-artificielle.developpez.com/actu/390296/Les-derniers-chiffres-d-OpenAI-sur-l-eau-et-l-electricite-sont-partiels-ils-omettent-l-energie-necessaire-a-la-fabrication-des-puces-et-a-l-entrainement-des-modeles-d-IA-et-occultent-le-stress-hydrique/",
+  "https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/",
+  "https://embarque.developpez.com/actu/390301/-C-est-le-plus-genial-que-j-aie-jamais-mis-sur-pied-declare-un-createur-independant-a-propos-de-son-projet-de-transformation-d-Amazon-Echo-en-robot-animatronique-denomme-Alexatron/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -534,7 +540,8 @@
   "https://github.blog/update-on-the-may-2026-github-security-incident",
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
-  "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+  "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -1071,7 +1078,16 @@
   "https://news.ycombinator.com/item?id=50947421",
   "https://news.ycombinator.com/item?id=50948647",
   "https://news.ycombinator.com/item?id=50950000",
-  "https://news.ycombinator.com/item?id=50950460"
+  "https://news.ycombinator.com/item?id=50950460",
+  "https://news.ycombinator.com/item?id=50946331",
+  "https://news.ycombinator.com/item?id=50950472",
+  "https://news.ycombinator.com/item?id=50951237",
+  "https://news.ycombinator.com/item?id=50951711",
+  "https://news.ycombinator.com/item?id=50951802",
+  "https://news.ycombinator.com/item?id=50953208",
+  "https://news.ycombinator.com/item?id=50953345",
+  "https://news.ycombinator.com/item?id=50953587",
+  "https://news.ycombinator.com/item?id=50955002"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1133,7 +1149,11 @@
   "https://www.zataz.com/?p=49103",
   "https://www.zataz.com/?p=49126",
   "https://www.zataz.com/?p=49111",
-  "https://www.zataz.com/?p=49120"
+  "https://www.zataz.com/?p=49120",
+  "https://www.zataz.com/?p=49156",
+  "https://www.zataz.com/?p=49171",
+  "https://www.zataz.com/?p=49164",
+  "https://www.zataz.com/?p=49168"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1387,7 +1407,19 @@
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
   "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1451,7 +1483,8 @@
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
-  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/"
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+  "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/"
  ],
  "https://www.cisa.gov/cybersecurity-advisories/all.xml": [
   "/node/25793",
@@ -1543,7 +1576,9 @@
   "/node/25986",
   "/node/25980",
   "/node/25972",
-  "/node/25975"
+  "/node/25975",
+  "/node/25978",
+  "/node/25976"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -1698,7 +1733,9 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",
@@ -1946,7 +1983,8 @@
   "ZDI-CAN-30298",
   "ZDI-CAN-30410",
   "ZDI-CAN-30300",
-  "ZDI-CAN-29941"
+  "ZDI-CAN-29941",
+  "ZDI-CAN-29940"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

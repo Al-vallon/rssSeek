@@ -1121,7 +1121,9 @@
   "https://news.ycombinator.com/item?id=50965083",
   "https://news.ycombinator.com/item?id=50966333",
   "https://news.ycombinator.com/item?id=50966598",
-  "https://news.ycombinator.com/item?id=50968353"
+  "https://news.ycombinator.com/item?id=50968353",
+  "https://news.ycombinator.com/item?id=50965782",
+  "https://news.ycombinator.com/item?id=50968901"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -2769,7 +2771,10 @@
   "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-003/",
   "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2015-ACT-006/",
   "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2014-ACT-004/",
-  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/"
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+  "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/"
  ],
  "https://www.cert.ssi.gouv.fr/cti/feed/": [
   "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-010/",
@@ -2850,7 +2855,10 @@
   "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
   "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
   "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
-  "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
+  "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration",
+  "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+  "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+  "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4421",
@@ -3211,7 +3219,29 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1338",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1433",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1813",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2031"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2031",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2930",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2939",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2944",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2960",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2974",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3020",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3064",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3080",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3084",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3149",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3152",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3188",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3185",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3195",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3202",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3211",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3230",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3227",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3294",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3343",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3341",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3332"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

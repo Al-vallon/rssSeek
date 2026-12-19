@@ -171,7 +171,8 @@
   "https://korben.info/everything-is-shit-now-enshittification.html",
   "https://korben.info/tabletop-beamer.html",
   "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html",
-  "https://korben.info/origami-studio-open-source.html"
+  "https://korben.info/origami-studio-open-source.html",
+  "https://korben.info/meta-seeder-annas-archive.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -511,7 +512,10 @@
   "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
   "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/",
   "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/",
-  "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/"
+  "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
+  "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/",
+  "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
+  "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -1109,7 +1113,15 @@
   "https://news.ycombinator.com/item?id=50960937",
   "https://news.ycombinator.com/item?id=50961089",
   "https://news.ycombinator.com/item?id=50961743",
-  "https://news.ycombinator.com/item?id=50962809"
+  "https://news.ycombinator.com/item?id=50962809",
+  "https://news.ycombinator.com/item?id=50919853",
+  "https://news.ycombinator.com/item?id=50920154",
+  "https://news.ycombinator.com/item?id=50928555",
+  "https://news.ycombinator.com/item?id=50964784",
+  "https://news.ycombinator.com/item?id=50965083",
+  "https://news.ycombinator.com/item?id=50966333",
+  "https://news.ycombinator.com/item?id=50966598",
+  "https://news.ycombinator.com/item?id=50968353"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1767,7 +1779,16 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1719/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1717/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1715/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",
@@ -2075,7 +2096,27 @@
   "ZDI-CAN-35877",
   "ZDI-CAN-35878",
   "ZDI-CAN-35898",
-  "ZDI-CAN-36188"
+  "ZDI-CAN-36188",
+  "ZDI-CAN-30672",
+  "ZDI-CAN-35236",
+  "ZDI-CAN-36322",
+  "ZDI-CAN-27993",
+  "ZDI-CAN-33441",
+  "ZDI-CAN-33245",
+  "ZDI-CAN-33247",
+  "ZDI-CAN-33488",
+  "ZDI-CAN-32773",
+  "ZDI-CAN-31483",
+  "ZDI-CAN-31878",
+  "ZDI-CAN-34495",
+  "ZDI-CAN-32024",
+  "ZDI-CAN-32034",
+  "ZDI-CAN-31970",
+  "ZDI-CAN-28006",
+  "ZDI-CAN-32818",
+  "ZDI-CAN-30922",
+  "ZDI-CAN-34163",
+  "ZDI-CAN-29572"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

@@ -170,7 +170,8 @@
   "https://korben.info/eff-just-the-links-resumes-ia.html",
   "https://korben.info/everything-is-shit-now-enshittification.html",
   "https://korben.info/tabletop-beamer.html",
-  "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html"
+  "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html",
+  "https://korben.info/origami-studio-open-source.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -508,7 +509,9 @@
   "https://rust.developpez.com/actu/390299/Aurevoir-Electron-Opencode-Desktop-passe-a-une-architecture-native-en-Rust-propulsee-par-le-moteur-graphique-Rune/",
   "https://embarque.developpez.com/actu/390301/-C-est-le-plus-genial-que-j-aie-jamais-mis-sur-pied-declare-un-createur-independant-a-propos-de-son-projet-de-transformation-d-Amazon-Echo-en-robot-animatronique-denomme-Alexatron/",
   "https://intelligence-artificielle.developpez.com/actu/390295/Anthropic-offre-100-millions-pour-tester-des-centaines-d-idees-en-biologie-decouvertes-par-des-agents-IA-Claude-le-catalogue-Claude-Conjectures-repose-sur-des-preuves-mais-n-a-pas-encore-ete-teste/",
-  "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/"
+  "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-integre-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/",
+  "https://linux.developpez.com/actu/390303/La-distribution-Linux-Mint-27-basee-sur-Ubuntu-26-04-LTS-et-integrant-le-noyau-Linux-7-0-est-disponible-avec-Cinnamon-sous-Wayland-et-un-programme-d-installation-en-mode-Live/",
+  "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -1101,7 +1104,12 @@
   "https://news.ycombinator.com/item?id=50957790",
   "https://news.ycombinator.com/item?id=50957839",
   "https://news.ycombinator.com/item?id=50958822",
-  "https://news.ycombinator.com/item?id=50960304"
+  "https://news.ycombinator.com/item?id=50960304",
+  "https://news.ycombinator.com/item?id=50960211",
+  "https://news.ycombinator.com/item?id=50960937",
+  "https://news.ycombinator.com/item?id=50961089",
+  "https://news.ycombinator.com/item?id=50961743",
+  "https://news.ycombinator.com/item?id=50962809"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1167,7 +1175,13 @@
   "https://www.zataz.com/?p=49156",
   "https://www.zataz.com/?p=49171",
   "https://www.zataz.com/?p=49164",
-  "https://www.zataz.com/?p=49168"
+  "https://www.zataz.com/?p=49168",
+  "https://www.zataz.com/?p=49188",
+  "https://www.zataz.com/?p=49191",
+  "https://www.zataz.com/?p=49194",
+  "https://www.zataz.com/?p=49196",
+  "https://www.zataz.com/?p=49202",
+  "https://www.zataz.com/?p=49205"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1433,7 +1447,10 @@
   "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
   "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
   "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -2023,7 +2040,42 @@
   "ZDI-CAN-34136",
   "ZDI-CAN-34684",
   "ZDI-CAN-33534",
-  "ZDI-CAN-33535"
+  "ZDI-CAN-33535",
+  "ZDI-CAN-33536",
+  "ZDI-CAN-33450",
+  "ZDI-CAN-34267",
+  "ZDI-CAN-33485",
+  "ZDI-CAN-34021",
+  "ZDI-CAN-33451",
+  "ZDI-CAN-34020",
+  "ZDI-CAN-33565",
+  "ZDI-CAN-34171",
+  "ZDI-CAN-33564",
+  "ZDI-CAN-33268",
+  "ZDI-CAN-32875",
+  "ZDI-CAN-33246",
+  "ZDI-CAN-33155",
+  "ZDI-CAN-33157",
+  "ZDI-CAN-33156",
+  "ZDI-CAN-33440",
+  "ZDI-CAN-32835",
+  "ZDI-CAN-32836",
+  "ZDI-CAN-29637",
+  "ZDI-CAN-32565",
+  "ZDI-CAN-28432",
+  "ZDI-CAN-28433",
+  "ZDI-CAN-28472",
+  "ZDI-CAN-33087",
+  "ZDI-CAN-33092",
+  "ZDI-CAN-35768",
+  "ZDI-CAN-35769",
+  "ZDI-CAN-35868",
+  "ZDI-CAN-35875",
+  "ZDI-CAN-35876",
+  "ZDI-CAN-35877",
+  "ZDI-CAN-35878",
+  "ZDI-CAN-35898",
+  "ZDI-CAN-36188"
  ],
  "https://www.exploit-db.com/rss.xml": [
   "https://www.exploit-db.com/exploits/52655",

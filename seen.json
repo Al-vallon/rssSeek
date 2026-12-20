@@ -172,7 +172,9 @@
   "https://korben.info/tabletop-beamer.html",
   "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html",
   "https://korben.info/origami-studio-open-source.html",
-  "https://korben.info/meta-seeder-annas-archive.html"
+  "https://korben.info/meta-seeder-annas-archive.html",
+  "https://korben.info/1password-extension-emails-sites.html",
+  "https://korben.info/mortal-kombat-platinum-remaster-fan.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -1132,7 +1134,11 @@
   "https://news.ycombinator.com/item?id=50965110",
   "https://news.ycombinator.com/item?id=50967977",
   "https://news.ycombinator.com/item?id=50971112",
-  "https://news.ycombinator.com/item?id=50972693"
+  "https://news.ycombinator.com/item?id=50972693",
+  "https://news.ycombinator.com/item?id=50972208",
+  "https://news.ycombinator.com/item?id=50974454",
+  "https://news.ycombinator.com/item?id=50975635",
+  "https://news.ycombinator.com/item?id=50976255"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1204,7 +1210,11 @@
   "https://www.zataz.com/?p=49194",
   "https://www.zataz.com/?p=49196",
   "https://www.zataz.com/?p=49202",
-  "https://www.zataz.com/?p=49205"
+  "https://www.zataz.com/?p=49205",
+  "https://www.zataz.com/?p=49209",
+  "https://www.zataz.com/?p=49212",
+  "https://www.zataz.com/?p=49216",
+  "https://www.zataz.com/?p=49223"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -2837,7 +2847,14 @@
   "security-advisories-10955",
   "security-advisories-10957",
   "security-advisories-10958",
-  "security-advisories-10959"
+  "security-advisories-10959",
+  "security-advisories-10960",
+  "security-advisories-10962",
+  "security-advisories-10963",
+  "security-advisories-10961",
+  "security-advisories-10964",
+  "security-advisories-10965",
+  "security-advisories-10966"
  ],
  "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml": [
   "https://www.ncsc.gov.uk/news/uk-allies-expose-spyware-iranian-state-actors-target-dissidents-activists-journalists",
@@ -3271,7 +3288,20 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3567",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3581",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3588",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3591"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3591",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3606",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3612",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3619",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3637",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3643",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3666",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3674",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3676",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3708",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3733",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3732",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3731",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3790"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

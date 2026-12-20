@@ -174,7 +174,13 @@
   "https://korben.info/origami-studio-open-source.html",
   "https://korben.info/meta-seeder-annas-archive.html",
   "https://korben.info/1password-extension-emails-sites.html",
-  "https://korben.info/mortal-kombat-platinum-remaster-fan.html"
+  "https://korben.info/mortal-kombat-platinum-remaster-fan.html",
+  "https://korben.info/openbattlenet-linux.html",
+  "https://korben.info/bield-tableau-de-bord-tailscale.html",
+  "https://korben.info/google-code-graph-agents-tokens.html",
+  "https://korben.info/yuris-revenge-code-source-reconstruit.html",
+  "https://korben.info/capteur-aliments-avaries.html",
+  "https://korben.info/now/#edito-20261220T192522Z"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -517,7 +523,8 @@
   "https://emploi.developpez.com/actu/390307/Quels-sont-selon-vous-les-metiers-d-avenir-Des-internautes-ironisent-en-citant-des-metiers-absurdes-de-l-ere-de-l-intelligence-artificielle-comme-psychologue-pour-serveurs-en-surchauffe/",
   "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/",
   "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
-  "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/"
+  "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/",
+  "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -1138,7 +1145,12 @@
   "https://news.ycombinator.com/item?id=50972208",
   "https://news.ycombinator.com/item?id=50974454",
   "https://news.ycombinator.com/item?id=50975635",
-  "https://news.ycombinator.com/item?id=50976255"
+  "https://news.ycombinator.com/item?id=50976255",
+  "https://news.ycombinator.com/item?id=50939404",
+  "https://news.ycombinator.com/item?id=50945257",
+  "https://news.ycombinator.com/item?id=50975131",
+  "https://news.ycombinator.com/item?id=50975293",
+  "https://news.ycombinator.com/item?id=50978627"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -3301,7 +3313,25 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3733",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3732",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3731",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3790"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3790",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3787",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3796",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3807",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3845",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3843",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3822",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3853",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3861",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3867",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3870",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3914",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3915",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3959",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3951",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3979",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4020",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4029",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4066"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

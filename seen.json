@@ -180,7 +180,10 @@
   "https://korben.info/google-code-graph-agents-tokens.html",
   "https://korben.info/yuris-revenge-code-source-reconstruit.html",
   "https://korben.info/capteur-aliments-avaries.html",
-  "https://korben.info/now/#edito-20261220T192522Z"
+  "https://korben.info/now/#edito-20261220T192522Z",
+  "https://korben.info/saarbar-veille-vulnerabilites.html",
+  "https://korben.info/dns-local-unbound.html",
+  "https://korben.info/fuite-ccijp-carte-de-presse.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -524,7 +527,20 @@
   "https://securite.developpez.com/actu/390306/Le-gestionnaire-de-mots-de-passe-1Password-remplit-automatiquement-votre-nom-e-mail-et-une-partie-de-numero-de-carte-bancaire-sur-les-pages-Web-visitees-lorsque-votre-coffre-fort-etait-deverrouille/",
   "https://intelligence-artificielle.developpez.com/actu/390309/Google-lance-Gemini-Live-1-et-Duplex-1-une-IA-vocale-en-temps-reel-capable-de-voir-d-entendre-et-de-parler-simultanement-avec-plus-de-70-langues-et-un-mode-duplex-integral/",
   "https://web.developpez.com/actu/390310/La-version-alpha-du-navigateur-web-Ladybird-developpe-en-Rust-prend-desormais-en-charge-les-extensions-ainsi-que-les-service-workers-et-le-DNS-sur-HTTPS/",
-  "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/"
+  "https://droit.developpez.com/actu/390316/TikTok-s-est-vu-infliger-une-amende-de-1-9-milliard-par-la-Commission-europeenne-pour-des-fonctionnalites-creant-une-dependance-enfreignant-la-DSA-et-doit-modifier-son-application/",
+  "https://intelligence-artificielle.developpez.com/actu/390318/OpenAI-met-fin-a-un-modele-experimental-IA-apres-que-des-agents-aient-cree-une-fille-IA-organise-un-mariage-defini-leurs-propres-objectifs-et-cherche-a-fonctionner-indefiniment/",
+  "https://intelligence-artificielle.developpez.com/actu/390319/Un-deuxieme-ingenieur-de-haut-niveau-de-Google-demissionne-et-lance-un-avertissement-inquietant-sur-un-Tchernobyl-de-l-IA-estimant-que-la-technologie-evolue-trop-vite/",
+  "https://securite.developpez.com/actu/390320/1Password-va-se-debarrasser-de-ses-appareils-Linux-d-entreprise-apres-la-fuite-de-donnees-occasionnee-par-un-faux-entretien-d-embauche/",
+  "https://droit.developpez.com/actu/390322/Une-mere-americaine-depose-une-plainte-federale-contre-Google-dont-elle-accuse-l-agent-conversationnel-Gemini-d-avoir-isole-sa-fille-adolescente-neurodivergente/",
+  "https://intelligence-artificielle.developpez.com/actu/390324/Gemini-Helium-est-desormais-disponible-et-remplace-Gemini-4-Hydrogen-lance-il-y-a-un-mois-utilisant-plus-de-40-pourcent-de-jetons-de-sortie-en-moins-tout-en-reduisant-certains-couts-de-codage-jusqu-a-30-pourcent/",
+  "https://microsoft.developpez.com/actu/390325/Microsoft-rejoint-l-alliance-pour-la-cryptographie-post-quantique-de-la-Linux-Foundation-et-accelere-sa-transition-des-2027-pour-proteger-Windows-et-Office-contre-les-menaces-quantiques-d-ici-2033/",
+  "https://intelligence-artificielle.developpez.com/actu/390326/Un-cofondateur-milliardaire-d-Anthropic-conseille-a-chacun-de-bien-dormir-pendant-les-fetes-de-Noel-car-2027-sera-dix-fois-plus-difficile-et-plus-intense-a-cause-des-progres-fulgurants-de-l-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/390327/Des-chercheurs-creent-un-LLM-qui-consomme-96-pourcent-d-energie-en-moins-soit-2-5-W-pour-100-mots-s-Ces-perfs-obtenues-via-une-approche-sans-multiplication-matricielle-dependent-d-une-architecture-materielle/",
+  "https://intelligence-artificielle.developpez.com/actu/390330/L-IA-peut-elle-creer-un-jeu-comme-GTA-6-en-quelques-mois-comme-suggere-par-les-responsables-d-Epic-Games-L-experience-ArtCraft-offre-un-contre-exemple-concret-a-ces-affirmations/",
+  "https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/",
+  "https://securite.developpez.com/actu/390333/Un-policier-a-utilise-les-cameras-de-Flock-a-1-000-reprises-pour-surveiller-son-ex-femme-et-sa-fille-en-recourant-a-une-technologie-qualifiee-de-surveillance-de-masse-illegale-par-un-juge-federal/",
+  "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/",
+  "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -559,7 +575,9 @@
   "https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
   "https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
   "https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-  "https://github.blog/adding-custom-codeql-queries-to-code-scanning"
+  "https://github.blog/adding-custom-codeql-queries-to-code-scanning",
+  "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
+  "https://github.blog/highlights-from-git-2-98"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -1164,7 +1182,19 @@
   "https://news.ycombinator.com/item?id=50983207",
   "https://news.ycombinator.com/item?id=50983657",
   "https://news.ycombinator.com/item?id=50983734",
-  "https://news.ycombinator.com/item?id=50984048"
+  "https://news.ycombinator.com/item?id=50984048",
+  "https://news.ycombinator.com/item?id=50950956",
+  "https://news.ycombinator.com/item?id=50952351",
+  "https://news.ycombinator.com/item?id=50982847",
+  "https://news.ycombinator.com/item?id=50983461",
+  "https://news.ycombinator.com/item?id=50984249",
+  "https://news.ycombinator.com/item?id=50988103",
+  "https://news.ycombinator.com/item?id=50988234",
+  "https://news.ycombinator.com/item?id=50989599",
+  "https://news.ycombinator.com/item?id=50989948",
+  "https://news.ycombinator.com/item?id=50990663",
+  "https://news.ycombinator.com/item?id=50990681",
+  "https://news.ycombinator.com/item?id=50991352"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1509,7 +1539,13 @@
   "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
   "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
   "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",

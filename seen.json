@@ -702,9 +702,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50589784",
-  "https://news.ycombinator.com/item?id=50601280",
-  "https://news.ycombinator.com/item?id=50626466",
   "https://news.ycombinator.com/item?id=50644817",
   "https://news.ycombinator.com/item?id=50644980",
   "https://news.ycombinator.com/item?id=50646108",
@@ -1194,7 +1191,17 @@
   "https://news.ycombinator.com/item?id=50989948",
   "https://news.ycombinator.com/item?id=50990663",
   "https://news.ycombinator.com/item?id=50990681",
-  "https://news.ycombinator.com/item?id=50991352"
+  "https://news.ycombinator.com/item?id=50991352",
+  "https://news.ycombinator.com/item?id=50991037",
+  "https://news.ycombinator.com/item?id=50991112",
+  "https://news.ycombinator.com/item?id=50992330",
+  "https://news.ycombinator.com/item?id=50993391",
+  "https://news.ycombinator.com/item?id=50994007",
+  "https://news.ycombinator.com/item?id=50995718",
+  "https://news.ycombinator.com/item?id=50996047",
+  "https://news.ycombinator.com/item?id=50997088",
+  "https://news.ycombinator.com/item?id=50997451",
+  "https://news.ycombinator.com/item?id=50999227"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1270,7 +1277,13 @@
   "https://www.zataz.com/?p=49209",
   "https://www.zataz.com/?p=49212",
   "https://www.zataz.com/?p=49216",
-  "https://www.zataz.com/?p=49223"
+  "https://www.zataz.com/?p=49223",
+  "https://www.zataz.com/?p=49227",
+  "https://www.zataz.com/?p=49233",
+  "https://www.zataz.com/?p=49248",
+  "https://www.zataz.com/?p=49263",
+  "https://www.zataz.com/?p=49268",
+  "https://www.zataz.com/?p=49275"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1545,7 +1558,11 @@
   "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
   "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
   "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+  "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1561,7 +1578,8 @@
   "https://krebsonsecurity.com/?p=74306",
   "https://krebsonsecurity.com/?p=74762",
   "https://krebsonsecurity.com/?p=74753",
-  "https://krebsonsecurity.com/?p=74668"
+  "https://krebsonsecurity.com/?p=74668",
+  "https://krebsonsecurity.com/?p=74848"
  ],
  "https://www.cert.ssi.gouv.fr/alerte/feed/": [
   "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
@@ -2897,7 +2915,8 @@
   "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-008/",
   "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-007/",
   "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-006/",
-  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-005/"
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2023-CTI-005/",
+  "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/"
  ],
  "https://cert.europa.eu/publications/security-advisories-rss": [
   "security-advisories-10950",
@@ -3427,7 +3446,19 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5151",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5157",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5153",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5179"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5179",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4191",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4237",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4243",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4285",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4283",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4304",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4307",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4333",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4371",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4408",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4438",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4432"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

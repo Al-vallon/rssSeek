@@ -183,7 +183,10 @@
   "https://korben.info/now/#edito-20261220T192522Z",
   "https://korben.info/saarbar-veille-vulnerabilites.html",
   "https://korben.info/dns-local-unbound.html",
-  "https://korben.info/fuite-ccijp-carte-de-presse.html"
+  "https://korben.info/fuite-ccijp-carte-de-presse.html",
+  "https://korben.info/apple-premiers-bureaux-3d.html",
+  "https://korben.info/openai-gpt-6-2-cyber-binaires.html",
+  "https://korben.info/easter-egg-windows-nt4-pilote-avi.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -540,7 +543,14 @@
   "https://securite.developpez.com/actu/390332/Microsoft-arrive-en-tete-du-classement-des-pannes-les-plus-importantes-de-2026-avec-le-plus-grand-nombre-de-pannes-signalees-en-une-seule-journee-dans-le-monde-soit-plus-d-un-million-de-signalements/",
   "https://securite.developpez.com/actu/390333/Un-policier-a-utilise-les-cameras-de-Flock-a-1-000-reprises-pour-surveiller-son-ex-femme-et-sa-fille-en-recourant-a-une-technologie-qualifiee-de-surveillance-de-masse-illegale-par-un-juge-federal/",
   "https://hardware.developpez.com/actu/390334/Un-cable-diplomatique-redige-a-Taiwan-suggere-que-les-Etats-Unis-ont-ignore-les-avertissements-concernant-un-detournement-systemique-et-a-grande-echelle-de-puces-d-IA-Nvidia-vers-la-Chine/",
-  "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/"
+  "https://jeux.developpez.com/actu/390358/Intelligence-artificielle-Un-developpeur-independant-decide-de-quitter-l-industrie-du-jeu-video-suite-au-clonage-en-20-minutes-d-un-de-ses-titres-developpe-pendant-5-ans-et-a-sa-mise-en-ligne-gratuite/",
+  "https://typescript.developpez.com/actu/390357/Microsoft-annonce-la-disponibilite-de-TypeScript-7-1-avec-un-certain-nombre-d-ajouts-de-raffinements-et-d-ameliorations-de-performance-notamment-l-amelioration-des-fonctionnalites-de-l-API/",
+  "https://droit.developpez.com/actu/390360/Le-Senat-americain-adopte-des-mesures-de-controle-des-exportations-de-puces-dans-le-sillage-du-scandale-Nvidia-ces-projets-de-loi-confereraient-le-pouvoir-de-reguler-les-exportations-de-puces-de-pointe/",
+  "https://web.developpez.com/actu/390361/Google-Search-exige-desormais-une-connexion-pour-l-acces-aux-resultats-au-dela-de-la-page-3-sur-PC-limitant-les-utilisateurs-a-environ-30-resultats-par-requete-pour-lutter-contre-le-scraping-automatise/",
+  "https://jeux.developpez.com/actu/390362/Le-moteur-de-jeux-video-Unity-est-disponible-en-version-6-7-et-prepare-l-arrivee-de-Unity-7/",
+  "https://intelligence-artificielle.developpez.com/actu/390370/Mustafa-Suleyman-patron-de-Microsoft-AI-estime-que-les-suppressions-d-emplois-liees-a-l-IA-necessiteront-une-hausse-des-impots-et-une-redistribution-des-richesses-pour-eviter-de-creuser-les-inegalites/",
+  "https://intelligence-artificielle.developpez.com/actu/390373/L-IA-peut-eroder-la-capacite-de-reflexion-des-travailleurs-et-ecoliers-selon-une-mise-en-garde-d-Anthropic-basee-sur-une-evaluation-d-une-cinquantaine-de-developpeurs-soumis-a-des-tests-de-programmation/",
+  "https://securite.developpez.com/actu/390379/Une-cyberattaque-devastatrice-a-permis-aux-pirates-de-derober-plus-de-100-millions-d-euros-a-la-banque-francaise-Credit-Mutuel-Arkea-le-parquet-de-Paris-juge-incertain-un-prejudice-initial-de-220-millions/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -702,20 +712,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50644817",
-  "https://news.ycombinator.com/item?id=50644980",
-  "https://news.ycombinator.com/item?id=50646108",
-  "https://news.ycombinator.com/item?id=50647161",
-  "https://news.ycombinator.com/item?id=50647181",
-  "https://news.ycombinator.com/item?id=50647673",
-  "https://news.ycombinator.com/item?id=50648050",
-  "https://news.ycombinator.com/item?id=50648365",
-  "https://news.ycombinator.com/item?id=50649834",
-  "https://news.ycombinator.com/item?id=50649864",
-  "https://news.ycombinator.com/item?id=50650892",
-  "https://news.ycombinator.com/item?id=50651117",
-  "https://news.ycombinator.com/item?id=50651719",
-  "https://news.ycombinator.com/item?id=50653667",
   "https://news.ycombinator.com/item?id=50652184",
   "https://news.ycombinator.com/item?id=50654289",
   "https://news.ycombinator.com/item?id=50655278",
@@ -1201,7 +1197,21 @@
   "https://news.ycombinator.com/item?id=50996047",
   "https://news.ycombinator.com/item?id=50997088",
   "https://news.ycombinator.com/item?id=50997451",
-  "https://news.ycombinator.com/item?id=50999227"
+  "https://news.ycombinator.com/item?id=50999227",
+  "https://news.ycombinator.com/item?id=50960488",
+  "https://news.ycombinator.com/item?id=50987780",
+  "https://news.ycombinator.com/item?id=50994523",
+  "https://news.ycombinator.com/item?id=50999318",
+  "https://news.ycombinator.com/item?id=50999499",
+  "https://news.ycombinator.com/item?id=50999634",
+  "https://news.ycombinator.com/item?id=51000025",
+  "https://news.ycombinator.com/item?id=51000756",
+  "https://news.ycombinator.com/item?id=51000839",
+  "https://news.ycombinator.com/item?id=51000903",
+  "https://news.ycombinator.com/item?id=51002442",
+  "https://news.ycombinator.com/item?id=51002896",
+  "https://news.ycombinator.com/item?id=51002983",
+  "https://news.ycombinator.com/item?id=51004044"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1562,7 +1572,12 @@
   "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
   "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
   "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+  "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+  "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+  "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+  "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3458,7 +3473,11 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4371",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4408",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4438",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4432"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4432",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4889",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2539",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2622",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2730"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

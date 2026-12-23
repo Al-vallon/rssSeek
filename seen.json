@@ -562,7 +562,9 @@
   "https://hardware.developpez.com/actu/390404/Les-controles-a-l-exportation-americains-sont-ils-voues-a-l-echec-Le-temoignage-du-secretaire-au-Commerce-Howard-Lutnick-revele-comment-cette-strategie-s-est-effondree-sur-fond-de-scandale-Nvidia/",
   "https://linux.developpez.com/actu/390405/La-version-25-4-de-MX-Linux-la-distribution-Linux-basee-sur-Debian-est-disponible-avec-des-noyaux-et-des-images-ISO-mis-a-jour-ainsi-que-des-ameliorations-apportees-au-programme-d-installation/",
   "https://onlyoffice.developpez.com/actu/390410/ONLYOFFICE-presente-les-evolutions-des-API-et-la-mise-a-jour-de-l-application-Android-pour-la-suite-bureautique-en-ligne-ONLYOFFICE-Docs-10-0-5/",
-  "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/"
+  "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/",
+  "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/",
+  "https://intelligence-artificielle.developpez.com/actu/390422/La-societe-chinoise-Moonshot-AI-menace-les-geants-americains-de-l-IA-en-devoilant-un-nouveau-modele-d-IA-Kimi-K3-2-Flash-qui-allie-rapidite-et-cout-reduit/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -725,15 +727,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50657265",
-  "https://news.ycombinator.com/item?id=50657530",
-  "https://news.ycombinator.com/item?id=50657645",
-  "https://news.ycombinator.com/item?id=50659841",
-  "https://news.ycombinator.com/item?id=50660180",
-  "https://news.ycombinator.com/item?id=50649040",
-  "https://news.ycombinator.com/item?id=50643158",
-  "https://news.ycombinator.com/item?id=50657346",
-  "https://news.ycombinator.com/item?id=50657392",
   "https://news.ycombinator.com/item?id=50662313",
   "https://news.ycombinator.com/item?id=50667726",
   "https://news.ycombinator.com/item?id=50667989",
@@ -1224,7 +1217,16 @@
   "https://news.ycombinator.com/item?id=51006486",
   "https://news.ycombinator.com/item?id=51006911",
   "https://news.ycombinator.com/item?id=51008586",
-  "https://news.ycombinator.com/item?id=51009951"
+  "https://news.ycombinator.com/item?id=51009951",
+  "https://news.ycombinator.com/item?id=50998293",
+  "https://news.ycombinator.com/item?id=51008021",
+  "https://news.ycombinator.com/item?id=51008888",
+  "https://news.ycombinator.com/item?id=51010557",
+  "https://news.ycombinator.com/item?id=51011848",
+  "https://news.ycombinator.com/item?id=51012156",
+  "https://news.ycombinator.com/item?id=51012173",
+  "https://news.ycombinator.com/item?id=51012951",
+  "https://news.ycombinator.com/item?id=51013015"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1756,7 +1758,8 @@
   "/node/25975",
   "/node/25978",
   "/node/25976",
-  "/node/25999"
+  "/node/25999",
+  "/node/26002"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -3005,24 +3008,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4421",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4417",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4481",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4511",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4461",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4518",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4549",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4544",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4571",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4612",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4616",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4636",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4646",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4705",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4780",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4782",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4783",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4784",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4785",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4786",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4787",
@@ -3504,7 +3489,25 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3564",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3570",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3649",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3702"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3702",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3715",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3742",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3754",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3828",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3824",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3860",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4006",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4032",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4051",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4056",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4146",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4196",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4297",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4387",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4521",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4584",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4653",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4715"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

@@ -192,7 +192,13 @@
   "https://korben.info/nvidia-app-capture-reindexation.html",
   "https://korben.info/utm-5-snapshots-vm-jetables.html",
   "https://korben.info/shieldbattery-starcraft.html",
-  "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html"
+  "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html",
+  "https://korben.info/figure-ai-400-robots-the-loop.html",
+  "https://korben.info/jai-remplace-mon-fidele-apple-studio-display-par-cet-ecran-6k-de-315-pouces-a-prix-canon.html",
+  "https://korben.info/litebox-microsoft-linux-windows.html",
+  "https://korben.info/syncthing-faille-isolation-dossiers.html",
+  "https://korben.info/desinstalleur-linux-ubuntu.html",
+  "https://korben.info/apollo-ambient.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -574,7 +580,17 @@
   "https://intelligence-artificielle.developpez.com/actu/390425/OpenAI-aurait-repousse-au-printemps-prochain-la-sortie-de-son-enceinte-connectee-en-raison-de-complications-liees-a-la-chaine-d-approvisionnement-et-de-tensions-juridiques-avec-Apple/",
   "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/",
   "https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/",
-  "https://intelligence-artificielle.developpez.com/actu/390436/Meta-aurait-diffuse-90-To-de-livres-pirates-via-le-site-Anna-s-Archive-dans-le-cadre-de-la-plus-grande-operation-de-piratage-de-l-histoire-2-000-serveurs-AWS-auraient-heberge-des-torrents-durant-21-mois/"
+  "https://intelligence-artificielle.developpez.com/actu/390436/Meta-aurait-diffuse-90-To-de-livres-pirates-via-le-site-Anna-s-Archive-dans-le-cadre-de-la-plus-grande-operation-de-piratage-de-l-histoire-2-000-serveurs-AWS-auraient-heberge-des-torrents-durant-21-mois/",
+  "https://onlyoffice.developpez.com/actu/390414/ONLYOFFICE-annonce-un-nouveau-plugin-Refine-pour-verifier-la-grammaire-dans-la-suite-bureautique-ONLYOFFICE-Desktop-Editors/",
+  "https://intelligence-artificielle.developpez.com/actu/390427/Amazon-met-fin-a-l-interdiction-des-agents-d-achat-bases-sur-l-IA-tiers-grace-a-un-accord-avec-Instinct-renversant-sa-politique-de-longue-date-qui-leur-interdisait-l-acces-a-son-site/",
+  "https://alm.developpez.com/actu/390428/Git-2-98-ameliore-les-operations-de-push-et-de-fetch-pour-les-depots-volumineux-grace-a-une-verification-incrementielle-de-la-connectivite-facultative-en-amont-de-Git-3-0/",
+  "https://hardware.developpez.com/actu/390429/Des-puces-americaines-equipaient-les-drones-iraniens-qui-ont-attaque-les-forces-americaines-notamment-les-puces-Jetson-Orin-et-Jetson-Thor-de-Nvidia-concues-pour-alimenter-la-robotique/",
+  "https://web.developpez.com/actu/390430/La-nouvelle-extension-de-navigateur-de-l-EFF-Just-the-Links-reduit-Google-et-Bing-a-uniquement-les-liens-une-astuce-qui-supprime-les-resumes-generes-par-l-IA-tout-en-conservant-les-outils-utiles/",
+  "https://intelligence-artificielle.developpez.com/actu/390435/25-000-infirmieres-de-Californie-sont-en-greve-pour-protester-contre-l-utilisation-de-l-IA-reclamant-des-garanties-contractuelles-contre-ce-que-leur-syndicat-qualifie-d-utilisation-dangereuse-de-l-IA/",
+  "https://linux.developpez.com/actu/390438/Mozilla-lance-un-script-universel-permettant-d-installer-le-navigateur-web-Firefox-sur-n-importe-quelle-distribution-Linux/",
+  "https://droit.developpez.com/actu/390439/La-Chine-denonce-l-emergence-d-un-rideau-de-silicium-alors-que-le-Congres-americain-a-durci-les-controles-sur-l-exportation-de-puces-d-IA-qui-pourraient-etre-soumises-a-une-geolocalisation-obligatoire/",
+  "https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/",
+  "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -737,14 +753,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50673688",
-  "https://news.ycombinator.com/item?id=50674218",
-  "https://news.ycombinator.com/item?id=50632052",
-  "https://news.ycombinator.com/item?id=50672521",
-  "https://news.ycombinator.com/item?id=50674452",
-  "https://news.ycombinator.com/item?id=50676390",
-  "https://news.ycombinator.com/item?id=50676672",
-  "https://news.ycombinator.com/item?id=50676723",
   "https://news.ycombinator.com/item?id=50676199",
   "https://news.ycombinator.com/item?id=50676752",
   "https://news.ycombinator.com/item?id=50678273",
@@ -1236,7 +1244,15 @@
   "https://news.ycombinator.com/item?id=51018472",
   "https://news.ycombinator.com/item?id=51019176",
   "https://news.ycombinator.com/item?id=51019266",
-  "https://news.ycombinator.com/item?id=51019938"
+  "https://news.ycombinator.com/item?id=51019938",
+  "https://news.ycombinator.com/item?id=51019482",
+  "https://news.ycombinator.com/item?id=51019777",
+  "https://news.ycombinator.com/item?id=51020354",
+  "https://news.ycombinator.com/item?id=51022690",
+  "https://news.ycombinator.com/item?id=51022703",
+  "https://news.ycombinator.com/item?id=51022963",
+  "https://news.ycombinator.com/item?id=51023153",
+  "https://news.ycombinator.com/item?id=51025885"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1610,7 +1626,16 @@
   "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
   "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
   "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+  "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1942,7 +1967,9 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",
@@ -3021,8 +3048,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4797",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4798",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2536",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3804",
@@ -3520,7 +3545,9 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1955",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2042",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2064",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2219"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2219",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2218",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2452"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

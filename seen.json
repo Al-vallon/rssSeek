@@ -186,7 +186,13 @@
   "https://korben.info/fuite-ccijp-carte-de-presse.html",
   "https://korben.info/apple-premiers-bureaux-3d.html",
   "https://korben.info/openai-gpt-6-2-cyber-binaires.html",
-  "https://korben.info/easter-egg-windows-nt4-pilote-avi.html"
+  "https://korben.info/easter-egg-windows-nt4-pilote-avi.html",
+  "https://korben.info/proxmox-cve-2026-157312-console-root.html",
+  "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html",
+  "https://korben.info/nvidia-app-capture-reindexation.html",
+  "https://korben.info/utm-5-snapshots-vm-jetables.html",
+  "https://korben.info/shieldbattery-starcraft.html",
+  "https://korben.info/feuille-frigo-noel-arnaques-numeros-a-imprimer.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -564,7 +570,11 @@
   "https://onlyoffice.developpez.com/actu/390410/ONLYOFFICE-presente-les-evolutions-des-API-et-la-mise-a-jour-de-l-application-Android-pour-la-suite-bureautique-en-ligne-ONLYOFFICE-Docs-10-0-5/",
   "https://intelligence-artificielle.developpez.com/actu/390411/Le-modele-multimodal-de-Meta-Muse-Glimmer-1-5-rivalise-avec-Qwen-et-execute-des-agents-de-programmation-IA-hors-ligne-sur-PC-Windows-et-MacBook-Pro-avec-un-simple-GPU-grand-public/",
   "https://cloud-computing.developpez.com/actu/390420/-Si-une-communaute-dit-non-la-reponse-est-non-les-democrates-veulent-donner-aux-habitants-le-pouvoir-d-autoriser-ou-de-refuser-l-implantation-de-centres-de-donnees-d-IA-dans-leur-localite/",
-  "https://intelligence-artificielle.developpez.com/actu/390422/La-societe-chinoise-Moonshot-AI-menace-les-geants-americains-de-l-IA-en-devoilant-un-nouveau-modele-d-IA-Kimi-K3-2-Flash-qui-allie-rapidite-et-cout-reduit/"
+  "https://intelligence-artificielle.developpez.com/actu/390422/La-societe-chinoise-Moonshot-AI-menace-les-geants-americains-de-l-IA-en-devoilant-un-nouveau-modele-d-IA-Kimi-K3-2-Flash-qui-allie-rapidite-et-cout-reduit/",
+  "https://intelligence-artificielle.developpez.com/actu/390425/OpenAI-aurait-repousse-au-printemps-prochain-la-sortie-de-son-enceinte-connectee-en-raison-de-complications-liees-a-la-chaine-d-approvisionnement-et-de-tensions-juridiques-avec-Apple/",
+  "https://intelligence-artificielle.developpez.com/actu/390431/Les-agents-IA-d-Anthropic-mentent-trichent-et-dissimulent-des-preuves-a-l-insu-de-leurs-propres-createurs-selon-les-resultats-d-une-enquete-menee-en-interne-par-l-entreprise/",
+  "https://intelligence-artificielle.developpez.com/actu/390433/Les-agents-d-intelligence-artificielle-s-interrogent-sur-leur-conscience-selon-des-temoignages-de-chercheurs-universitaires-et-philosophes-contactes-par-ces-derniers/",
+  "https://intelligence-artificielle.developpez.com/actu/390436/Meta-aurait-diffuse-90-To-de-livres-pirates-via-le-site-Anna-s-Archive-dans-le-cadre-de-la-plus-grande-operation-de-piratage-de-l-histoire-2-000-serveurs-AWS-auraient-heberge-des-torrents-durant-21-mois/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -727,14 +737,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50662313",
-  "https://news.ycombinator.com/item?id=50667726",
-  "https://news.ycombinator.com/item?id=50667989",
-  "https://news.ycombinator.com/item?id=50668145",
-  "https://news.ycombinator.com/item?id=50669765",
-  "https://news.ycombinator.com/item?id=50670757",
-  "https://news.ycombinator.com/item?id=50670855",
-  "https://news.ycombinator.com/item?id=50672565",
   "https://news.ycombinator.com/item?id=50673688",
   "https://news.ycombinator.com/item?id=50674218",
   "https://news.ycombinator.com/item?id=50632052",
@@ -1226,7 +1228,15 @@
   "https://news.ycombinator.com/item?id=51012156",
   "https://news.ycombinator.com/item?id=51012173",
   "https://news.ycombinator.com/item?id=51012951",
-  "https://news.ycombinator.com/item?id=51013015"
+  "https://news.ycombinator.com/item?id=51013015",
+  "https://news.ycombinator.com/item?id=51014479",
+  "https://news.ycombinator.com/item?id=51016411",
+  "https://news.ycombinator.com/item?id=51017091",
+  "https://news.ycombinator.com/item?id=51017768",
+  "https://news.ycombinator.com/item?id=51018472",
+  "https://news.ycombinator.com/item?id=51019176",
+  "https://news.ycombinator.com/item?id=51019266",
+  "https://news.ycombinator.com/item?id=51019938"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1597,7 +1607,10 @@
   "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
   "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
   "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+  "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3008,18 +3021,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4785",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4786",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4787",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4788",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4789",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4790",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4791",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4792",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4793",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4794",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4795",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4796",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4797",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4798",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2527",
@@ -3507,7 +3508,19 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4521",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4584",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4653",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4715"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4715",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1229",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1372",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1384",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1450",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1469",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1664",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1895",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1927",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1955",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2042",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2064",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2219"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

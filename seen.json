@@ -200,7 +200,9 @@
   "https://korben.info/desinstalleur-linux-ubuntu.html",
   "https://korben.info/apollo-ambient.html",
   "https://korben.info/tailscale-windows-98-hack-week.html",
-  "https://korben.info/telenoel-magazine-tele-noel.html"
+  "https://korben.info/telenoel-magazine-tele-noel.html",
+  "https://korben.info/tables-tableur-natif-macos.html",
+  "https://korben.info/kassis-1-2-dictee-vocale-mac.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -594,7 +596,12 @@
   "https://alm.developpez.com/actu/390440/GitLab-com-prend-desormais-en-charge-les-cles-SSH-post-quantiques-alors-que-les-agences-de-securite-encouragent-les-organisations-a-planifier-la-migration-vers-la-cryptographie-post-quantique/",
   "https://intelligence-artificielle.developpez.com/actu/390445/L-IA-a-t-elle-un-impact-sur-le-marche-du-travail-De-plus-en-plus-d-elements-tendent-a-le-confirmer-pour-ce-qui-est-du-developpement-de-logiciels-ou-l-on-migre-vers-la-delegation-d-execution-a-des-agents-d-IA/",
   "https://crypto.developpez.com/actu/390463/Une-enquete-a-utilise-l-IA-pour-identifier-des-portefeuilles-de-cryptomonnaies-suspects-ayant-transfere-des-centaines-de-millions-a-Trump-et-a-ses-fils-revelant-de-potentiels-conflits-d-interets-majeurs/",
-  "https://linux.developpez.com/actu/390464/Une-faille-vieille-de-8-ans-dans-le-noyau-Linux-permet-aux-pirates-d-obtenir-un-acces-root-La-vulnerabilite-d-elevation-locale-de-privileges-remonte-a-2018-et-affecte-la-plupart-des-distributions-majeures/"
+  "https://linux.developpez.com/actu/390464/Une-faille-vieille-de-8-ans-dans-le-noyau-Linux-permet-aux-pirates-d-obtenir-un-acces-root-La-vulnerabilite-d-elevation-locale-de-privileges-remonte-a-2018-et-affecte-la-plupart-des-distributions-majeures/",
+  "https://jetbrains.developpez.com/actu/390461/Un-cadeau-de-Noel-avant-l-heure-JetBrains-annonce-un-nouveau-plugin-Neovim-qui-offre-une-prise-en-charge-de-Java-et-Kotlin-notamment-les-fonctionnalites-intelligentes-de-l-EDI-JetBrains-IntelliJ-IDEA/",
+  "https://intelligence-artificielle.developpez.com/actu/390462/L-EFF-demande-a-Google-de-permettre-a-tous-les-utilisateurs-de-desactiver-l-IA-dans-son-moteur-de-recherche-Google-ne-vous-limitez-pas-aux-etablissements-scolaires-Donnez-a-chacun-le-choix/",
+  "https://intelligence-artificielle.developpez.com/actu/390476/Les-tarifs-abordables-de-DeepSeek-poussent-Anthropic-a-intensifier-son-lobbying-pour-une-reglementation-stricte-des-modeles-d-IA-a-poids-ouverts-afin-de-consolider-sa-position-et-proteger-ses-revenus/",
+  "https://intelligence-artificielle.developpez.com/actu/390481/Sans-aucune-intervention-humaine-Alpha-School-promet-de-dynamiser-l-education-des-enfants-grace-a-l-IA-Mais-certains-observateurs-expriment-des-craintes-de-voir-les-apprenants-plonges-dans-un-cercle-vicieux/",
+  "https://intelligence-artificielle.developpez.com/actu/390484/Sam-Altman-amenage-une-immense-propriete-d-environ-30-millions-de-dollars-incluant-un-possible-bunker-apocalyptique-ce-qui-souleve-des-questions-inquietantes-sur-les-risques-lies-a-l-IA/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -757,16 +764,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50680175",
-  "https://news.ycombinator.com/item?id=50681509",
-  "https://news.ycombinator.com/item?id=50681616",
-  "https://news.ycombinator.com/item?id=50641990",
-  "https://news.ycombinator.com/item?id=50682381",
-  "https://news.ycombinator.com/item?id=50682659",
-  "https://news.ycombinator.com/item?id=50683972",
-  "https://news.ycombinator.com/item?id=50684400",
-  "https://news.ycombinator.com/item?id=50686093",
-  "https://news.ycombinator.com/item?id=50665337",
   "https://news.ycombinator.com/item?id=50678242",
   "https://news.ycombinator.com/item?id=50680841",
   "https://news.ycombinator.com/item?id=50685643",
@@ -1256,7 +1253,17 @@
   "https://news.ycombinator.com/item?id=51001215",
   "https://news.ycombinator.com/item?id=51025260",
   "https://news.ycombinator.com/item?id=51026332",
-  "https://news.ycombinator.com/item?id=51027707"
+  "https://news.ycombinator.com/item?id=51027707",
+  "https://news.ycombinator.com/item?id=51010247",
+  "https://news.ycombinator.com/item?id=51028083",
+  "https://news.ycombinator.com/item?id=51028154",
+  "https://news.ycombinator.com/item?id=51028780",
+  "https://news.ycombinator.com/item?id=51029028",
+  "https://news.ycombinator.com/item?id=51030851",
+  "https://news.ycombinator.com/item?id=51030873",
+  "https://news.ycombinator.com/item?id=51031812",
+  "https://news.ycombinator.com/item?id=51032133",
+  "https://news.ycombinator.com/item?id=51033885"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1640,7 +1647,11 @@
   "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
   "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
   "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+  "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3054,17 +3065,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3452",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3450",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3474",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3485",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3481",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3501",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3522",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3521",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3585",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3605",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3618",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3703",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3836",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3942",
@@ -3553,7 +3553,18 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1776",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2031",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2599",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2745"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2745",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0280",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0408",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0462",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0614",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0774",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0861",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0985",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1252",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1088",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1346",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1279"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

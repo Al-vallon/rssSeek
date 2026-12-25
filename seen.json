@@ -616,7 +616,9 @@
   "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/",
   "https://intelligence-artificielle.developpez.com/actu/390515/Sam-Altman-d-OpenAI-met-en-garde-contre-le-fait-que-les-developpements-en-matiere-d-intelligence-artificielle-ont-atteint-un-tournant-critique-et-appelle-a-un-renforcement-en-matiere-de-regulation/",
   "https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/",
-  "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/"
+  "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/",
+  "https://intelligence-artificielle.developpez.com/actu/390525/Jensen-Huang-affirme-que-Nvidia-va-desormais-devenir-une-entreprise-pionniere-dans-le-domaine-des-modeles-d-IA-et-mise-sur-une-approche-ouverte-Nvidia-renforce-aussi-sa-gouvernance-interne/",
+  "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -779,11 +781,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50699609",
-  "https://news.ycombinator.com/item?id=50701050",
-  "https://news.ycombinator.com/item?id=50705136",
-  "https://news.ycombinator.com/item?id=50706614",
-  "https://news.ycombinator.com/item?id=50706635",
   "https://news.ycombinator.com/item?id=50707490",
   "https://news.ycombinator.com/item?id=50707834",
   "https://news.ycombinator.com/item?id=50707866",
@@ -1278,7 +1275,12 @@
   "https://news.ycombinator.com/item?id=51045657",
   "https://news.ycombinator.com/item?id=51046440",
   "https://news.ycombinator.com/item?id=51048937",
-  "https://news.ycombinator.com/item?id=51049398"
+  "https://news.ycombinator.com/item?id=51049398",
+  "https://news.ycombinator.com/item?id=51049880",
+  "https://news.ycombinator.com/item?id=51050196",
+  "https://news.ycombinator.com/item?id=51050528",
+  "https://news.ycombinator.com/item?id=51050669",
+  "https://news.ycombinator.com/item?id=51052051"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1677,7 +1679,10 @@
   "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
   "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3093,28 +3098,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3532",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3598",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3625",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4008",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3627",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3638",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3692",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4187",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4216",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4292",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4515",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4525",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4701",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4801",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4802",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3535",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3778",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4055",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4039",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4068",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4668",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4412",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4686",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4803",
@@ -3592,7 +3575,29 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5378",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5328",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5343",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5357"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5357",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5362",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5387",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5391",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5434",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5495",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5472",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5490",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5481",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5305",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5399",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0553",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0162",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1567",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-1257",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-2058",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0035",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0383",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1506",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1957",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0534",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1970"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

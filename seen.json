@@ -611,7 +611,12 @@
   "https://intelligence-artificielle.developpez.com/actu/390492/Anthropic-critique-apres-avoir-annonce-que-son-prochain-modele-Claude-Opus-bloquera-les-travaux-lies-au-pre-entrainement-des-LLM-y-compris-donnees-tokeniseurs-architectures-et-mise-a-l-echelle/",
   "https://securite.developpez.com/actu/390493/Des-cyberattaques-a-base-d-IA-sont-a-l-origine-de-la-panne-massive-subie-par-Allstate-Elles-font-suite-a-la-suppression-de-centaines-de-postes-dont-ceux-de-membres-de-ses-equipes-de-support-IT/",
   "https://intelligence-artificielle.developpez.com/actu/390507/Mistral-AI-lance-Mistral-Discovery-une-equipe-de-recherche-dont-l-objectif-est-d-utiliser-l-IA-pour-faire-progresser-la-recherche-scientifique-notamment-des-simulations-en-physique-quantique/",
-  "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/"
+  "https://windows.developpez.com/actu/390509/Microsoft-annonce-l-ensemble-d-utilitaires-systeme-PowerToys-0-103-apportant-une-amelioration-de-la-fiabilite-un-menu-de-la-barre-d-etat-de-la-palette-de-commandes-et-la-fonction-Coller-au-format-JPG/",
+  "https://intelligence-artificielle.developpez.com/actu/390512/-L-IA-est-aux-jeux-video-ce-qu-Ozempic-est-aux-stars-d-Hollywood-Tous-les-studios-s-en-servent-en-coulisses-mais-le-nient-en-public-selon-Cliff-Bleszinski-le-createur-de-Gears-of-War/",
+  "https://intelligence-artificielle.developpez.com/actu/390514/Boris-Cherny-createur-de-Claude-Code-affirme-que-nous-entrons-dans-la-singularite-logicielle-un-stade-ou-il-devient-plus-rapide-de-developper-un-logiciel-que-de-le-planifier/",
+  "https://intelligence-artificielle.developpez.com/actu/390515/Sam-Altman-d-OpenAI-met-en-garde-contre-le-fait-que-les-developpements-en-matiere-d-intelligence-artificielle-ont-atteint-un-tournant-critique-et-appelle-a-un-renforcement-en-matiere-de-regulation/",
+  "https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/",
+  "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -774,12 +779,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50695539",
-  "https://news.ycombinator.com/item?id=50698834",
-  "https://news.ycombinator.com/item?id=50698903",
-  "https://news.ycombinator.com/item?id=50699057",
-  "https://news.ycombinator.com/item?id=50699217",
-  "https://news.ycombinator.com/item?id=50699391",
   "https://news.ycombinator.com/item?id=50699609",
   "https://news.ycombinator.com/item?id=50701050",
   "https://news.ycombinator.com/item?id=50705136",
@@ -1273,7 +1272,13 @@
   "https://news.ycombinator.com/item?id=51030842",
   "https://news.ycombinator.com/item?id=51032936",
   "https://news.ycombinator.com/item?id=51043148",
-  "https://news.ycombinator.com/item?id=51043296"
+  "https://news.ycombinator.com/item?id=51043296",
+  "https://news.ycombinator.com/item?id=51045551",
+  "https://news.ycombinator.com/item?id=51045612",
+  "https://news.ycombinator.com/item?id=51045657",
+  "https://news.ycombinator.com/item?id=51046440",
+  "https://news.ycombinator.com/item?id=51048937",
+  "https://news.ycombinator.com/item?id=51049398"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1667,7 +1672,12 @@
   "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
   "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3083,24 +3093,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3978",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4189",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4473",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4675",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2970",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0734",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0555",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1755",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2121",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2653",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2658",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2938",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2987",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3107",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3147",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3160",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3180",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3456",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3532",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3598",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3625",
@@ -3582,7 +3574,25 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4923",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4935",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5007",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5036"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5036",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5058",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5069",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5114",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5165",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5167",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5193",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5228",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5227",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5255",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5256",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5250",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5272",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5309",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5366",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5378",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5328",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5343",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5357"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

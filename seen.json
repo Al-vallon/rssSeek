@@ -618,7 +618,8 @@
   "https://intelligence-artificielle.developpez.com/actu/390517/L-IA-Claude-refuse-desormais-de-nombreux-calculs-Des-mathematiciens-rapportent-que-les-nouveaux-garde-fous-d-Anthropic-rendent-Opus-5-6-et-Sonnet-5-6-inutilisables-pour-certaines-recherches-legitimes/",
   "https://intelligence-artificielle.developpez.com/actu/390519/-L-intelligence-artificielle-n-est-pas-humaine-Un-projet-de-loi-texan-vise-a-priver-les-chatbots-de-droits-juridiques-et-de-la-qualite-de-personne-morale/",
   "https://intelligence-artificielle.developpez.com/actu/390525/Jensen-Huang-affirme-que-Nvidia-va-desormais-devenir-une-entreprise-pionniere-dans-le-domaine-des-modeles-d-IA-et-mise-sur-une-approche-ouverte-Nvidia-renforce-aussi-sa-gouvernance-interne/",
-  "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/"
+  "https://droit.developpez.com/actu/390528/Un-etre-humain-a-t-il-seulement-jete-un-oeil-a-votre-curriculum-vitae-Les-syndicats-et-les-etudiants-reclament-une-reglementation-sur-le-tri-par-IA-des-candidatures/",
+  "https://windows.developpez.com/actu/390531/Microsoft-va-integrer-un-pilote-NVMe-natif-a-Windows-11-ce-qui-ameliorera-nettement-les-performances-des-SSD-et-reduira-l-utilisation-du-processeur-l-entreprise-daigne-enfin-repondre-a-un-vrai-besoin/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -781,12 +782,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50707490",
-  "https://news.ycombinator.com/item?id=50707834",
-  "https://news.ycombinator.com/item?id=50707866",
-  "https://news.ycombinator.com/item?id=50707904",
-  "https://news.ycombinator.com/item?id=50708657",
-  "https://news.ycombinator.com/item?id=50709211",
   "https://news.ycombinator.com/item?id=50709585",
   "https://news.ycombinator.com/item?id=50710269",
   "https://news.ycombinator.com/item?id=50712373",
@@ -1280,7 +1275,13 @@
   "https://news.ycombinator.com/item?id=51050196",
   "https://news.ycombinator.com/item?id=51050528",
   "https://news.ycombinator.com/item?id=51050669",
-  "https://news.ycombinator.com/item?id=51052051"
+  "https://news.ycombinator.com/item?id=51052051",
+  "https://news.ycombinator.com/item?id=51047663",
+  "https://news.ycombinator.com/item?id=51052301",
+  "https://news.ycombinator.com/item?id=51052363",
+  "https://news.ycombinator.com/item?id=51053147",
+  "https://news.ycombinator.com/item?id=51053188",
+  "https://news.ycombinator.com/item?id=51054158"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1682,7 +1683,8 @@
   "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
   "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
   "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3098,29 +3100,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4412",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4686",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4803",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4804",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4805",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4806",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4807",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4808",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4809",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4810",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4811",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4812",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4813",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4814",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4815",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4816",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4817",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4818",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4819",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4820",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4821",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4822",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4823",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4824",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4416",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4658",
@@ -3597,7 +3576,30 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1506",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1957",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0534",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1970"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-1970",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3743",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4008",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4055",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4187",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4525",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1188",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0801",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0867",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1197",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0920",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1320",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1607",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1722",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1504",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1613",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1875",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1888",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3251",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2057",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2124",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2173",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3050",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2230"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-76023",

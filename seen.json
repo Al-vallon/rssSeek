@@ -217,7 +217,14 @@
   "https://korben.info/odysseus-gestionnaire-fichiers-linux.html",
   "https://korben.info/windows-3-1-code-source-fuite.html",
   "https://korben.info/shellvetica-unix-police-truetype.html",
-  "https://korben.info/reseaux-neurones-super-mario-bros.html"
+  "https://korben.info/reseaux-neurones-super-mario-bros.html",
+  "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
+  "https://korben.info/now/#edito-20261229T073827Z",
+  "https://korben.info/remake-unreal-tournament-99.html",
+  "https://korben.info/tinydroid-applis-android-50-mo.html",
+  "https://korben.info/airpods-pro-3-bug-stockage-iphone.html",
+  "https://korben.info/starlink-terminal-40c3.html",
+  "https://korben.info/combien-coute-un-robot.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -658,7 +665,9 @@
   "https://intelligence-artificielle.developpez.com/actu/390582/Google-affirme-mettre-en-place-des-garde-fous-pour-empecher-l-IA-Gemini-d-affaiblir-la-cryptographie-a-la-suite-de-longues-discussions-avec-des-experts-en-securite-et-d-un-dialogue-avec-le-gouvernement-US/",
   "https://emploi.developpez.com/actu/390583/Le-mot-de-l-annee-au-Japon-est-gyurareru-un-terme-qui-designe-la-peur-de-perdre-son-emploi-au-profit-de-l-IA-en-reference-a-la-singularite-moment-ou-l-IA-depassera-l-intelligence-humaine/",
   "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/",
-  "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/"
+  "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/",
+  "https://intelligence-artificielle.developpez.com/actu/390611/Anthropic-volerait-il-les-travaux-des-chercheurs-et-bloquerait-il-leurs-comptes-Des-utilisateurs-rapportent-que-leurs-idees-inedites-partagees-avec-l-IA-Claude-ont-ete-exploitees-par-le-laboratoire-d-IA/",
+  "https://intelligence-artificielle.developpez.com/actu/390614/Un-ingenieur-d-Anthropic-estime-que-Claude-devrait-etre-autorise-a-tuer-dans-certains-cas-et-compare-l-autonomie-letale-de-l-IA-aux-interventions-des-forces-de-l-ordre-et-aux-actes-de-guerre-autorises/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -822,12 +831,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50772977",
-  "https://news.ycombinator.com/item?id=50773224",
-  "https://news.ycombinator.com/item?id=50774578",
-  "https://news.ycombinator.com/item?id=50775641",
-  "https://news.ycombinator.com/item?id=50775795",
-  "https://news.ycombinator.com/item?id=50776787",
   "https://news.ycombinator.com/item?id=50777628",
   "https://news.ycombinator.com/item?id=50777949",
   "https://news.ycombinator.com/item?id=50778049",
@@ -1321,7 +1324,13 @@
   "https://news.ycombinator.com/item?id=51093501",
   "https://news.ycombinator.com/item?id=51093837",
   "https://news.ycombinator.com/item?id=51093851",
-  "https://news.ycombinator.com/item?id=51093899"
+  "https://news.ycombinator.com/item?id=51093899",
+  "https://news.ycombinator.com/item?id=51069475",
+  "https://news.ycombinator.com/item?id=51092939",
+  "https://news.ycombinator.com/item?id=51095312",
+  "https://news.ycombinator.com/item?id=51097400",
+  "https://news.ycombinator.com/item?id=51097445",
+  "https://news.ycombinator.com/item?id=51097527"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1410,7 +1419,10 @@
   "https://www.zataz.com/?p=49302",
   "https://www.zataz.com/?p=49308",
   "https://www.zataz.com/?p=49311",
-  "https://www.zataz.com/?p=49316"
+  "https://www.zataz.com/?p=49316",
+  "https://www.zataz.com/?p=49322",
+  "https://www.zataz.com/?p=49332",
+  "https://www.zataz.com/?p=49340"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1740,7 +1752,15 @@
   "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
   "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
   "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3160,15 +3180,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1031",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1217",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1405",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1307",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1870",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2004",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2008",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2025",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2052",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2065",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2119",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2208",
@@ -3659,7 +3670,16 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0514",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0725",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0880",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1038"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1038",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0421",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1828",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1933",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1963",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2209",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2248",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2281",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2384",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2413"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-70056",

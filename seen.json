@@ -657,7 +657,8 @@
   "https://hardware.developpez.com/actu/390580/La-penurie-de-puces-devrait-s-aggraver-en-2027-Donald-Trump-redoute-une-guerre-commerciale-a-grande-echelle-et-l-etau-chinois-sur-les-terres-rares-pourrait-freiner-la-production-mondiale/",
   "https://intelligence-artificielle.developpez.com/actu/390582/Google-affirme-mettre-en-place-des-garde-fous-pour-empecher-l-IA-Gemini-d-affaiblir-la-cryptographie-a-la-suite-de-longues-discussions-avec-des-experts-en-securite-et-d-un-dialogue-avec-le-gouvernement-US/",
   "https://emploi.developpez.com/actu/390583/Le-mot-de-l-annee-au-Japon-est-gyurareru-un-terme-qui-designe-la-peur-de-perdre-son-emploi-au-profit-de-l-IA-en-reference-a-la-singularite-moment-ou-l-IA-depassera-l-intelligence-humaine/",
-  "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/"
+  "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/",
+  "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -821,16 +822,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50768834",
-  "https://news.ycombinator.com/item?id=50769342",
-  "https://news.ycombinator.com/item?id=50769052",
-  "https://news.ycombinator.com/item?id=50770294",
-  "https://news.ycombinator.com/item?id=50770393",
-  "https://news.ycombinator.com/item?id=50770612",
-  "https://news.ycombinator.com/item?id=50770896",
-  "https://news.ycombinator.com/item?id=50770970",
-  "https://news.ycombinator.com/item?id=50771319",
-  "https://news.ycombinator.com/item?id=50772169",
   "https://news.ycombinator.com/item?id=50772977",
   "https://news.ycombinator.com/item?id=50773224",
   "https://news.ycombinator.com/item?id=50774578",
@@ -1320,7 +1311,17 @@
   "https://news.ycombinator.com/item?id=51086611",
   "https://news.ycombinator.com/item?id=51086663",
   "https://news.ycombinator.com/item?id=51086990",
-  "https://news.ycombinator.com/item?id=51087429"
+  "https://news.ycombinator.com/item?id=51087429",
+  "https://news.ycombinator.com/item?id=51036649",
+  "https://news.ycombinator.com/item?id=51089265",
+  "https://news.ycombinator.com/item?id=51090336",
+  "https://news.ycombinator.com/item?id=51090466",
+  "https://news.ycombinator.com/item?id=51092981",
+  "https://news.ycombinator.com/item?id=51093131",
+  "https://news.ycombinator.com/item?id=51093501",
+  "https://news.ycombinator.com/item?id=51093837",
+  "https://news.ycombinator.com/item?id=51093851",
+  "https://news.ycombinator.com/item?id=51093899"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1405,7 +1406,11 @@
   "https://www.zataz.com/?p=49275",
   "https://www.zataz.com/?p=49287",
   "https://www.zataz.com/?p=49290",
-  "https://www.zataz.com/?p=49297"
+  "https://www.zataz.com/?p=49297",
+  "https://www.zataz.com/?p=49302",
+  "https://www.zataz.com/?p=49308",
+  "https://www.zataz.com/?p=49311",
+  "https://www.zataz.com/?p=49316"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1729,7 +1734,13 @@
   "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
   "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
   "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-  "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+  "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+  "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+  "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+  "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -1893,7 +1904,8 @@
   "/node/25976",
   "/node/25999",
   "/node/26002",
-  "/node/26007"
+  "/node/26007",
+  "/node/26017"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -3148,18 +3160,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2241",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0030",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0119",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0215",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0421",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0324",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0564",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0632",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0680",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1700",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0690",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0827",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1031",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1217",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1405",
@@ -3647,7 +3647,19 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0047",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0453",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0844",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1452"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1452",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5346",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5444",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5374",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5091",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1322",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1337",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-3558",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0244",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0514",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0725",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0880",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1038"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-70056",

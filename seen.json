@@ -224,7 +224,11 @@
   "https://korben.info/tinydroid-applis-android-50-mo.html",
   "https://korben.info/airpods-pro-3-bug-stockage-iphone.html",
   "https://korben.info/starlink-terminal-40c3.html",
-  "https://korben.info/combien-coute-un-robot.html"
+  "https://korben.info/combien-coute-un-robot.html",
+  "https://korben.info/linux-man-pages-financement.html",
+  "https://korben.info/tailscale-agents-ia-acces-reseau.html",
+  "https://korben.info/stem-fission.html",
+  "https://korben.info/iphone-bund-diensthandy.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -667,7 +671,17 @@
   "https://windows.developpez.com/actu/390603/Microsoft-rend-payants-les-sept-outils-d-IA-de-Notepad-et-celui-de-creation-d-images-de-Paint-sous-Windows-11-Les-abonnements-commencent-a-9-99-par-mois/",
   "https://intelligence-artificielle.developpez.com/actu/390605/La-politique-de-confidentialite-de-PlayStation-precise-desormais-que-Sony-s-autorise-a-utiliser-vos-donnees-personnelles-pour-entrainer-des-modeles-d-IA-et-d-apprentissage-automatique-sans-option-de-refus/",
   "https://intelligence-artificielle.developpez.com/actu/390611/Anthropic-volerait-il-les-travaux-des-chercheurs-et-bloquerait-il-leurs-comptes-Des-utilisateurs-rapportent-que-leurs-idees-inedites-partagees-avec-l-IA-Claude-ont-ete-exploitees-par-le-laboratoire-d-IA/",
-  "https://intelligence-artificielle.developpez.com/actu/390614/Un-ingenieur-d-Anthropic-estime-que-Claude-devrait-etre-autorise-a-tuer-dans-certains-cas-et-compare-l-autonomie-letale-de-l-IA-aux-interventions-des-forces-de-l-ordre-et-aux-actes-de-guerre-autorises/"
+  "https://intelligence-artificielle.developpez.com/actu/390614/Un-ingenieur-d-Anthropic-estime-que-Claude-devrait-etre-autorise-a-tuer-dans-certains-cas-et-compare-l-autonomie-letale-de-l-IA-aux-interventions-des-forces-de-l-ordre-et-aux-actes-de-guerre-autorises/",
+  "https://intelligence-artificielle.developpez.com/actu/390608/Le-PDG-de-Microsoft-Satya-Nadella-doute-que-l-IA-ameliore-la-vie-des-gens-et-exhorte-les-entreprises-a-privilegier-un-impact-concret-plutot-que-des-modeles-toujours-plus-puissants/",
+  "https://droit.developpez.com/actu/390609/Craignant-la-colere-de-la-Chine-Donald-Trump-refuse-de-signer-le-projet-de-loi-AI-Chip-Export-Controls-Modernization-Act-mais-le-laissera-entrer-en-vigueur-puisqu-il-n-y-opposera-pas-non-plus-son-veto/",
+  "https://embarque.developpez.com/actu/390610/Des-le-29-decembre-la-Chine-restreint-l-exportation-de-robots-dotes-de-jambes-et-de-technologies-associees-ces-machines-ayant-des-usages-militaires-manifestes-de-la-reconnaissance-au-deminage/",
+  "https://droit.developpez.com/actu/390613/Singapour-a-mis-en-examen-la-societe-de-cloud-computing-Megaspeed-International-pour-avoir-transfere-illegalement-576-serveurs-equipes-de-puces-IA-de-pointe-Nvidia-a-une-autre-societe-singapourienne/",
+  "https://intelligence-artificielle.developpez.com/actu/390626/Si-vous-craignez-que-l-IA-ne-sonne-le-glas-des-filieres-artistiques-vous-allez-detester-ce-qui-se-passe-en-Chine-plus-de-12-000-cursus-universitaires-ont-ete-supprime-en-cinq-ans-au-profit-de-l-IA/",
+  "https://rust.developpez.com/actu/390629/La-version-1-101-du-langage-de-programmation-Rust-est-disponible-avec-un-nouveau-wrapper-SyncView-des-controles-de-compilation-plus-precis-et-le-masquage-des-chemins-d-acces-absolus-dans-Cargo/",
+  "https://intelligence-artificielle.developpez.com/actu/390632/-DeClaude-Yann-LeCun-et-d-autres-figures-de-l-IA-appellent-a-boycotter-Claude-et-a-transferer-les-charges-de-travail-ailleurs-apres-l-ajout-des-nouvelles-restrictions-strictes-par-Anthropic/",
+  "https://intelligence-artificielle.developpez.com/actu/390637/Google-affirme-qu-un-pirate-a-derobe-les-modeles-d-IA-Gemini-4-Hydrogen-et-Carbon-apres-s-etre-introduit-dans-un-environnement-de-test-cloud-en-exploitant-une-faille-liee-aux-identifiants-d-un-employe/",
+  "https://intelligence-artificielle.developpez.com/actu/390638/Anthropic-supprime-une-fonctionnalite-de-Claude-qui-analysait-vos-appareils-a-votre-insu-le-module-non-documente-Umber-Finch-collectait-secretement-des-informations-sur-votre-ordinateur/",
+  "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -706,7 +720,8 @@
   "https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
   "https://github.blog/highlights-from-git-2-98",
   "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-  "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
+  "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+  "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -831,15 +846,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50777628",
-  "https://news.ycombinator.com/item?id=50777949",
-  "https://news.ycombinator.com/item?id=50778049",
-  "https://news.ycombinator.com/item?id=50778105",
-  "https://news.ycombinator.com/item?id=50722008",
-  "https://news.ycombinator.com/item?id=50761662",
-  "https://news.ycombinator.com/item?id=50776982",
-  "https://news.ycombinator.com/item?id=50777765",
-  "https://news.ycombinator.com/item?id=50778976",
   "https://news.ycombinator.com/item?id=50779419",
   "https://news.ycombinator.com/item?id=50779630",
   "https://news.ycombinator.com/item?id=50780145",
@@ -1330,7 +1336,16 @@
   "https://news.ycombinator.com/item?id=51095312",
   "https://news.ycombinator.com/item?id=51097400",
   "https://news.ycombinator.com/item?id=51097445",
-  "https://news.ycombinator.com/item?id=51097527"
+  "https://news.ycombinator.com/item?id=51097527",
+  "https://news.ycombinator.com/item?id=51101836",
+  "https://news.ycombinator.com/item?id=51102377",
+  "https://news.ycombinator.com/item?id=51104011",
+  "https://news.ycombinator.com/item?id=51104263",
+  "https://news.ycombinator.com/item?id=51105330",
+  "https://news.ycombinator.com/item?id=51106023",
+  "https://news.ycombinator.com/item?id=51106419",
+  "https://news.ycombinator.com/item?id=51107845",
+  "https://news.ycombinator.com/item?id=51109070"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1422,7 +1437,10 @@
   "https://www.zataz.com/?p=49316",
   "https://www.zataz.com/?p=49322",
   "https://www.zataz.com/?p=49332",
-  "https://www.zataz.com/?p=49340"
+  "https://www.zataz.com/?p=49340",
+  "https://www.zataz.com/?p=49348",
+  "https://www.zataz.com/?p=49369",
+  "https://www.zataz.com/?p=49372"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1760,7 +1778,14 @@
   "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
   "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
   "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",

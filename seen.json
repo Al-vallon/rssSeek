@@ -696,7 +696,10 @@
   "https://intelligence-artificielle.developpez.com/actu/390658/Elon-Musk-Sam-Altman-Mark-Zuckerberg-Sundar-Pichai-et-Dario-Amodei-ont-accepte-de-temoigner-devant-le-Congres-sur-la-securite-de-l-IA-apres-des-intrusions-de-modeles-d-IA-dans-d-autres-entreprises/",
   "https://intelligence-artificielle.developpez.com/actu/390659/Preparez-vous-a-l-arrivee-de-l-IA-dans-votre-cerveau-le-secteur-des-interfaces-cerveau-machine-est-passe-des-prototypes-experimentaux-aux-essais-cliniques-pivots-et-aux-premieres-autorisations-commerciales/",
   "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/",
-  "https://intelligence-artificielle.developpez.com/actu/390662/Les-chatbots-IA-sont-si-soucieux-de-satisfaire-les-utilisateurs-qu-en-cas-de-desaccord-ils-renoncent-a-des-conseils-medicaux-pouvant-sauver-des-vies-Cette-flagornerie-a-coute-la-vie-a-certains-utilisateurs/"
+  "https://intelligence-artificielle.developpez.com/actu/390662/Les-chatbots-IA-sont-si-soucieux-de-satisfaire-les-utilisateurs-qu-en-cas-de-desaccord-ils-renoncent-a-des-conseils-medicaux-pouvant-sauver-des-vies-Cette-flagornerie-a-coute-la-vie-a-certains-utilisateurs/",
+  "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
+  "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/",
+  "https://reseau.developpez.com/actu/390685/SpaceX-sollicite-l-autorisation-de-deployer-une-constellation-de-605-satellites-baptisee-Lunarlink-qui-assurerait-une-connectivite-a-la-surface-de-la-Lune-et-dans-l-espace-situe-entre-la-Terre-et-la-Lune/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -736,7 +739,8 @@
   "https://github.blog/highlights-from-git-2-98",
   "https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
   "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
-  "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong"
+  "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+  "https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"
  ],
  "https://dev.to/feed": [
   "https://dev.to/ellisthornton7395/implement-direct-to-storage-browser-uploads-for-web-apps-nodejs-explained-57pd",
@@ -861,18 +865,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50788570",
-  "https://news.ycombinator.com/item?id=50788769",
-  "https://news.ycombinator.com/item?id=50789142",
-  "https://news.ycombinator.com/item?id=50790089",
-  "https://news.ycombinator.com/item?id=50790743",
-  "https://news.ycombinator.com/item?id=50792816",
-  "https://news.ycombinator.com/item?id=50792971",
-  "https://news.ycombinator.com/item?id=50793627",
-  "https://news.ycombinator.com/item?id=50793983",
-  "https://news.ycombinator.com/item?id=50794287",
-  "https://news.ycombinator.com/item?id=50794739",
-  "https://news.ycombinator.com/item?id=50795676",
   "https://news.ycombinator.com/item?id=50797207",
   "https://news.ycombinator.com/item?id=50797321",
   "https://news.ycombinator.com/item?id=50797510",
@@ -1360,7 +1352,19 @@
   "https://news.ycombinator.com/item?id=51110347",
   "https://news.ycombinator.com/item?id=51114459",
   "https://news.ycombinator.com/item?id=51115249",
-  "https://news.ycombinator.com/item?id=51117176"
+  "https://news.ycombinator.com/item?id=51117176",
+  "https://news.ycombinator.com/item?id=51077779",
+  "https://news.ycombinator.com/item?id=51115843",
+  "https://news.ycombinator.com/item?id=51118740",
+  "https://news.ycombinator.com/item?id=51119124",
+  "https://news.ycombinator.com/item?id=51120843",
+  "https://news.ycombinator.com/item?id=51120884",
+  "https://news.ycombinator.com/item?id=51120999",
+  "https://news.ycombinator.com/item?id=51121362",
+  "https://news.ycombinator.com/item?id=51121469",
+  "https://news.ycombinator.com/item?id=51121758",
+  "https://news.ycombinator.com/item?id=51121955",
+  "https://news.ycombinator.com/item?id=51123718"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1980,7 +1984,8 @@
   "/node/26002",
   "/node/26007",
   "/node/26017",
-  "/node/26022"
+  "/node/26022",
+  "/node/26031"
  ],
  "https://www.cert.ssi.gouv.fr/avis/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
@@ -3238,19 +3243,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2906",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3044",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2682",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2850",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2923",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2980",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3042",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3039",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3094",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3159",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3334",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3498",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3534",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3583",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3626",
@@ -3737,7 +3729,20 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3603",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3758",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3802",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3964"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3964",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4309",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4314",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4485",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4528",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4570",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4646",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4712",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4702",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4691",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4769",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4787",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4795",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5032"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-70056",

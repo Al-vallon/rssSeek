@@ -228,7 +228,12 @@
   "https://korben.info/linux-man-pages-financement.html",
   "https://korben.info/tailscale-agents-ia-acces-reseau.html",
   "https://korben.info/stem-fission.html",
-  "https://korben.info/iphone-bund-diensthandy.html"
+  "https://korben.info/iphone-bund-diensthandy.html",
+  "https://korben.info/squarefoot-tamagotchi-explorer.html",
+  "https://korben.info/freenet-1-0.html",
+  "https://korben.info/windows-98-mac-apple-silicon-neo98.html",
+  "https://korben.info/windroid-windows-10-mobile-android.html",
+  "https://korben.info/asus-faille-touchpad-pilotes.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -682,7 +687,16 @@
   "https://intelligence-artificielle.developpez.com/actu/390637/Google-affirme-qu-un-pirate-a-derobe-les-modeles-d-IA-Gemini-4-Hydrogen-et-Carbon-apres-s-etre-introduit-dans-un-environnement-de-test-cloud-en-exploitant-une-faille-liee-aux-identifiants-d-un-employe/",
   "https://intelligence-artificielle.developpez.com/actu/390638/Anthropic-supprime-une-fonctionnalite-de-Claude-qui-analysait-vos-appareils-a-votre-insu-le-module-non-documente-Umber-Finch-collectait-secretement-des-informations-sur-votre-ordinateur/",
   "https://droit.developpez.com/actu/390645/Un-nouveau-projet-de-loi-oblige-les-Americains-a-communiquer-leur-nom-leur-numero-de-telephone-et-leur-adresse-IP-pour-telecharger-une-intelligence-artificielle-chinoise/",
-  "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/"
+  "https://intelligence-artificielle.developpez.com/actu/390650/-Ils-pourraient-debrancher-la-prise-De-plus-en-plus-d-entreprises-et-institutions-de-l-UE-abandonnent-les-solutions-d-IA-americaines-au-profit-d-alternatives-locales-ou-ouvertes/",
+  "https://droit.developpez.com/actu/390652/Vladimir-Poutine-signe-une-loi-lui-donnant-le-pouvoir-de-restreindre-par-decret-presidentiel-l-acces-a-Internet-et-aux-telecommunications-en-Russie-sans-l-accord-du-Parlement/",
+  "https://intelligence-artificielle.developpez.com/actu/390653/Le-FBI-enquete-sur-la-cyberattaque-visant-Google-au-cours-de-laquelle-un-pirate-informatique-aurait-derobe-du-code-proprietaire-appartenant-a-deux-de-ses-modeles-d-IA-les-plus-avances/",
+  "https://linux.developpez.com/actu/390654/Une-faille-vieille-de-26-ans-dans-la-bibliotheque-glibc-permet-aux-utilisateurs-locaux-d-obtenir-les-privileges-root-sur-la-plupart-des-distributions-Linux-via-des-programmes-setuid-comme-su-et-sudo/",
+  "https://intelligence-artificielle.developpez.com/actu/390655/-Je-commence-a-avoir-l-impression-qu-il-faudrait-qu-un-avocat-soit-present-quand-je-parle-a-Claude-un-createur-denonce-le-comportement-excessivement-rigide-de-l-IA-Claude-qui-bloque-son-travail/",
+  "https://intelligence-artificielle.developpez.com/actu/390657/Le-roi-Charles-III-met-en-garde-contre-les-dangers-de-l-IA-et-des-technologies-en-pleine-evolution-en-s-interrogeant-sur-ce-qui-distingue-la-compassion-et-l-altruisme-humains-de-ceux-des-machines/",
+  "https://intelligence-artificielle.developpez.com/actu/390658/Elon-Musk-Sam-Altman-Mark-Zuckerberg-Sundar-Pichai-et-Dario-Amodei-ont-accepte-de-temoigner-devant-le-Congres-sur-la-securite-de-l-IA-apres-des-intrusions-de-modeles-d-IA-dans-d-autres-entreprises/",
+  "https://intelligence-artificielle.developpez.com/actu/390659/Preparez-vous-a-l-arrivee-de-l-IA-dans-votre-cerveau-le-secteur-des-interfaces-cerveau-machine-est-passe-des-prototypes-experimentaux-aux-essais-cliniques-pivots-et-aux-premieres-autorisations-commerciales/",
+  "https://intelligence-artificielle.developpez.com/actu/390661/Claude-Opus-5-6-cree-ses-propres-regles-sans-en-informer-les-utilisateurs-Anthropic-reconnaissant-que-l-IA-Claude-a-tendance-a-imposer-des-restrictions-inutiles-et-a-modifier-les-donnees-sans-avertissement/",
+  "https://intelligence-artificielle.developpez.com/actu/390662/Les-chatbots-IA-sont-si-soucieux-de-satisfaire-les-utilisateurs-qu-en-cas-de-desaccord-ils-renoncent-a-des-conseils-medicaux-pouvant-sauver-des-vies-Cette-flagornerie-a-coute-la-vie-a-certains-utilisateurs/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -847,14 +861,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50783703",
-  "https://news.ycombinator.com/item?id=50784058",
-  "https://news.ycombinator.com/item?id=50784883",
-  "https://news.ycombinator.com/item?id=50785014",
-  "https://news.ycombinator.com/item?id=50785772",
-  "https://news.ycombinator.com/item?id=50787332",
-  "https://news.ycombinator.com/item?id=50787397",
-  "https://news.ycombinator.com/item?id=50788025",
   "https://news.ycombinator.com/item?id=50788570",
   "https://news.ycombinator.com/item?id=50788769",
   "https://news.ycombinator.com/item?id=50789142",
@@ -1346,7 +1352,15 @@
   "https://news.ycombinator.com/item?id=51109767",
   "https://news.ycombinator.com/item?id=51110905",
   "https://news.ycombinator.com/item?id=51111927",
-  "https://news.ycombinator.com/item?id=51112813"
+  "https://news.ycombinator.com/item?id=51112813",
+  "https://news.ycombinator.com/item?id=51090202",
+  "https://news.ycombinator.com/item?id=51094394",
+  "https://news.ycombinator.com/item?id=51098506",
+  "https://news.ycombinator.com/item?id=51104864",
+  "https://news.ycombinator.com/item?id=51110347",
+  "https://news.ycombinator.com/item?id=51114459",
+  "https://news.ycombinator.com/item?id=51115249",
+  "https://news.ycombinator.com/item?id=51117176"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1447,7 +1461,8 @@
   "https://www.zataz.com/?p=49384",
   "https://www.zataz.com/?p=49388",
   "https://www.zataz.com/?p=49392",
-  "https://www.zataz.com/?p=49396"
+  "https://www.zataz.com/?p=49396",
+  "https://www.zataz.com/?p=49404"
  ],
  "https://www.bleepingcomputer.com/feed/": [
   "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
@@ -1794,7 +1809,11 @@
   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
   "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+  "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+  "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+  "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+  "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -2137,7 +2156,10 @@
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
-  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/"
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+  "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/"
  ],
  "https://www.zerodayinitiative.com/rss/published/": [
   "ZDI-CAN-32353",
@@ -3216,8 +3238,6 @@
   "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2761",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2799",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2906",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3044",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3075",
@@ -3715,7 +3735,9 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3535",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3580",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3603",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3758"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3758",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3802",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3964"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-70056",

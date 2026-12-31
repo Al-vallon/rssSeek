@@ -233,7 +233,9 @@
   "https://korben.info/freenet-1-0.html",
   "https://korben.info/windows-98-mac-apple-silicon-neo98.html",
   "https://korben.info/windroid-windows-10-mobile-android.html",
-  "https://korben.info/asus-faille-touchpad-pilotes.html"
+  "https://korben.info/asus-faille-touchpad-pilotes.html",
+  "https://korben.info/frostwire-bittorrent-agents-ia.html",
+  "https://korben.info/pocketnt-windows-11-android-sans-root.html"
  ],
  "https://www.cert.ssi.gouv.fr/feed/": [
   "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/",
@@ -700,7 +702,17 @@
   "https://intelligence-artificielle.developpez.com/actu/390679/Alexandr-Wang-29-ans-responsable-de-l-IA-chez-Meta-a-qualifie-les-humains-de-stupides-et-a-predit-une-societe-post-IA-dans-laquelle-les-humains-ne-travailleraient-plus/",
   "https://intelligence-artificielle.developpez.com/actu/390680/Les-agents-IA-compliquent-la-vie-des-conseillers-du-service-client-Ils-doivent-adapter-leurs-mesures-de-securite-pour-dejouer-les-tentatives-d-hameconnage-et-de-contournement-des-obstacles-bureaucratiques/",
   "https://reseau.developpez.com/actu/390685/SpaceX-sollicite-l-autorisation-de-deployer-une-constellation-de-605-satellites-baptisee-Lunarlink-qui-assurerait-une-connectivite-a-la-surface-de-la-Lune-et-dans-l-espace-situe-entre-la-Terre-et-la-Lune/",
-  "https://web.developpez.com/actu/390688/Firefox-le-petit-navigateur-qui-a-su-s-imposer-fait-desormais-tourner-une-entreprise-de-800-millions-de-dollars-Sur-l-impulsion-de-la-legislation-DMA-le-navigateur-frole-5-pourcent-de-parts-de-marche-en-Europe/"
+  "https://web.developpez.com/actu/390688/Firefox-le-petit-navigateur-qui-a-su-s-imposer-fait-desormais-tourner-une-entreprise-de-800-millions-de-dollars-Sur-l-impulsion-de-la-legislation-DMA-le-navigateur-frole-5-pourcent-de-parts-de-marche-en-Europe/",
+  "https://cloud-computing.developpez.com/actu/390690/Des-riverains-poursuivent-Vantage-Data-Centers-en-justice-en-raison-du-bruit-genere-par-les-turbines-a-gaz-installees-sur-le-site/",
+  "https://intelligence-artificielle.developpez.com/actu/390692/Le-modele-d-IA-Marlin-4B-un-petit-modele-open-source-gratuit-ne-necessitant-que-2-6-Go-atteint-une-performance-de-115-teraflops-par-seconde-surpassant-ainsi-les-modeles-Mistral-24B-et-Gemma-12B/",
+  "https://crypto.developpez.com/actu/390693/La-Chine-propose-d-etendre-les-restrictions-concernant-les-machines-de-minage-de-cryptomonnaies-et-s-apprete-a-interdire-leur-fabrication-leur-vente-et-meme-leur-stockage/",
+  "https://securite.developpez.com/actu/390694/La-societe-francaise-Mistral-AI-confirme-une-intrusion-dans-les-environnements-de-test-cloud-de-Vibe-son-assistant-IA-de-programmation-et-de-bureautique-exposant-le-code-client-et-les-donnees-de-session/",
+  "https://intelligence-artificielle.developpez.com/actu/390695/Mustafa-Suleyman-PDG-de-Microsoft-AI-met-en-garde-contre-une-IA-autosuffisante-capable-de-generer-des-revenus-et-predit-que-l-IA-finira-par-payer-les-frais-de-serveur-et-echappera-au-controle-humain/",
+  "https://intelligence-artificielle.developpez.com/actu/390696/Google-avertit-que-ses-modeles-d-IA-Gemini-4-Hydrogen-et-Gemini-4-Carbon-sont-desormais-entre-les-mains-de-pirates-qui-peuvent-s-en-servir-pour-causer-des-scenarios-catastrophe-a-l-echelle-globale/",
+  "https://web.developpez.com/actu/390698/La-derniere-version-alpha-de-Ladybird-ameliore-considerablement-les-capacites-d-extension-et-la-compatibilite-Web-Ladybird-est-desormais-disponible-sous-forme-de-version-native-Windows-pour-les-PC-x64/",
+  "https://intelligence-artificielle.developpez.com/actu/390699/Meredith-Whittaker-de-Signal-previent-que-l-IA-pourrait-mettre-fin-a-la-confidentialite-de-la-messagerie-privee-d-ici-2-ans-si-les-entreprises-tech-continuent-d-integrer-des-agents-IA-dans-les-OS/",
+  "https://intelligence-artificielle.developpez.com/actu/390700/Pour-rattraper-ses-rivaux-Elon-Musk-aurait-entraine-son-chatbot-Grok-en-distillant-l-IA-Claude-poussant-Anthropic-a-revoquer-l-acces-de-SpaceXAI-et-de-Tesla-Elon-Musk-conteste-toutefois-ces-allegations/",
+  "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -866,16 +878,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50796504",
-  "https://news.ycombinator.com/item?id=50797973",
-  "https://news.ycombinator.com/item?id=50799160",
-  "https://news.ycombinator.com/item?id=50799662",
-  "https://news.ycombinator.com/item?id=50800677",
-  "https://news.ycombinator.com/item?id=50800830",
-  "https://news.ycombinator.com/item?id=50802204",
-  "https://news.ycombinator.com/item?id=50803168",
-  "https://news.ycombinator.com/item?id=50803268",
-  "https://news.ycombinator.com/item?id=50805617",
   "https://news.ycombinator.com/item?id=50806994",
   "https://news.ycombinator.com/item?id=50807506",
   "https://news.ycombinator.com/item?id=50807594",
@@ -1365,7 +1367,17 @@
   "https://news.ycombinator.com/item?id=51076195",
   "https://news.ycombinator.com/item?id=51120890",
   "https://news.ycombinator.com/item?id=51125724",
-  "https://news.ycombinator.com/item?id=51127182"
+  "https://news.ycombinator.com/item?id=51127182",
+  "https://news.ycombinator.com/item?id=51116563",
+  "https://news.ycombinator.com/item?id=51127216",
+  "https://news.ycombinator.com/item?id=51129195",
+  "https://news.ycombinator.com/item?id=51129807",
+  "https://news.ycombinator.com/item?id=51130170",
+  "https://news.ycombinator.com/item?id=51130327",
+  "https://news.ycombinator.com/item?id=51130763",
+  "https://news.ycombinator.com/item?id=51131263",
+  "https://news.ycombinator.com/item?id=51131916",
+  "https://news.ycombinator.com/item?id=51133672"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1821,7 +1833,12 @@
   "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
   "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
   "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3248,12 +3265,6 @@
   "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4736",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4981",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4302",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4356",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4834",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4932",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4019",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1827",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4982",
@@ -3747,7 +3758,13 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5509",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5541",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5542",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5544"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5544",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5546",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5547",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5548",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5549",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5551",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5552"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-70056",

@@ -714,7 +714,10 @@
   "https://intelligence-artificielle.developpez.com/actu/390700/Pour-rattraper-ses-rivaux-Elon-Musk-aurait-entraine-son-chatbot-Grok-en-distillant-l-IA-Claude-poussant-Anthropic-a-revoquer-l-acces-de-SpaceXAI-et-de-Tesla-Elon-Musk-conteste-toutefois-ces-allegations/",
   "https://intelligence-artificielle.developpez.com/actu/390702/Le-deploiement-d-outils-d-IA-sans-repenser-les-flux-de-travail-et-les-structures-des-effectifs-s-avere-insuffisant-pour-generer-des-gains-de-productivite-significatifs-selon-un-rapport-de-McKinsey/",
   "https://intelligence-artificielle.developpez.com/actu/390718/La-Silicon-Valley-se-demande-si-l-IA-devrait-nous-gouverner-le-secteur-technologique-semble-convaincu-qu-un-passage-de-relais-entre-humain-et-IA-est-imminent/",
-  "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/"
+  "https://intelligence-artificielle.developpez.com/actu/390722/-Artificial-un-thriller-horrifique-qui-retrace-la-genese-d-OpenAI-et-l-avenement-d-une-IA-apocalyptique-Il-depeint-l-hubris-et-la-froideur-de-Sam-Altman-et-d-autres-magnats-de-la-tech-comme-Elon-Musk/",
+  "https://jeux.developpez.com/actu/390720/Le-jeu-Grand-Theft-Auto-VI-GTA-6-de-Rockstar-Games-cloture-l-annee-2026-avec-environ-65-millions-d-exemplaires-vendus-et-5-4-milliards-de-chiffre-d-affaires-en-moins-d-un-mois-apres-sa-sortie/",
+  "https://alm.developpez.com/actu/390721/Gitea-la-forge-logicielle-de-gestion-de-projets-Git-sort-sa-version-majeure-29-avec-des-files-d-attente-de-fusion-des-suggestions-de-code-et-une-migration-simplifiee-depuis-GitHub-et-Bitbucket/",
+  "https://intelligence-artificielle.developpez.com/actu/390727/Au-troisieme-trimestre-2026-OpenAI-a-perdu-13-5-milliards-soit-plus-que-les-pertes-cumulees-de-son-concurrent-Anthropic-depuis-sa-creation-L-entreprise-prevoit-de-bruler-au-total-45-milliards-en-2026/"
  ],
  "https://github.blog/feed/": [
   "https://github.blog/?p=100047",
@@ -880,14 +883,6 @@
   "https://dev.to/gta6status2/i-turned-the-questions-people-kept-asking-into-286-pages-83k"
  ],
  "https://hnrss.org/frontpage?points=150": [
-  "https://news.ycombinator.com/item?id=50810966",
-  "https://news.ycombinator.com/item?id=50811152",
-  "https://news.ycombinator.com/item?id=50813095",
-  "https://news.ycombinator.com/item?id=50814491",
-  "https://news.ycombinator.com/item?id=50745221",
-  "https://news.ycombinator.com/item?id=50773150",
-  "https://news.ycombinator.com/item?id=50800730",
-  "https://news.ycombinator.com/item?id=50804628",
   "https://news.ycombinator.com/item?id=50810109",
   "https://news.ycombinator.com/item?id=50811208",
   "https://news.ycombinator.com/item?id=50812260",
@@ -1379,7 +1374,15 @@
   "https://news.ycombinator.com/item?id=51136885",
   "https://news.ycombinator.com/item?id=51138528",
   "https://news.ycombinator.com/item?id=51138850",
-  "https://news.ycombinator.com/item?id=51139671"
+  "https://news.ycombinator.com/item?id=51139671",
+  "https://news.ycombinator.com/item?id=51133521",
+  "https://news.ycombinator.com/item?id=51136895",
+  "https://news.ycombinator.com/item?id=51137210",
+  "https://news.ycombinator.com/item?id=51137492",
+  "https://news.ycombinator.com/item?id=51139409",
+  "https://news.ycombinator.com/item?id=51139625",
+  "https://news.ycombinator.com/item?id=51143406",
+  "https://news.ycombinator.com/item?id=51143884"
  ],
  "https://www.zataz.com/feed/": [
   "https://www.zataz.com/?p=48708",
@@ -1840,7 +1843,14 @@
   "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
   "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
   "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
  ],
  "https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74474",
@@ -3268,22 +3278,6 @@
   "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
  ],
  "https://wid.cert-bund.de/content/public/securityAdvisory/rss": [
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2031",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2930",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2939",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2944",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2960",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2974",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3020",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3064",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3080",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3084",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3149",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3152",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3188",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3185",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3195",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3202",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3211",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3230",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3227",
@@ -3767,7 +3761,23 @@
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5550",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5564",
   "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5565",
-  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4946"
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4946",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0272",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-0684",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0707",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0873",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0798",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2065",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0940",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4081",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4416",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5383",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5566",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5567",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5568",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5569",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5570",
+  "https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5571"
  ],
  "https://api.msrc.microsoft.com/update-guide/rss": [
   "CVE-2026-70056",
